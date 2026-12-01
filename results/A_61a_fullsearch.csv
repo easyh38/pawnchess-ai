@@ -1,0 +1,7 @@
+﻿n,agent,nodes_result,actions_calls,time_s,root_value_white,chosen_move,reduction_vs_minimax
+3,minimax,251,118,0.0041139,-1,"Action(frm=(0, 0), to=(1, 0), capture=False)",0
+3,alphabeta,81,48,0.0011846,-1,"Action(frm=(0, 0), to=(1, 0), capture=False)",0.677291
+3,alphabeta+ordering,45,28,0.0010076,-1,"Action(frm=(0, 0), to=(1, 0), capture=False)",0.820717
+4,minimax,4197972,1867617,79.3079,1,"Action(frm=(0, 0), to=(1, 0), capture=False)",0
+4,alphabeta,13752,8207,0.316314,1,"Action(frm=(0, 0), to=(1, 0), capture=False)",0.996724
+4,alphabeta+ordering,2226,1501,0.0572874,1,"Action(frm=(0, 0), to=(1, 0), capture=False)",0.99947

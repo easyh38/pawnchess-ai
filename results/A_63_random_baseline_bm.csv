@@ -1,0 +1,5 @@
+﻿n,rule,games,mean_plies,mean_branching,root_branching,max_plies
+4,pawn,1000,9.856,3.63565,4,
+4,cross,1000,22.026,7.23336,4,50
+5,pawn,1000,17.323,4.46135,5,
+5,cross,1000,40.695,10.2748,5,50

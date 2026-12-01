@@ -1,0 +1,5 @@
+﻿n,agent,positions,nodes_off,nodes_on,node_reduction,time_off_s,time_on_s,time_reduction
+5,alphabeta_eval,100,13869,9653,0.303987,0.436163,0.289377,0.336539
+5,alphabeta_adv,100,18587,10550,0.432399,1.12834,0.557445,0.505959
+6,alphabeta_eval,100,21781,14046,0.355126,0.739596,0.508472,0.3125
+6,alphabeta_adv,100,30051,15153,0.495757,2.1228,1.06508,0.498268

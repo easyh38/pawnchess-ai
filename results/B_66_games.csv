@@ -1,0 +1,601 @@
+﻿A,B,game,a_color,a_win,plies,moves
+random,bfs,0,white,0,10,c1c2 a5a4 e1e2 b5b4 a1a2 a4a3 b1b2 a3b2 a2a3 b2b1
+random,bfs,1,black,0,13,c1c2 e5e4 b1b2 a5a4 e1e2 c5c4 c2c3 a4a3 e2e3 b5b4 c3b4 a3b2 b4b5
+random,bfs,2,white,0,8,e1e2 d5d4 a1a2 d4d3 c1c2 d3c2 a2a3 c2c1
+random,bfs,3,black,0,9,c1c2 d5d4 b1b2 d4d3 c2d3 c5c4 d3d4 e5e4 d4d5
+random,bfs,4,white,0,12,c1c2 e5e4 d1d2 a5a4 e1e2 c5c4 c2c3 e4e3 a1a2 e3d2 e2e3 d2d1
+random,bfs,5,black,0,13,a1a2 c5c4 e1e2 a5a4 a2a3 c4c3 e2e3 e5e4 b1b2 d5d4 e3d4 c3b2 d4d5
+random,bfs,6,white,0,12,d1d2 a5a4 d2d3 e5e4 b1b2 c5c4 b2b3 c4b3 c1c2 b3b2 a1a2 b2b1
+random,bfs,7,black,0,15,b1b2 a5a4 a1a2 a4a3 e1e2 c5c4 e2e3 c4c3 e3e4 d5e4 b2a3 b5b4 a3a4 b4b3 a4a5
+random,bfs,8,white,0,12,d1d2 a5a4 a1a2 d5d4 b1b2 d4d3 b2b3 e5e4 c1c2 d3c2 b3b4 c2c1
+random,bfs,9,black,1,20,c1c2 b5b4 c2c3 b4b3 c3c4 d5c4 a1a2 c4c3 a2b3 c5c4 b3b4 a5b4 b1b2 c3b2 e1e2 c4c3 e2e3 e5e4 d1d2 c3d2
+random,bfs,10,white,1,13,b1b2 b5b4 c1c2 e5e4 b2b3 d5d4 d1d2 a5a4 d2d3 c5c4 d3c4 d4d3 c4c5
+random,bfs,11,black,0,13,d1d2 d5d4 b1b2 d4d3 a1a2 b5b4 c1c2 b4b3 c2d3 c5c4 d3d4 b3a2 d4d5
+random,bfs,12,white,0,12,a1a2 d5d4 c1c2 b5b4 b1b2 a5a4 c2c3 b4c3 d1d2 c3c2 a2a3 c2c1
+random,bfs,13,black,0,17,e1e2 e5e4 c1c2 b5b4 d1d2 a5a4 a1a2 d5d4 d2d3 e4e3 b1b2 a4a3 c2c3 d4c3 d3d4 c5c4 d4d5
+random,bfs,14,white,0,12,c1c2 a5a4 a1a2 d5d4 a2a3 b5b4 d1d2 b4a3 c2c3 a3a2 e1e2 a2a1
+random,bfs,15,black,0,15,d1d2 a5a4 a1a2 b5b4 c1c2 e5e4 c2c3 b4b3 c3c4 d5c4 a2b3 a4a3 b3b4 a3a2 b4b5
+random,bfs,16,white,0,18,d1d2 e5e4 a1a2 d5d4 b1b2 b5b4 a2a3 c5c4 a3b4 a5b4 e1e2 e4e3 d2e3 b4b3 c1c2 b3c2 e3d4 c2c1
+random,bfs,17,black,0,11,b1b2 e5e4 a1a2 a5a4 a2a3 d5d4 b2b3 a4b3 a3a4 d4d3 a4a5
+random,bfs,18,white,0,18,c1c2 b5b4 c2c3 b4c3 a1a2 c3c2 d1c2 a5a4 e1e2 c5c4 e2e3 a4a3 c2c3 e5e4 b1b2 a3b2 a2a3 b2b1
+random,bfs,19,black,0,21,e1e2 d5d4 e2e3 e5e4 e3d4 c5d4 b1b2 a5a4 a1a2 a4a3 d1d2 a3b2 c1b2 e4e3 d2d3 e3e2 a2a3 b5b4 a3a4 b4b3 a4a5
+random,bfs,20,white,0,16,c1c2 a5a4 a1a2 e5e4 e1e2 a4a3 d1d2 b5b4 d2d3 e4d3 c2d3 b4b3 e2e3 b3a2 e3e4 a2a1
+random,bfs,21,black,0,15,a1a2 a5a4 d1d2 e5e4 b1b2 a4a3 e1e2 a3b2 c1b2 e4e3 a2a3 e3d2 a3a4 c5c4 a4a5
+random,bfs,22,white,0,14,b1b2 d5d4 b2b3 e5e4 b3b4 a5b4 a1a2 c5c4 a2a3 b4b3 c1c2 b3b2 a3a4 b2b1
+random,bfs,23,black,0,15,d1d2 a5a4 c1c2 e5e4 e1e2 e4e3 b1b2 c5c4 a1a2 a4a3 b2a3 c4c3 a3a4 e3d2 a4a5
+random,bfs,24,white,0,16,b1b2 e5e4 e1e2 b5b4 e2e3 a5a4 a1a2 d5d4 a2a3 d4e3 a3b4 c5b4 d1d2 e3e2 b2b3 e2e1
+random,bfs,25,black,1,20,d1d2 e5e4 a1a2 d5d4 d2d3 c5c4 d3c4 b5c4 e1e2 d4d3 b1b2 d3e2 c1c2 a5a4 b2b3 c4b3 c2c3 b3b2 c3c4 b2b1
+random,bfs,26,white,0,16,b1b2 a5a4 d1d2 c5c4 d2d3 e5e4 e1e2 c4d3 e2d3 d5d4 a1a2 a4a3 c1c2 a3b2 c2c3 b2b1
+random,bfs,27,black,0,17,a1a2 d5d4 c1c2 a5a4 b1b2 c5c4 b2b3 a4b3 e1e2 b5b4 e2e3 b3c2 d1c2 b4b3 e3d4 e5e4 d4d5
+random,bfs,28,white,0,14,e1e2 e5e4 a1a2 d5d4 d1d2 d4d3 e2e3 a5a4 b1b2 c5c4 c1c2 d3c2 a2a3 c2c1
+random,bfs,29,black,0,21,d1d2 e5e4 a1a2 a5a4 e1e2 d5d4 c1c2 c5c4 a2a3 d4d3 e2d3 e4d3 b1b2 c4c3 b2c3 b5b4 c2d3 b4a3 c3c4 a3a2 c4c5
+random,bfs,30,white,0,12,c1c2 a5a4 b1b2 d5d4 c2c3 c5c4 e1e2 d4c3 e2e3 c3c2 a1a2 c2c1
+random,bfs,31,black,0,11,d1d2 d5d4 b1b2 c5c4 c1c2 c4c3 d2c3 d4d3 c3c4 d3d2 c4c5
+random,bfs,32,white,0,18,b1b2 b5b4 e1e2 a5a4 c1c2 b4b3 c2b3 a4b3 e2e3 e5e4 d1d2 c5c4 d2d3 c4d3 a1a2 b3a2 b2b3 a2a1
+random,bfs,33,black,0,15,a1a2 b5b4 a2a3 a5a4 a3b4 c5b4 d1d2 e5e4 c1c2 b4b3 d2d3 b3b2 d3e4 a4a3 e4e5
+random,bfs,34,white,0,22,b1b2 c5c4 a1a2 b5b4 b2b3 e5e4 d1d2 a5a4 b3c4 d5c4 d2d3 c4c3 e1e2 e4e3 c1c2 b4b3 a2b3 a4a3 b3b4 a3a2 d3d4 a2a1
+random,bfs,35,black,0,11,c1c2 d5d4 b1b2 b5b4 b2b3 d4d3 c2d3 c5c4 b3c4 e5e4 c4c5
+random,bfs,36,white,0,16,a1a2 b5b4 b1b2 b4b3 a2a3 a5a4 d1d2 d5d4 d2d3 e5e4 e1e2 e4e3 c1c2 b3c2 b2b3 c2c1
+random,bfs,37,black,0,17,a1a2 d5d4 e1e2 d4d3 a2a3 d3e2 d1e2 a5a4 e2e3 c5c4 c1c2 e5e4 c2c3 b5b4 a3b4 a4a3 b4b5
+random,bfs,38,white,1,15,a1a2 e5e4 d1d2 a5a4 e1e2 d5d4 c1c2 a4a3 e2e3 c5c4 d2d3 d4e3 d3d4 e3e2 d4d5
+random,bfs,39,black,0,17,d1d2 c5c4 d2d3 c4d3 b1b2 b5b4 a1a2 a5a4 e1e2 a4a3 b2b3 d5d4 e2e3 e5e4 e3d4 d3d2 d4d5
+random,bfs,40,white,0,12,b1b2 b5b4 a1a2 e5e4 b2b3 a5a4 d1d2 a4b3 d2d3 b3b2 c1c2 b2b1
+random,bfs,41,black,0,9,a1a2 a5a4 b1b2 e5e4 a2a3 b5b4 a3b4 a4a3 b4b5
+random,bfs,42,white,1,21,c1c2 e5e4 c2c3 d5d4 a1a2 b5b4 c3d4 c5d4 b1b2 d4d3 b2b3 d3d2 e1d2 a5a4 d2d3 e4d3 b3a4 d3d2 a2a3 b4b3 a4a5
+random,bfs,43,black,0,13,e1e2 a5a4 b1b2 e5e4 e2e3 c5c4 d1d2 b5b4 d2d3 b4b3 d3c4 d5d4 c4c5
+random,bfs,44,white,0,8,c1c2 b5b4 d1d2 b4b3 a1a2 b3a2 b1b2 a2a1
+random,bfs,45,black,0,19,d1d2 a5a4 a1a2 c5c4 d2d3 c4d3 e1e2 d3d2 c1d2 a4a3 d2d3 d5d4 b1b2 b5b4 b2b3 e5e4 d3e4 d4d3 e2d3
+random,bfs,46,white,0,18,b1b2 e5e4 d1d2 a5a4 c1c2 d5d4 a1a2 a4a3 b2a3 d4d3 a3a4 b5a4 c2c3 e4e3 d2e3 d3d2 e3e4 d2d1
+random,bfs,47,black,0,19,a1a2 a5a4 c1c2 c5c4 d1d2 e5e4 e1e2 a4a3 e2e3 b5b4 c2c3 b4c3 b1b2 c3b2 d2d3 e4d3 e3e4 d3d2 e4e5
+random,bfs,48,white,0,14,d1d2 a5a4 b1b2 c5c4 d2d3 e5e4 d3e4 d5e4 c1c2 c4c3 e1e2 c3b2 c2c3 b2b1
+random,bfs,49,black,0,9,a1a2 d5d4 b1b2 d4d3 a2a3 c5c4 a3a4 d3d2 a4b5
+random,bfs,50,white,0,16,b1b2 c5c4 c1c2 d5d4 b2b3 c4c3 d1d2 c3d2 e1d2 a5a4 a1a2 a4b3 d2d3 b3b2 c2c3 b2b1
+random,bfs,51,black,1,18,d1d2 b5b4 b1b2 d5d4 e1e2 b4b3 e2e3 e5e4 e3d4 c5d4 c1c2 b3c2 b2b3 e4e3 b3b4 a5b4 d2e3 c2c1
+random,bfs,52,white,0,14,a1a2 a5a4 d1d2 e5e4 a2a3 c5c4 e1e2 b5b4 c1c2 b4a3 e2e3 a3a2 d2d3 a2a1
+random,bfs,53,black,0,15,e1e2 a5a4 b1b2 d5d4 b2b3 a4a3 b3b4 c5c4 a1a2 c4c3 c1c2 d4d3 e2e3 d3d2 e3e4
+random,bfs,54,white,0,10,a1a2 e5e4 c1c2 c5c4 d1d2 e4e3 e1e2 e3d2 a2a3 d2d1
+random,bfs,55,black,0,7,d1d2 c5c4 d2d3 c4c3 d3d4 a5a4 d4e5
+random,bfs,56,white,0,16,e1e2 e5e4 a1a2 c5c4 b1b2 d5d4 c1c2 d4d3 e2d3 b5b4 a2a3 c4c3 d3d4 c3b2 a3a4 b2b1
+random,bfs,57,black,0,13,e1e2 b5b4 b1b2 c5c4 c1c2 c4c3 b2b3 e5e4 a1a2 a5a4 b3a4 d5d4 a4a5
+random,bfs,58,white,0,18,e1e2 d5d4 c1c2 e5e4 e2e3 d4d3 c2d3 b5b4 d1d2 e4d3 a1a2 a5a4 b1b2 a4a3 e3e4 a3b2 a2a3 b2b1
+random,bfs,59,black,1,12,d1d2 b5b4 b1b2 b4b3 a1a2 d5d4 c1c2 d4d3 e1e2 b3a2 c2c3 a2a1
+random,bfs,60,white,0,20,a1a2 d5d4 d1d2 d4d3 a2a3 e5e4 b1b2 e4e3 a3a4 b5a4 d2e3 d3d2 c1d2 c5c4 e3e4 a4a3 d2d3 a3a2 d3d4 a2a1
+random,bfs,61,black,0,11,b1b2 c5c4 e1e2 c4c3 b2b3 c3c2 d1c2 e5e4 b3b4 d5d4 b4a5
+random,bfs,62,white,0,16,c1c2 d5d4 a1a2 a5a4 d1d2 c5c4 d2d3 c4c3 a2a3 b5b4 e1e2 b4a3 e2e3 a3a2 e3d4 a2a1
+random,bfs,63,black,0,7,a1a2 d5d4 a2a3 c5c4 a3a4 c4c3 a4b5
+random,bfs,64,white,0,10,d1d2 a5a4 a1a2 b5b4 a2a3 b4a3 d2d3 a3a2 c1c2 a2a1
+random,bfs,65,black,0,9,b1b2 d5d4 c1c2 b5b4 c2c3 e5e4 c3b4 c5c4 b4b5
+random,bfs,66,white,1,17,e1e2 d5d4 b1b2 b5b4 a1a2 d4d3 b2b3 d3d2 c1c2 e5e4 e2e3 a5a4 a2a3 c5c4 b3a4 c4c3 a4a5
+random,bfs,67,black,0,15,c1c2 c5c4 d1d2 d5d4 a1a2 d4d3 c2c3 b5b4 c3b4 a5b4 a2a3 c4c3 a3a4 b4b3 a4a5
+random,bfs,68,white,0,16,e1e2 a5a4 d1d2 c5c4 d2d3 b5b4 d3c4 d5c4 c1c2 e5e4 b1b2 b4b3 e2e3 b3c2 a1a2 c2c1
+random,bfs,69,black,0,7,b1b2 b5b4 b2b3 a5a4 b3a4 b4b3 a4a5
+random,bfs,70,white,1,17,c1c2 a5a4 c2c3 e5e4 b1b2 d5d4 c3d4 c5d4 d1d2 b5b4 d2d3 b4b3 d3e4 d4d3 e1e2 d3d2 e4e5
+random,bfs,71,black,0,9,e1e2 b5b4 b1b2 a5a4 b2b3 c5c4 b3a4 d5d4 a4a5
+random,bfs,72,white,0,22,d1d2 b5b4 a1a2 b4b3 d2d3 b3b2 c1b2 e5e4 b2b3 c5c4 e1e2 d5d4 d3c4 a5a4 b1b2 a4a3 b2a3 d4d3 e2e3 d3d2 a3a4 d2d1
+random,bfs,73,black,0,19,e1e2 a5a4 c1c2 e5e4 d1d2 d5d4 d2d3 e4d3 e2e3 d4e3 a1a2 c5c4 c2c3 a4a3 b1b2 b5b4 c3b4 a3b2 b4b5
+random,bfs,74,white,0,18,e1e2 d5d4 d1d2 e5e4 a1a2 b5b4 e2e3 a5a4 a2a3 b4b3 e3d4 c5d4 b1b2 d4d3 c1c2 b3c2 b2b3 c2c1
+random,bfs,75,black,0,9,e1e2 c5c4 d1d2 b5b4 d2d3 e5e4 d3c4 a5a4 c4c5
+random,bfs,76,white,1,19,b1b2 d5d4 d1d2 c5c4 d2d3 b5b4 b2b3 c4c3 c1c2 a5a4 e1e2 a4a3 e2e3 e5e4 a1a2 e4d3 e3d4 d3c2 d4d5
+random,bfs,77,black,0,13,b1b2 d5d4 e1e2 b5b4 a1a2 c5c4 d1d2 d4d3 b2b3 a5a4 b3a4 c4c3 a4a5
+random,bfs,78,white,0,12,c1c2 c5c4 c2c3 d5d4 a1a2 e5e4 d1d2 d4c3 a2a3 c3c2 a3a4 c2c1
+random,bfs,79,black,0,9,c1c2 b5b4 d1d2 a5a4 d2d3 c5c4 d3d4 b4b3 d4e5
+random,bfs,80,white,0,12,e1e2 e5e4 e2e3 d5d4 d1d2 d4d3 a1a2 c5c4 c1c2 d3c2 b1b2 c2c1
+random,bfs,81,black,1,18,c1c2 a5a4 d1d2 a4a3 b1b2 a3b2 a1b2 b5b4 d2d3 c5c4 d3d4 e5e4 b2b3 c4b3 e1e2 b3c2 e2e3 c2c1
+random,bfs,82,white,0,12,c1c2 d5d4 d1d2 b5b4 c2c3 a5a4 b1b2 d4c3 d2d3 c3c2 e1e2 c2c1
+random,bfs,83,black,0,13,a1a2 a5a4 d1d2 b5b4 b1b2 a4a3 c1c2 d5d4 b2a3 e5e4 a3a4 e4e3 a4a5
+random,bfs,84,white,0,16,c1c2 d5d4 b1b2 b5b4 e1e2 a5a4 d1d2 c5c4 b2b3 a4b3 c2b3 c4b3 e2e3 b3b2 a1a2 b2b1
+random,bfs,85,black,0,9,d1d2 b5b4 a1a2 c5c4 a2a3 e5e4 a3b4 d5d4 b4b5
+random,bfs,86,white,0,10,e1e2 a5a4 c1c2 d5d4 d1d2 a4a3 c2c3 a3a2 d2d3 a2b1
+random,bfs,87,black,0,19,e1e2 b5b4 e2e3 b4b3 e3e4 d5d4 c1c2 d4d3 b1b2 a5a4 c2c3 c5c4 a1a2 a4a3 b2a3 d3d2 a3a4 b3a2 a4a5
+random,bfs,88,white,1,19,a1a2 d5d4 e1e2 c5c4 e2e3 c4c3 e3d4 e5d4 b1b2 c3c2 d1c2 b5b4 b2b3 a5a4 b3a4 d4d3 c2d3 b4b3 a2b3
+random,bfs,89,black,0,9,b1b2 e5e4 d1d2 c5c4 d2d3 b5b4 d3c4 e4e3 c4c5
+random,bfs,90,white,0,10,d1d2 e5e4 c1c2 a5a4 c2c3 a4a3 b1b2 a3b2 a1a2 b2b1
+random,bfs,91,black,0,15,e1e2 b5b4 d1d2 a5a4 b1b2 a4a3 c1c2 a3a2 c2c3 e5e4 c3c4 d5d4 b2b3 e4e3 d2d3
+random,bfs,92,white,1,15,d1d2 d5d4 e1e2 d4d3 e2d3 a5a4 b1b2 e5e4 d3e4 b5b4 a1a2 b4b3 c1c2 b3a2 e4e5
+random,bfs,93,black,0,17,a1a2 b5b4 c1c2 e5e4 d1d2 e4e3 a2a3 b4b3 b1b2 e3d2 e1d2 a5a4 c2c3 d5d4 c3d4 c5d4 d2d3
+random,bfs,94,white,0,8,a1a2 b5b4 b1b2 b4b3 c1c2 b3a2 d1d2 a2a1
+random,bfs,95,black,0,17,b1b2 a5a4 c1c2 e5e4 e1e2 c5c4 d1d2 c4c3 e2e3 c3d2 b2b3 a4a3 c2c3 a3a2 c3c4 b5b4 c4c5
+random,bfs,96,white,0,20,c1c2 d5d4 d1d2 e5e4 d2d3 c5c4 d3c4 b5c4 b1b2 d4d3 b2b3 d3d2 e1d2 c4c3 b3b4 a5b4 a1a2 c3d2 c2c3 d2d1
+random,bfs,97,black,0,11,a1a2 c5c4 a2a3 a5a4 e1e2 e5e4 e2e3 b5b4 a3b4 d5d4 b4b5
+random,bfs,98,white,0,12,d1d2 a5a4 c1c2 d5d4 b1b2 b5b4 a1a2 a4a3 e1e2 a3b2 c2c3 b2b1
+random,bfs,99,black,0,21,d1d2 b5b4 d2d3 d5d4 b1b2 a5a4 c1c2 a4a3 e1e2 b4b3 c2b3 e5e4 b3b4 c5b4 a1a2 e4d3 b2a3 d3d2 a3a4 d4d3 a4a5
+random,alphabeta_eval,0,white,0,16,e1e2 e5e4 d1d2 b5b4 d2d3 b4b3 d3e4 d5e4 e2e3 c5c4 b1b2 a5a4 a1a2 b3a2 b2b3 a2a1
+random,alphabeta_eval,1,black,0,11,d1d2 b5b4 c1c2 a5a4 a1a2 c5c4 c2c3 d5d4 c3b4 d4d3 b4b5
+random,alphabeta_eval,2,white,0,12,b1b2 b5b4 a1a2 c5c4 c1c2 a5a4 b2b3 a4b3 d1d2 b3c2 a2a3 c2c1
+random,alphabeta_eval,3,black,0,15,c1c2 d5d4 a1a2 a5a4 d1d2 d4d3 c2d3 b5b4 e1e2 b4b3 a2a3 c5c4 d3c4 b3b2 c4c5
+random,alphabeta_eval,4,white,0,16,c1c2 e5e4 a1a2 b5b4 a2a3 b4a3 c2c3 d5d4 c3c4 e4e3 d1d2 e3e2 b1b2 a3a2 d2d3 a2a1
+random,alphabeta_eval,5,black,0,11,c1c2 d5d4 b1b2 a5a4 d1d2 b5b4 d2d3 c5c4 d3c4 e5e4 c4c5
+random,alphabeta_eval,6,white,0,16,b1b2 d5d4 c1c2 b5b4 d1d2 c5c4 e1e2 a5a4 c2c3 b4b3 e2e3 d4c3 d2d3 c3c2 a1a2 c2c1
+random,alphabeta_eval,7,black,0,13,a1a2 e5e4 e1e2 c5c4 b1b2 a5a4 d1d2 c4c3 b2c3 d5d4 c3d4 a4a3 d4d5
+random,alphabeta_eval,8,white,0,16,c1c2 c5c4 a1a2 e5e4 c2c3 a5a4 b1b2 e4e3 d1d2 e3e2 d2d3 c4d3 b2b3 d3d2 b3b4 d2e1
+random,alphabeta_eval,9,black,0,13,c1c2 c5c4 a1a2 e5e4 b1b2 b5b4 a2a3 c4c3 b2c3 e4e3 c3b4 d5d4 b4b5
+random,alphabeta_eval,10,white,0,14,e1e2 d5d4 b1b2 b5b4 e2e3 d4e3 c1c2 a5a4 c2c3 b4b3 d1d2 e3d2 c3c4 d2d1
+random,alphabeta_eval,11,black,0,11,b1b2 d5d4 d1d2 b5b4 d2d3 a5a4 a1a2 c5c4 d3c4 b4b3 c4c5
+random,alphabeta_eval,12,white,0,12,c1c2 d5d4 b1b2 b5b4 b2b3 e5e4 a1a2 d4d3 d1d2 d3c2 d2d3 c2c1
+random,alphabeta_eval,13,black,0,9,e1e2 e5e4 d1d2 e4e3 d2e3 d5d4 e3e4 b5b4 e4e5
+random,alphabeta_eval,14,white,0,18,c1c2 c5c4 e1e2 d5d4 d1d2 a5a4 e2e3 d4e3 d2e3 a4a3 b1b2 a3a2 c2c3 e5e4 b2b3 c4b3 c3c4 b5c4
+random,alphabeta_eval,15,black,0,11,a1a2 e5e4 e1e2 b5b4 d1d2 c5c4 e2e3 d5d4 e3d4 a5a4 d4d5
+random,alphabeta_eval,16,white,0,12,d1d2 e5e4 b1b2 b5b4 a1a2 a5a4 b2b3 a4b3 c1c2 b3c2 e1e2 c2c1
+random,alphabeta_eval,17,black,0,15,a1a2 a5a4 b1b2 c5c4 d1d2 a4a3 b2a3 e5e4 e1e2 c4c3 d2c3 b5b4 c3b4 d5d4 b4b5
+random,alphabeta_eval,18,white,0,14,d1d2 c5c4 a1a2 a5a4 c1c2 a4a3 c2c3 d5d4 c3d4 e5d4 b1b2 a3b2 d2d3 b2b1
+random,alphabeta_eval,19,black,0,15,b1b2 d5d4 d1d2 e5e4 c1c2 b5b4 a1a2 c5c4 a2a3 c4c3 b2c3 e4e3 c3d4 e3e2 d4d5
+random,alphabeta_eval,20,white,0,12,b1b2 e5e4 b2b3 e4e3 a1a2 a5a4 d1d2 a4b3 d2d3 b3a2 c1c2 a2a1
+random,alphabeta_eval,21,black,0,19,e1e2 c5c4 d1d2 a5a4 c1c2 b5b4 c2c3 b4c3 d2c3 a4a3 b1b2 a3b2 a1b2 e5e4 e2e3 d5d4 c3d4 c4c3 b2c3
+random,alphabeta_eval,22,white,0,18,e1e2 b5b4 d1d2 a5a4 e2e3 e5e4 a1a2 b4b3 a2a3 d5d4 d2d3 b3b2 c1c2 e4d3 e3e4 d3c2 b1c2 b2b1
+random,alphabeta_eval,23,black,0,11,e1e2 a5a4 d1d2 e5e4 c1c2 c5c4 c2c3 d5d4 c3d4 a4a3 d4d5
+random,alphabeta_eval,24,white,0,18,b1b2 e5e4 b2b3 e4e3 d1d2 e3e2 c1c2 d5d4 b3b4 c5b4 a1a2 a5a4 c2c3 d4d3 a2a3 b4b3 c3c4 b5c4
+random,alphabeta_eval,25,black,0,15,d1d2 a5a4 a1a2 a4a3 b1b2 d5d4 b2a3 c5c4 e1e2 e5e4 c1c2 b5b4 a3a4 d4d3 a4a5
+random,alphabeta_eval,26,white,0,12,d1d2 a5a4 b1b2 b5b4 b2b3 a4b3 d2d3 e5e4 a1a2 b3a2 c1c2 a2a1
+random,alphabeta_eval,27,black,0,11,b1b2 c5c4 c1c2 e5e4 d1d2 a5a4 c2c3 b5b4 c3b4 a4a3 b4b5
+random,alphabeta_eval,28,white,0,16,b1b2 b5b4 d1d2 c5c4 c1c2 a5a4 d2d3 e5e4 a1a2 e4d3 c2d3 c4d3 a2a3 b4b3 e1e2 d3e2
+random,alphabeta_eval,29,black,0,13,b1b2 d5d4 d1d2 d4d3 a1a2 c5c4 b2b3 c4c3 d2c3 a5a4 c3c4 e5e4 c4b5
+random,alphabeta_eval,30,white,0,18,a1a2 a5a4 a2a3 e5e4 e1e2 c5c4 b1b2 e4e3 d1d2 d5d4 b2b3 a4b3 a3a4 b5a4 d2d3 c4c3 c1c2 b3c2
+random,alphabeta_eval,31,black,0,13,d1d2 d5d4 a1a2 a5a4 b1b2 e5e4 e1e2 c5c4 e2e3 c4c3 e3d4 c3c2 d4d5
+random,alphabeta_eval,32,white,0,14,d1d2 c5c4 a1a2 a5a4 a2a3 e5e4 b1b2 d5d4 b2b3 c4b3 c1c2 b3b2 e1e2 b2b1
+random,alphabeta_eval,33,black,0,15,a1a2 b5b4 c1c2 e5e4 d1d2 c5c4 e1e2 d5d4 e2e3 d4d3 c2c3 b4b3 a2a3 b3b2 a3a4
+random,alphabeta_eval,34,white,0,12,d1d2 c5c4 a1a2 b5b4 e1e2 e5e4 e2e3 b4b3 b1b2 b3a2 d2d3 a2a1
+random,alphabeta_eval,35,black,0,15,c1c2 d5d4 d1d2 c5c4 b1b2 a5a4 c2c3 d4d3 a1a2 a4a3 b2a3 b5b4 a3a4 b4c3 a4a5
+random,alphabeta_eval,36,white,0,16,c1c2 a5a4 d1d2 d5d4 e1e2 b5b4 d2d3 b4b3 e2e3 d4e3 d3d4 c5d4 a1a2 e3e2 c2b3 e2e1
+random,alphabeta_eval,37,black,0,9,e1e2 b5b4 b1b2 d5d4 b2b3 a5a4 b3a4 d4d3 a4a5
+random,alphabeta_eval,38,white,0,14,d1d2 e5e4 e1e2 a5a4 a1a2 b5b4 e2e3 b4b3 d2d3 e4d3 b1b2 b3a2 b2b3 a2a1
+random,alphabeta_eval,39,black,0,11,d1d2 c5c4 e1e2 e5e4 e2e3 c4c3 d2c3 b5b4 c3b4 a5a4 b4b5
+random,alphabeta_eval,40,white,0,10,b1b2 d5d4 d1d2 d4d3 a1a2 e5e4 e1e2 d3e2 c1c2 e2e1
+random,alphabeta_eval,41,black,0,15,d1d2 c5c4 e1e2 e5e4 e2e3 b5b4 a1a2 b4b3 a2a3 a5a4 b1b2 c4c3 d2c3 d5d4 c3d4
+random,alphabeta_eval,42,white,0,14,e1e2 c5c4 b1b2 e5e4 d1d2 b5b4 a1a2 d5d4 a2a3 b4a3 c1c2 a3a2 b2b3 a2a1
+random,alphabeta_eval,43,black,0,11,d1d2 c5c4 a1a2 a5a4 a2a3 c4c3 d2c3 d5d4 c3d4 b5b4 d4d5
+random,alphabeta_eval,44,white,0,14,e1e2 b5b4 a1a2 d5d4 a2a3 b4a3 e2e3 d4e3 c1c2 e5e4 d1d2 e3e2 c2c3 e2e1
+random,alphabeta_eval,45,black,0,13,b1b2 e5e4 a1a2 d5d4 c1c2 c5c4 d1d2 c4c3 d2c3 a5a4 c3d4 a4a3 d4d5
+random,alphabeta_eval,46,white,0,14,b1b2 d5d4 b2b3 b5b4 e1e2 e5e4 a1a2 e4e3 c1c2 d4d3 d1d2 d3e2 d2d3 e2e1
+random,alphabeta_eval,47,black,1,20,a1a2 e5e4 e1e2 e4e3 b1b2 b5b4 d1d2 e3d2 c1d2 c5c4 a2a3 b4b3 d2d3 a5a4 d3d4 c4c3 b2c3 b3b2 e2e3 b2b1
+random,alphabeta_eval,48,white,0,14,e1e2 e5e4 d1d2 c5c4 d2d3 c4d3 e2e3 b5b4 b1b2 b4b3 a1a2 b3a2 b2b3 a2a1
+random,alphabeta_eval,49,black,0,19,b1b2 e5e4 e1e2 d5d4 a1a2 a5a4 c1c2 d4d3 e2d3 e4e3 c2c3 e3e2 d1e2 a4a3 b2a3 c5c4 d3d4 b5b4 a3b4
+random,alphabeta_eval,50,white,0,12,a1a2 b5b4 c1c2 a5a4 b1b2 c5c4 c2c3 b4b3 d1d2 b3a2 b2b3 a2a1
+random,alphabeta_eval,51,black,0,15,b1b2 d5d4 a1a2 e5e4 d1d2 b5b4 e1e2 b4b3 a2b3 e4e3 d2d3 c5c4 b3c4 a5a4 c4c5
+random,alphabeta_eval,52,white,0,16,e1e2 a5a4 a1a2 c5c4 b1b2 e5e4 e2e3 b5b4 d1d2 a4a3 d2d3 e4d3 c1c2 d3c2 e3e4 c2c1
+random,alphabeta_eval,53,black,0,15,c1c2 c5c4 d1d2 b5b4 a1a2 a5a4 c2c3 b4c3 d2c3 e5e4 a2a3 d5d4 c3d4 c4c3 d4d5
+random,alphabeta_eval,54,white,0,16,c1c2 c5c4 a1a2 e5e4 d1d2 a5a4 d2d3 c4d3 a2a3 d5d4 c2c3 d4c3 b1b2 c3c2 b2b3 c2c1
+random,alphabeta_eval,55,black,0,15,d1d2 d5d4 a1a2 c5c4 c1c2 b5b4 b1b2 e5e4 a2a3 c4c3 d2c3 b4a3 c3d4 e4e3 d4d5
+random,alphabeta_eval,56,white,0,16,a1a2 b5b4 c1c2 d5d4 a2a3 b4a3 c2c3 d4c3 d1d2 c3d2 e1d2 c5c4 b1b2 a3b2 d2d3 c4d3
+random,alphabeta_eval,57,black,0,13,b1b2 b5b4 e1e2 b4b3 d1d2 e5e4 e2e3 a5a4 d2d3 a4a3 d3e4 c5c4 e4d5
+random,alphabeta_eval,58,white,0,16,b1b2 b5b4 c1c2 e5e4 e1e2 a5a4 b2b3 a4a3 e2e3 c5c4 c2c3 c4b3 a1a2 b3a2 d1d2 a2a1
+random,alphabeta_eval,59,black,0,17,d1d2 d5d4 b1b2 a5a4 a1a2 a4a3 b2a3 e5e4 c1c2 c5c4 e1e2 e4e3 d2e3 c4c3 e3d4 b5b4 a3b4
+random,alphabeta_eval,60,white,0,18,c1c2 e5e4 e1e2 d5d4 b1b2 e4e3 a1a2 a5a4 c2c3 d4c3 b2c3 a4a3 c3c4 b5c4 d1d2 e3d2 e2e3 d2d1
+random,alphabeta_eval,61,black,0,13,b1b2 c5c4 a1a2 a5a4 d1d2 c4c3 d2c3 d5d4 c1c2 a4a3 c3d4 a3b2 d4d5
+random,alphabeta_eval,62,white,0,14,e1e2 c5c4 b1b2 b5b4 a1a2 d5d4 e2e3 d4e3 b2b3 c4b3 d1d2 b3a2 d2e3 a2a1
+random,alphabeta_eval,63,black,0,17,e1e2 e5e4 d1d2 b5b4 b1b2 e4e3 d2e3 c5c4 a1a2 a5a4 c1c2 a4a3 b2a3 b4b3 a3a4 d5d4 a4a5
+random,alphabeta_eval,64,white,0,12,b1b2 b5b4 d1d2 e5e4 e1e2 a5a4 a1a2 b4b3 e2e3 b3a2 c1c2 a2a1
+random,alphabeta_eval,65,black,0,11,a1a2 b5b4 c1c2 c5c4 d1d2 b4b3 a2b3 d5d4 b3c4 e5e4 c4c5
+random,alphabeta_eval,66,white,0,12,a1a2 d5d4 a2a3 a5a4 d1d2 c5c4 e1e2 d4d3 c1c2 d3e2 b1b2 e2e1
+random,alphabeta_eval,67,black,0,9,a1a2 a5a4 b1b2 a4a3 b2a3 b5b4 a3a4 e5e4 a4a5
+random,alphabeta_eval,68,white,0,16,a1a2 b5b4 b1b2 e5e4 e1e2 c5c4 c1c2 d5d4 c2c3 b4c3 b2c3 d4c3 d1d2 c3c2 e2e3 c2c1
+random,alphabeta_eval,69,black,0,15,e1e2 c5c4 b1b2 b5b4 d1d2 e5e4 c1c2 e4e3 d2e3 c4c3 b2b3 d5d4 e3d4 a5a4 d4d5
+random,alphabeta_eval,70,white,0,16,d1d2 c5c4 a1a2 a5a4 a2a3 d5d4 d2d3 c4d3 c1c2 e5e4 c2c3 d4c3 b1b2 c3b2 e1e2 d3e2
+random,alphabeta_eval,71,black,0,17,a1a2 a5a4 c1c2 d5d4 e1e2 c5c4 b1b2 d4d3 c2d3 c4c3 b2c3 a4a3 e2e3 b5b4 c3c4 b4b3 c4c5
+random,alphabeta_eval,72,white,0,12,e1e2 a5a4 a1a2 d5d4 c1c2 c5c4 d1d2 c4c3 e2e3 c3d2 c2c3 d2d1
+random,alphabeta_eval,73,black,0,17,b1b2 b5b4 e1e2 a5a4 a1a2 a4a3 d1d2 d5d4 b2b3 e5e4 d2d3 e4e3 c1c2 c5c4 b3c4 b4b3 c4c5
+random,alphabeta_eval,74,white,0,12,e1e2 b5b4 a1a2 e5e4 e2e3 a5a4 a2a3 b4a3 b1b2 a3a2 c1c2 a2a1
+random,alphabeta_eval,75,black,0,11,e1e2 c5c4 a1a2 c4c3 d1d2 e5e4 d2c3 d5d4 c3d4 e4e3 d4d5
+random,alphabeta_eval,76,white,0,14,d1d2 a5a4 d2d3 e5e4 a1a2 e4d3 b1b2 d5d4 a2a3 c5c4 c1c2 d3c2 e1e2 c2c1
+random,alphabeta_eval,77,black,0,13,c1c2 a5a4 b1b2 e5e4 a1a2 c5c4 e1e2 b5b4 a2a3 c4c3 a3b4 a4a3 b4b5
+random,alphabeta_eval,78,white,0,16,e1e2 b5b4 d1d2 e5e4 a1a2 d5d4 a2a3 b4a3 c1c2 a5a4 e2e3 d4e3 c2c3 e3d2 b1b2 d2d1
+random,alphabeta_eval,79,black,0,19,e1e2 e5e4 c1c2 a5a4 d1d2 e4e3 d2e3 b5b4 b1b2 b4b3 c2c3 c5c4 e3e4 d5e4 e2e3 a4a3 b2a3 b3b2 a1b2
+random,alphabeta_eval,80,white,0,16,e1e2 a5a4 a1a2 d5d4 e2e3 d4e3 a2a3 e5e4 b1b2 b5b4 c1c2 b4a3 d1d2 e3e2 b2a3 e2e1
+random,alphabeta_eval,81,black,0,17,a1a2 c5c4 a2a3 d5d4 b1b2 d4d3 c1c2 d3c2 d1c2 b5b4 e1e2 e5e4 e2e3 c4c3 a3b4 c3b2 b4a5
+random,alphabeta_eval,82,white,0,14,b1b2 b5b4 a1a2 d5d4 e1e2 c5c4 e2e3 d4e3 a2a3 b4a3 b2b3 a3a2 b3c4 a2a1
+random,alphabeta_eval,83,black,0,13,b1b2 c5c4 a1a2 b5b4 c1c2 a5a4 e1e2 e5e4 a2a3 d5d4 a3b4 c4c3 b4b5
+random,alphabeta_eval,84,white,0,16,c1c2 a5a4 c2c3 e5e4 b1b2 b5b4 d1d2 b4c3 b2c3 a4a3 d2d3 e4d3 e1e2 d3d2 a1a2 d2d1
+random,alphabeta_eval,85,black,0,17,d1d2 a5a4 b1b2 a4a3 b2a3 d5d4 e1e2 e5e4 a1a2 c5c4 c1c2 c4c3 d2c3 d4c3 e2e3 b5b4 a3b4
+random,alphabeta_eval,86,white,0,20,d1d2 b5b4 c1c2 a5a4 e1e2 a4a3 d2d3 e5e4 e2e3 c5c4 a1a2 e4d3 c2d3 c4d3 e3e4 d5e4 b1b2 e4e3 b2b3 e3e2
+random,alphabeta_eval,87,black,0,13,e1e2 a5a4 e2e3 c5c4 b1b2 e5e4 d1d2 a4a3 b2a3 b5b4 a3b4 c4c3 b4b5
+random,alphabeta_eval,88,white,0,16,c1c2 e5e4 d1d2 a5a4 c2c3 a4a3 a1a2 b5b4 c3c4 d5c4 d2d3 c4d3 e1e2 d3d2 b1b2 d2d1
+random,alphabeta_eval,89,black,0,13,a1a2 b5b4 d1d2 a5a4 c1c2 c5c4 e1e2 e5e4 c2c3 a4a3 c3b4 e4e3 b4b5
+random,alphabeta_eval,90,white,0,14,b1b2 a5a4 d1d2 b5b4 a1a2 e5e4 e1e2 d5d4 e2e3 d4e3 b2b3 e3e2 b3a4 e2e1
+random,alphabeta_eval,91,black,0,19,a1a2 e5e4 d1d2 a5a4 e1e2 a4a3 b1b2 a3b2 c1b2 d5d4 d2d3 e4d3 e2d3 b5b4 b2b3 c5c4 b3c4 b4b3 c4c5
+random,alphabeta_eval,92,white,0,12,a1a2 e5e4 b1b2 c5c4 d1d2 a5a4 d2d3 c4d3 e1e2 d3e2 b2b3 e2e1
+random,alphabeta_eval,93,black,0,13,d1d2 b5b4 e1e2 e5e4 a1a2 a5a4 c1c2 e4e3 d2e3 a4a3 e3e4 c5c4 e4e5
+random,alphabeta_eval,94,white,0,8,c1c2 a5a4 a1a2 a4a3 b1b2 a3b2 e1e2 b2b1
+random,alphabeta_eval,95,black,0,17,e1e2 c5c4 c1c2 d5d4 d1d2 a5a4 e2e3 d4e3 d2e3 a4a3 b1b2 a3b2 a1b2 c4c3 b2b3 e5e4 b3b4
+random,alphabeta_eval,96,white,0,14,c1c2 c5c4 b1b2 a5a4 a1a2 d5d4 b2b3 e5e4 e1e2 a4b3 a2a3 b3b2 e2e3 b2b1
+random,alphabeta_eval,97,black,0,11,c1c2 c5c4 a1a2 e5e4 d1d2 b5b4 c2c3 e4e3 c3b4 c4c3 b4a5
+random,alphabeta_eval,98,white,1,17,b1b2 c5c4 c1c2 a5a4 e1e2 e5e4 a1a2 d5d4 c2c3 d4d3 e2d3 e4d3 d1d2 a4a3 b2a3 b5b4 a3b4
+random,alphabeta_eval,99,black,0,11,b1b2 c5c4 a1a2 c4c3 b2c3 e5e4 a2a3 d5d4 c3d4 a5a4 d4d5
+random,alphabeta_adv,0,white,0,12,b1b2 c5c4 e1e2 b5b4 c1c2 d5d4 b2b3 c4c3 d1d2 c3d2 e2e3 d2d1
+random,alphabeta_adv,1,black,0,13,b1b2 d5d4 e1e2 e5e4 b2b3 b5b4 c1c2 e4e3 a1a2 a5a4 b3a4 b4b3 a4a5
+random,alphabeta_adv,2,white,0,20,c1c2 e5e4 a1a2 e4e3 d1d2 e3e2 d2d3 d5d4 a2a3 c5c4 d3c4 b5c4 b1b2 a5a4 c2c3 d4d3 b2b3 d3d2 b3a4 d2e1
+random,alphabeta_adv,3,black,0,11,c1c2 a5a4 d1d2 b5b4 d2d3 b4b3 c2b3 c5c4 b3a4 c4c3 a4a5
+random,alphabeta_adv,4,white,0,12,e1e2 c5c4 b1b2 d5d4 a1a2 b5b4 d1d2 d4d3 c1c2 d3c2 b2b3 c2c1
+random,alphabeta_adv,5,black,0,15,e1e2 a5a4 e2e3 a4a3 c1c2 c5c4 d1d2 e5e4 c2c3 a3a2 b1a2 d5d4 e3d4 b5b4 d4d5
+random,alphabeta_adv,6,white,0,12,a1a2 e5e4 c1c2 e4e3 c2c3 b5b4 b1b2 b4c3 a2a3 c3b2 d1d2 b2b1
+random,alphabeta_adv,7,black,0,15,a1a2 c5c4 a2a3 c4c3 e1e2 e5e4 d1d2 b5b4 a3a4 d5d4 d2c3 d4d3 c3b4 e4e3 b4a5
+random,alphabeta_adv,8,white,0,8,b1b2 c5c4 b2b3 c4b3 a1a2 b3a2 c1c2 a2a1
+random,alphabeta_adv,9,black,0,11,b1b2 c5c4 c1c2 a5a4 c2c3 d5d4 a1a2 e5e4 c3d4 a4a3 d4d5
+random,alphabeta_adv,10,white,0,14,e1e2 e5e4 c1c2 e4e3 a1a2 b5b4 c2c3 b4c3 a2a3 a5a4 b1b2 c3b2 d1d2 b2b1
+random,alphabeta_adv,11,black,0,19,d1d2 b5b4 c1c2 c5c4 c2c3 b4c3 d2c3 d5d4 b1b2 a5a4 e1e2 a4a3 c3d4 e5d4 b2a3 c4c3 a3a4 c3c2 a4a5
+random,alphabeta_adv,12,white,0,18,b1b2 e5e4 a1a2 e4e3 d1d2 e3e2 b2b3 c5c4 b3c4 b5c4 c1c2 a5a4 c2c3 a4a3 d2d3 c4d3 c3c4 d5c4
+random,alphabeta_adv,13,black,0,13,d1d2 c5c4 c1c2 b5b4 c2c3 b4b3 a1a2 b3b2 a2a3 d5d4 c3d4 a5a4 d4e5
+random,alphabeta_adv,14,white,0,16,d1d2 a5a4 d2d3 a4a3 e1e2 d5d4 b1b2 a3a2 e2e3 d4e3 d3d4 c5d4 b2b3 e3e2 b3b4 e2e1
+random,alphabeta_adv,15,black,0,11,c1c2 a5a4 a1a2 b5b4 d1d2 d5d4 d2d3 e5e4 d3e4 c5c4 e4e5
+random,alphabeta_adv,16,white,0,10,b1b2 e5e4 d1d2 d5d4 e1e2 d4d3 b2b3 d3e2 c1c2 e2e1
+random,alphabeta_adv,17,black,0,11,c1c2 b5b4 b1b2 e5e4 e1e2 e4e3 b2b3 c5c4 b3c4 d5d4 c4c5
+random,alphabeta_adv,18,white,0,14,b1b2 c5c4 e1e2 a5a4 d1d2 e5e4 b2b3 c4b3 e2e3 a4a3 a1a2 b3a2 d2d3 a2a1
+random,alphabeta_adv,19,black,0,13,a1a2 e5e4 e1e2 e4e3 b1b2 b5b4 d1d2 d5d4 d2d3 c5c4 d3c4 d4d3 c4c5
+random,alphabeta_adv,20,white,0,12,b1b2 d5d4 b2b3 b5b4 d1d2 d4d3 a1a2 e5e4 e1e2 d3e2 a2a3 e2e1
+random,alphabeta_adv,21,black,0,15,e1e2 c5c4 e2e3 b5b4 c1c2 c4c3 b1b2 c3b2 a1b2 e5e4 b2b3 a5a4 b3a4 b4b3 a4a5
+random,alphabeta_adv,22,white,0,10,b1b2 b5b4 a1a2 a5a4 e1e2 b4b3 d1d2 b3a2 e2e3 a2a1
+random,alphabeta_adv,23,black,0,11,e1e2 e5e4 a1a2 b5b4 b1b2 d5d4 b2b3 c5c4 b3c4 a5a4 c4c5
+random,alphabeta_adv,24,white,0,14,c1c2 e5e4 c2c3 e4e3 b1b2 b5b4 c3c4 d5c4 e1e2 b4b3 a1a2 b3a2 d1d2 a2a1
+random,alphabeta_adv,25,black,0,15,b1b2 e5e4 e1e2 d5d4 b2b3 b5b4 c1c2 d4d3 c2d3 e4e3 a1a2 a5a4 b3a4 c5c4 a4a5
+random,alphabeta_adv,26,white,0,14,a1a2 b5b4 c1c2 e5e4 e1e2 a5a4 c2c3 b4c3 a2a3 e4e3 d1d2 c3d2 b1b2 d2d1
+random,alphabeta_adv,27,black,0,17,b1b2 a5a4 a1a2 a4a3 b2a3 e5e4 e1e2 d5d4 d1d2 c5c4 c1c2 c4c3 d2c3 e4e3 c3d4 b5b4 a3b4
+random,alphabeta_adv,28,white,0,10,c1c2 b5b4 a1a2 c5c4 a2a3 b4a3 b1b2 a3b2 c2c3 b2b1
+random,alphabeta_adv,29,black,0,11,b1b2 c5c4 e1e2 c4c3 b2c3 d5d4 d1d2 e5e4 c3d4 b5b4 d4d5
+random,alphabeta_adv,30,white,0,10,e1e2 e5e4 c1c2 e4e3 c2c3 c5c4 d1d2 e3d2 e2e3 d2d1
+random,alphabeta_adv,31,black,0,13,b1b2 b5b4 e1e2 a5a4 e2e3 e5e4 a1a2 a4a3 b2a3 b4b3 a3a4 b3b2 a4a5
+random,alphabeta_adv,32,white,0,14,d1d2 b5b4 a1a2 a5a4 c1c2 a4a3 e1e2 c5c4 c2c3 b4c3 e2e3 c3d2 b1b2 d2d1
+random,alphabeta_adv,33,black,0,11,c1c2 d5d4 a1a2 b5b4 b1b2 c5c4 b2b3 a5a4 b3a4 b4b3 a4a5
+random,alphabeta_adv,34,white,0,16,e1e2 a5a4 e2e3 a4a3 b1b2 a3a2 c1c2 e5e4 c2c3 b5b4 c3c4 d5c4 b2b3 c4c3 d1d2 c3d2
+random,alphabeta_adv,35,black,0,13,c1c2 e5e4 a1a2 c5c4 e1e2 e4e3 c2c3 b5b4 b1b2 a5a4 c3b4 d5d4 b4b5
+random,alphabeta_adv,36,white,0,12,a1a2 a5a4 a2a3 b5b4 e1e2 b4a3 d1d2 c5c4 b1b2 a3a2 d2d3 a2a1
+random,alphabeta_adv,37,black,0,11,d1d2 a5a4 a1a2 b5b4 d2d3 b4b3 a2b3 d5d4 b3a4 e5e4 a4a5
+random,alphabeta_adv,38,white,0,14,a1a2 a5a4 c1c2 a4a3 e1e2 d5d4 e2e3 d4e3 c2c3 c5c4 d1d2 e3e2 d2d3 e2e1
+random,alphabeta_adv,39,black,0,15,a1a2 a5a4 d1d2 c5c4 e1e2 a4a3 e2e3 e5e4 b1b2 b5b4 b2a3 d5d4 e3d4 c4c3 d4d5
+random,alphabeta_adv,40,white,0,16,d1d2 e5e4 d2d3 e4d3 c1c2 c5c4 c2c3 b5b4 c3b4 a5b4 b1b2 b4b3 a1a2 b3a2 e1e2 a2a1
+random,alphabeta_adv,41,black,0,13,d1d2 e5e4 a1a2 d5d4 a2a3 a5a4 e1e2 e4e3 d2e3 c5c4 e3d4 c4c3 d4d5
+random,alphabeta_adv,42,white,0,12,b1b2 d5d4 a1a2 c5c4 e1e2 a5a4 e2e3 d4e3 d1d2 e3e2 b2b3 e2e1
+random,alphabeta_adv,43,black,0,13,d1d2 d5d4 a1a2 c5c4 a2a3 c4c3 d2d3 a5a4 c1c2 e5e4 d3e4 d4d3 e4e5
+random,alphabeta_adv,44,white,1,19,c1c2 a5a4 e1e2 a4a3 b1b2 a3a2 e2e3 b5b4 c2c3 e5e4 c3b4 c5b4 b2b3 d5d4 e3d4 e4e3 d1d2 e3d2 d4d5
+random,alphabeta_adv,45,black,0,13,b1b2 e5e4 e1e2 a5a4 a1a2 d5d4 a2a3 b5b4 b2b3 a4b3 a3a4 e4e3 a4a5
+random,alphabeta_adv,46,white,1,17,c1c2 c5c4 c2c3 b5b4 d1d2 b4b3 a1a2 b3b2 e1e2 a5a4 a2a3 d5d4 d2d3 e5e4 c3d4 e4e3 d3c4
+random,alphabeta_adv,47,black,0,13,b1b2 b5b4 e1e2 c5c4 e2e3 a5a4 c1c2 a4a3 b2a3 c4c3 a3b4 d5d4 b4b5
+random,alphabeta_adv,48,white,0,18,c1c2 e5e4 c2c3 e4e3 b1b2 c5c4 d1d2 e3e2 b2b3 c4b3 d2d3 a5a4 d3d4 a4a3 a1a2 b3b2 c3c4 b5c4
+random,alphabeta_adv,49,black,0,15,b1b2 e5e4 e1e2 e4e3 c1c2 d5d4 a1a2 c5c4 b2b3 d4d3 c2d3 b5b4 d3c4 a5a4 c4c5
+random,alphabeta_adv,50,white,0,12,c1c2 b5b4 a1a2 d5d4 a2a3 b4a3 e1e2 e5e4 b1b2 a3b2 c2c3 b2b1
+random,alphabeta_adv,51,black,0,11,c1c2 d5d4 e1e2 d4d3 c2d3 a5a4 e2e3 c5c4 d3d4 b5b4 d4d5
+random,alphabeta_adv,52,white,0,18,d1d2 a5a4 e1e2 a4a3 d2d3 c5c4 d3c4 d5c4 c1c2 c4c3 a1a2 b5b4 e2e3 e5e4 b1b2 a3b2 a2a3 b2b1
+random,alphabeta_adv,53,black,0,11,e1e2 d5d4 b1b2 b5b4 b2b3 d4d3 e2d3 c5c4 d3c4 e5e4 c4c5
+random,alphabeta_adv,54,white,0,14,a1a2 e5e4 a2a3 e4e3 c1c2 a5a4 e1e2 d5d4 c2c3 d4c3 d1d2 e3d2 e2e3 d2d1
+random,alphabeta_adv,55,black,0,15,c1c2 c5c4 e1e2 a5a4 a1a2 a4a3 c2c3 d5d4 d1d2 d4d3 e2d3 e5e4 d3d4 e4e3 d4d5
+random,alphabeta_adv,56,white,0,12,b1b2 d5d4 b2b3 a5a4 b3b4 c5b4 d1d2 d4d3 e1e2 d3e2 c1c2 e2e1
+random,alphabeta_adv,57,black,0,17,a1a2 d5d4 d1d2 e5e4 a2a3 b5b4 a3a4 b4b3 e1e2 b3b2 c1b2 d4d3 e2d3 e4e3 d2e3 c5c4 d3c4
+random,alphabeta_adv,58,white,0,10,d1d2 c5c4 d2d3 c4d3 b1b2 e5e4 c1c2 d3c2 a1a2 c2c1
+random,alphabeta_adv,59,black,0,17,c1c2 d5d4 b1b2 d4d3 c2d3 c5c4 e1e2 c4d3 e2d3 a5a4 d1d2 b5b4 a1a2 b4b3 a2a3 e5e4 d3e4
+random,alphabeta_adv,60,white,0,16,d1d2 e5e4 e1e2 a5a4 c1c2 a4a3 c2c3 d5d4 c3c4 b5c4 a1a2 e4e3 d2d3 c4c3 b1b2 c3b2
+random,alphabeta_adv,61,black,0,13,e1e2 c5c4 e2e3 a5a4 c1c2 c4c3 b1b2 b5b4 b2c3 a4a3 c3b4 e5e4 b4b5
+random,alphabeta_adv,62,white,0,16,b1b2 b5b4 c1c2 d5d4 e1e2 c5c4 b2b3 c4c3 e2e3 d4e3 a1a2 e5e4 d1d2 e3d2 a2a3 d2d1
+random,alphabeta_adv,63,black,0,15,a1a2 c5c4 a2a3 a5a4 e1e2 d5d4 b1b2 e5e4 d1d2 e4e3 d2e3 b5b4 e3e4 c4c3 e4e5
+random,alphabeta_adv,64,white,0,14,a1a2 d5d4 a2a3 c5c4 d1d2 b5b4 e1e2 b4a3 c1c2 e5e4 b1b2 a3b2 c2c3 b2b1
+random,alphabeta_adv,65,black,0,11,b1b2 d5d4 d1d2 c5c4 a1a2 d4d3 b2b3 a5a4 b3a4 c4c3 a4b5
+random,alphabeta_adv,66,white,0,16,b1b2 a5a4 c1c2 e5e4 c2c3 e4e3 d1d2 e3e2 c3c4 b5c4 b2b3 a4b3 d2d3 c4d3 a1a2 b3a2
+random,alphabeta_adv,67,black,0,15,e1e2 a5a4 a1a2 d5d4 d1d2 d4d3 e2d3 b5b4 b1b2 b4b3 a2a3 e5e4 d3e4 c5c4 e4e5
+random,alphabeta_adv,68,white,0,10,a1a2 a5a4 a2a3 b5b4 d1d2 b4a3 b1b2 a3a2 e1e2 a2a1
+random,alphabeta_adv,69,black,0,13,d1d2 c5c4 e1e2 a5a4 e2e3 a4a3 a1a2 c4c3 d2c3 d5d4 c3d4 b5b4 d4d5
+random,alphabeta_adv,70,white,0,10,d1d2 a5a4 b1b2 b5b4 c1c2 b4b3 a1a2 b3a2 d2d3 a2a1
+random,alphabeta_adv,71,black,0,13,c1c2 b5b4 a1a2 b4b3 a2b3 d5d4 d1d2 d4d3 c2d3 e5e4 d3e4 a5a4 e4e5
+random,alphabeta_adv,72,white,0,16,a1a2 b5b4 c1c2 a5a4 e1e2 e5e4 b1b2 a4a3 b2a3 b4a3 e2e3 d5d4 d1d2 d4d3 c2c3 c5c4
+random,alphabeta_adv,73,black,0,11,c1c2 b5b4 a1a2 a5a4 b1b2 b4b3 c2b3 c5c4 b3b4 a4a3 b4b5
+random,alphabeta_adv,74,white,0,16,a1a2 e5e4 a2a3 e4e3 d1d2 e3e2 a3a4 b5a4 c1c2 a4a3 d2d3 d5d4 b1b2 a3a2 c2c3 a2a1
+random,alphabeta_adv,75,black,0,11,a1a2 d5d4 d1d2 b5b4 d2d3 a5a4 c1c2 e5e4 d3e4 c5c4 e4e5
+random,alphabeta_adv,76,white,0,10,c1c2 b5b4 e1e2 e5e4 a1a2 e4e3 d1d2 e3d2 b1b2 d2d1
+random,alphabeta_adv,77,black,0,11,e1e2 a5a4 a1a2 d5d4 d1d2 b5b4 d2d3 c5c4 d3c4 b4b3 c4c5
+random,alphabeta_adv,78,white,0,10,e1e2 e5e4 c1c2 e4e3 c2c3 b5b4 d1d2 e3d2 b1b2 d2d1
+random,alphabeta_adv,79,black,0,17,d1d2 a5a4 a1a2 b5b4 d2d3 a4a3 b1b2 b4b3 d3d4 e5d4 b2a3 b3b2 c1b2 c5c4 a3a4 c4c3 a4a5
+random,alphabeta_adv,80,white,0,16,a1a2 b5b4 b1b2 a5a4 b2b3 a4a3 c1c2 d5d4 d1d2 e5e4 e1e2 d4d3 c2c3 d3e2 c3b4 e2e1
+random,alphabeta_adv,81,black,0,17,c1c2 e5e4 a1a2 a5a4 e1e2 e4e3 a2a3 b5b4 a3b4 c5b4 b1b2 d5d4 b2b3 d4d3 b3a4 d3c2 a4a5
+random,alphabeta_adv,82,white,0,16,e1e2 b5b4 b1b2 e5e4 e2e3 d5d4 c1c2 a5a4 e3d4 c5d4 d1d2 e4e3 d2d3 e3e2 c2c3 e2e1
+random,alphabeta_adv,83,black,0,11,c1c2 e5e4 b1b2 e4e3 e1e2 b5b4 b2b3 c5c4 b3c4 d5d4 c4c5
+random,alphabeta_adv,84,white,0,10,a1a2 e5e4 b1b2 e4e3 e1e2 b5b4 d1d2 e3d2 b2b3 d2d1
+random,alphabeta_adv,85,black,0,15,c1c2 d5d4 e1e2 b5b4 b1b2 e5e4 b2b3 e4e3 a1a2 d4d3 c2d3 a5a4 b3a4 b4b3 a4a5
+random,alphabeta_adv,86,white,0,14,e1e2 d5d4 e2e3 d4e3 c1c2 c5c4 c2c3 b5b4 b1b2 b4b3 d1d2 e3d2 a1a2 d2d1
+random,alphabeta_adv,87,black,0,17,e1e2 e5e4 a1a2 a5a4 c1c2 d5d4 a2a3 e4e3 b1b2 c5c4 c2c3 d4c3 b2c3 b5b4 c3b4 c4c3 b4b5
+random,alphabeta_adv,88,white,0,14,e1e2 c5c4 d1d2 d5d4 b1b2 d4d3 e2e3 e5e4 b2b3 c4b3 c1c2 d3c2 a1a2 c2c1
+random,alphabeta_adv,89,black,0,15,d1d2 a5a4 a1a2 c5c4 a2a3 d5d4 e1e2 d4d3 e2d3 c4c3 d2c3 b5b4 c3b4 e5e4 d3e4
+random,alphabeta_adv,90,white,0,16,e1e2 a5a4 b1b2 d5d4 a1a2 e5e4 a2a3 d4d3 e2d3 e4d3 d1d2 c5c4 c1c2 d3c2 b2b3 c2c1
+random,alphabeta_adv,91,black,0,13,a1a2 c5c4 a2a3 d5d4 c1c2 b5b4 a3a4 d4d3 c2d3 e5e4 d3e4 b4b3 e4e5
+random,alphabeta_adv,92,white,0,10,c1c2 c5c4 e1e2 b5b4 c2c3 b4c3 d1d2 c3d2 b1b2 d2d1
+random,alphabeta_adv,93,black,0,11,e1e2 d5d4 d1d2 b5b4 d2d3 a5a4 c1c2 e5e4 d3e4 a4a3 e4e5
+random,alphabeta_adv,94,white,0,8,b1b2 a5a4 b2b3 a4b3 a1a2 b3a2 e1e2 a2a1
+random,alphabeta_adv,95,black,0,15,b1b2 c5c4 c1c2 c4c3 b2c3 a5a4 e1e2 a4a3 e2e3 e5e4 a1a2 b5b4 c3b4 d5d4 b4b5
+random,alphabeta_adv,96,white,0,16,e1e2 c5c4 e2e3 d5d4 b1b2 d4e3 c1c2 b5b4 b2b3 c4b3 c2c3 b4c3 a1a2 b3b2 d1d2 b2b1
+random,alphabeta_adv,97,black,0,13,c1c2 d5d4 d1d2 a5a4 a1a2 e5e4 d2d3 e4d3 c2d3 c5c4 d3c4 d4d3 c4b5
+random,alphabeta_adv,98,white,0,12,b1b2 e5e4 a1a2 e4e3 c1c2 d5d4 c2c3 d4c3 e1e2 c3b2 a2a3 b2b1
+random,alphabeta_adv,99,black,0,17,c1c2 e5e4 a1a2 d5d4 a2a3 c5c4 b1b2 a5a4 c2c3 d4d3 d1d2 e4e3 d2e3 b5b4 e3e4 b4b3 e4e5
+bfs,alphabeta_eval,0,white,0,8,a1a2 b5b4 a2a3 b4a3 b1b2 a3a2 c1c2 a2a1
+bfs,alphabeta_eval,1,black,0,15,a1a2 d5d4 a2a3 c5c4 b1b2 c4c3 e1e2 c3c2 d1c2 e5e4 c2c3 b5b4 c3d4 e4e3 d4d5
+bfs,alphabeta_eval,2,white,0,14,e1e2 a5a4 e2e3 b5b4 e3e4 d5e4 c1c2 a4a3 d1d2 e4e3 a1a2 e3d2 c2c3 d2d1
+bfs,alphabeta_eval,3,black,0,17,c1c2 a5a4 d1d2 d5d4 b1b2 d4d3 c2d3 c5c4 e1e2 c4d3 e2d3 b5b4 a1a2 e5e4 d3d4 b4b3 d4d5
+bfs,alphabeta_eval,4,white,0,14,c1c2 e5e4 c2c3 e4e3 c3c4 b5c4 a1a2 a5a4 e1e2 a4a3 d1d2 e3d2 e2e3 d2d1
+bfs,alphabeta_eval,5,black,0,13,e1e2 d5d4 d1d2 b5b4 c1c2 b4b3 c2b3 d4d3 e2d3 c5c4 b3c4 e5e4 c4c5
+bfs,alphabeta_eval,6,white,0,14,a1a2 a5a4 c1c2 c5c4 d1d2 e5e4 d2d3 c4d3 a2a3 d5d4 b1b2 d3c2 b2b3 c2c1
+bfs,alphabeta_eval,7,black,0,13,c1c2 c5c4 a1a2 a5a4 e1e2 b5b4 d1d2 c4c3 d2c3 e5e4 c3b4 a4a3 b4b5
+bfs,alphabeta_eval,8,white,0,14,c1c2 e5e4 e1e2 a5a4 e2e3 d5d4 e3d4 c5d4 c2c3 d4c3 d1d2 c3d2 a1a2 d2d1
+bfs,alphabeta_eval,9,black,0,17,d1d2 c5c4 e1e2 b5b4 c1c2 c4c3 d2c3 b4c3 e2e3 e5e4 b1b2 c3b2 a1b2 d5d4 e3d4 a5a4 d4d5
+bfs,alphabeta_eval,10,white,0,14,d1d2 a5a4 b1b2 b5b4 b2b3 a4b3 e1e2 c5c4 e2e3 e5e4 a1a2 b3a2 d2d3 a2a1
+bfs,alphabeta_eval,11,black,0,15,e1e2 c5c4 e2e3 e5e4 d1d2 b5b4 c1c2 a5a4 b1b2 a4a3 b2a3 c4c3 a3a4 c3d2 a4a5
+bfs,alphabeta_eval,12,white,0,18,d1d2 b5b4 b1b2 e5e4 b2b3 c5c4 b3c4 d5c4 c1c2 a5a4 c2c3 b4b3 d2d3 e4d3 e1e2 d3d2 e2e3 d2d1
+bfs,alphabeta_eval,13,black,0,17,c1c2 e5e4 a1a2 b5b4 b1b2 b4b3 c2b3 e4e3 d1d2 e3d2 e1d2 d5d4 d2d3 c5c4 b3c4 a5a4 a2a3
+bfs,alphabeta_eval,14,white,0,16,c1c2 b5b4 a1a2 c5c4 a2a3 b4a3 c2c3 d5d4 c3d4 e5d4 e1e2 c4c3 b1b2 c3b2 d1d2 b2b1
+bfs,alphabeta_eval,15,black,0,17,e1e2 e5e4 b1b2 d5d4 c1c2 e4e3 a1a2 a5a4 c2c3 b5b4 c3c4 d4d3 e2d3 e3e2 d1e2 a4a3 b2b3
+bfs,alphabeta_eval,16,white,0,16,b1b2 d5d4 c1c2 e5e4 a1a2 a5a4 a2a3 b5b4 a3b4 c5b4 b2b3 a4b3 e1e2 b3b2 c2c3 b2b1
+bfs,alphabeta_eval,17,black,0,13,e1e2 d5d4 c1c2 c5c4 d1d2 e5e4 a1a2 c4c3 d2d3 a5a4 d3e4 b5b4 e4e5
+bfs,alphabeta_eval,18,white,0,12,e1e2 b5b4 e2e3 a5a4 e3e4 d5e4 a1a2 e4e3 d1d2 e3e2 c1c2 e2e1
+bfs,alphabeta_eval,19,black,0,17,e1e2 c5c4 b1b2 b5b4 e2e3 a5a4 c1c2 e5e4 a1a2 b4b3 a2a3 b3c2 d1c2 c4c3 b2c3 d5d4 c3d4
+bfs,alphabeta_eval,20,white,0,12,d1d2 d5d4 e1e2 b5b4 c1c2 c5c4 c2c3 b4c3 a1a2 c3d2 b1b2 d2d1
+bfs,alphabeta_eval,21,black,0,17,c1c2 a5a4 d1d2 c5c4 b1b2 c4c3 b2c3 a4a3 e1e2 d5d4 a1a2 d4d3 c2d3 b5b4 c3c4 e5e4 c4c5
+bfs,alphabeta_eval,22,white,0,16,c1c2 a5a4 b1b2 e5e4 d1d2 b5b4 d2d3 e4e3 d3d4 c5d4 e1e2 a4a3 b2b3 a3a2 c2c3 d4c3
+bfs,alphabeta_eval,23,black,1,16,a1a2 a5a4 d1d2 d5d4 c1c2 b5b4 e1e2 c5c4 e2e3 b4b3 e3e4 b3a2 b1a2 a4a3 d2d3 c4c3
+bfs,alphabeta_eval,24,white,0,10,d1d2 e5e4 c1c2 d5d4 d2d3 e4d3 e1e2 d3d2 b1b2 d2d1
+bfs,alphabeta_eval,25,black,0,11,b1b2 d5d4 a1a2 c5c4 e1e2 b5b4 b2b3 d4d3 b3c4 d3d2 c4c5
+bfs,alphabeta_eval,26,white,0,12,a1a2 d5d4 b1b2 b5b4 d1d2 e5e4 a2a3 b4b3 c1c2 b3c2 d2d3 c2c1
+bfs,alphabeta_eval,27,black,0,13,c1c2 d5d4 b1b2 c5c4 d1d2 a5a4 e1e2 b5b4 d2d3 a4a3 d3c4 a3b2 c4c5
+bfs,alphabeta_eval,28,white,0,16,a1a2 a5a4 d1d2 b5b4 d2d3 c5c4 d3d4 e5d4 a2a3 b4a3 e1e2 d4d3 c1c2 d3d2 c2c3 d2d1
+bfs,alphabeta_eval,29,black,0,13,e1e2 b5b4 c1c2 e5e4 a1a2 a5a4 d1d2 e4e3 d2e3 d5d4 e3e4 d4d3 e4e5
+bfs,alphabeta_eval,30,white,0,14,c1c2 c5c4 b1b2 a5a4 c2c3 d5d4 c3d4 e5d4 d1d2 d4d3 e1e2 d3e2 b2b3 e2e1
+bfs,alphabeta_eval,31,black,0,11,c1c2 c5c4 b1b2 d5d4 a1a2 c4c3 b2c3 b5b4 c3c4 a5a4 c4c5
+bfs,alphabeta_eval,32,white,0,18,e1e2 d5d4 e2e3 d4e3 c1c2 b5b4 b1b2 c5c4 a1a2 c4c3 b2b3 e5e4 a2a3 b4a3 b3b4 a5b4 d1d2 e3d2
+bfs,alphabeta_eval,33,black,0,19,b1b2 e5e4 c1c2 b5b4 d1d2 c5c4 c2c3 b4b3 e1e2 e4e3 d2e3 a5a4 e3e4 d5e4 e2e3 a4a3 b2a3 b3b2 a1b2
+bfs,alphabeta_eval,34,white,0,14,e1e2 a5a4 e2e3 a4a3 e3e4 d5e4 c1c2 b5b4 d1d2 e4e3 b1b2 e3e2 a1a2 e2e1
+bfs,alphabeta_eval,35,black,0,17,c1c2 d5d4 d1d2 c5c4 a1a2 e5e4 e1e2 e4e3 d2e3 d4e3 c2c3 a5a4 b1b2 b5b4 c3b4 c4c3 b4b5
+bfs,alphabeta_eval,36,white,0,18,d1d2 c5c4 e1e2 a5a4 a1a2 b5b4 e2e3 d5d4 e3d4 e5d4 d2d3 c4d3 b1b2 d3d2 c1d2 d4d3 a2a3 b4b3
+bfs,alphabeta_eval,37,black,0,13,a1a2 e5e4 b1b2 d5d4 e1e2 b5b4 d1d2 d4d3 e2d3 a5a4 d3e4 b4b3 e4e5
+bfs,alphabeta_eval,38,white,0,18,d1d2 d5d4 c1c2 e5e4 c2c3 a5a4 c3c4 b5c4 a1a2 e4e3 d2d3 c4d3 a2a3 c5c4 e1e2 d3e2 b1b2 e2e1
+bfs,alphabeta_eval,39,black,0,15,a1a2 d5d4 e1e2 d4d3 e2d3 c5c4 d3c4 b5c4 b1b2 c4c3 b2c3 a5a4 c3c4 e5e4 c4c5
+bfs,alphabeta_eval,40,white,0,14,c1c2 b5b4 d1d2 e5e4 b1b2 c5c4 e1e2 d5d4 a1a2 e4e3 c2c3 e3d2 c3b4 d2d1
+bfs,alphabeta_eval,41,black,0,17,c1c2 c5c4 e1e2 b5b4 d1d2 c4c3 d2d3 e5e4 d3d4 a5a4 e2e3 a4a3 a1a2 b4b3 a2b3 a3a2 b1a2
+bfs,alphabeta_eval,42,white,0,14,a1a2 c5c4 c1c2 b5b4 d1d2 e5e4 b1b2 d5d4 d2d3 c4d3 e1e2 d3d2 b2b3 d2d1
+bfs,alphabeta_eval,43,black,0,15,b1b2 d5d4 d1d2 a5a4 a1a2 e5e4 c1c2 d4d3 c2c3 c5c4 a2a3 b5b4 a3b4 a4a3 b4b5
+bfs,alphabeta_eval,44,white,0,12,a1a2 e5e4 e1e2 d5d4 d1d2 c5c4 c1c2 e4e3 b1b2 e3d2 a2a3 d2d1
+bfs,alphabeta_eval,45,black,0,15,b1b2 e5e4 a1a2 e4e3 c1c2 e3e2 d1e2 b5b4 e2e3 b4b3 a2b3 d5d4 e3e4 d4d3 e4e5
+bfs,alphabeta_eval,46,white,0,12,b1b2 c5c4 d1d2 a5a4 a1a2 d5d4 b2b3 a4b3 e1e2 b3a2 c1c2 a2a1
+bfs,alphabeta_eval,47,black,0,15,c1c2 e5e4 e1e2 d5d4 d1d2 b5b4 a1a2 e4e3 d2d3 a5a4 b1b2 c5c4 d3c4 d4d3 c4c5
+bfs,alphabeta_eval,48,white,0,14,a1a2 e5e4 b1b2 b5b4 a2a3 a5a4 a3b4 c5b4 c1c2 a4a3 d1d2 a3b2 e1e2 b2b1
+bfs,alphabeta_eval,49,black,0,15,a1a2 e5e4 e1e2 e4e3 b1b2 a5a4 d1d2 e3d2 c1d2 b5b4 b2b3 d5d4 b3a4 b4b3 a4a5
+bfs,alphabeta_eval,50,white,0,14,d1d2 d5d4 b1b2 c5c4 d2d3 c4d3 a1a2 b5b4 b2b3 e5e4 e1e2 d3e2 a2a3 e2e1
+bfs,alphabeta_eval,51,black,0,13,b1b2 c5c4 c1c2 a5a4 d1d2 b5b4 e1e2 d5d4 d2d3 e5e4 d3e4 b4b3 e4e5
+bfs,alphabeta_eval,52,white,0,14,a1a2 c5c4 e1e2 d5d4 c1c2 a5a4 b1b2 b5b4 c2c3 b4c3 a2a3 c3b2 d1d2 b2b1
+bfs,alphabeta_eval,53,black,0,17,e1e2 a5a4 e2e3 b5b4 d1d2 c5c4 a1a2 e5e4 b1b2 c4c3 b2c3 b4b3 a2a3 b3b2 c1b2 d5d4 c3d4
+bfs,alphabeta_eval,54,white,0,10,a1a2 c5c4 b1b2 b5b4 d1d2 b4b3 c1c2 b3c2 b2b3 c2c1
+bfs,alphabeta_eval,55,black,0,11,d1d2 b5b4 a1a2 c5c4 e1e2 d5d4 e2e3 e5e4 e3d4 c4c3 d4d5
+bfs,alphabeta_eval,56,white,0,18,a1a2 b5b4 e1e2 a5a4 d1d2 c5c4 d2d3 a4a3 d3d4 e5d4 b1b2 c4c3 b2a3 b4a3 e2e3 d4e3 c1c2 e3e2
+bfs,alphabeta_eval,57,black,0,13,a1a2 b5b4 d1d2 d5d4 c1c2 b4b3 a2b3 d4d3 c2d3 a5a4 b3a4 e5e4 a4a5
+bfs,alphabeta_eval,58,white,0,10,d1d2 b5b4 a1a2 c5c4 b1b2 b4b3 d2d3 b3a2 d3d4 a2a1
+bfs,alphabeta_eval,59,black,0,13,d1d2 a5a4 b1b2 a4a3 b2a3 d5d4 c1c2 d4d3 c2d3 b5b4 a3a4 e5e4 a4a5
+bfs,alphabeta_eval,60,white,1,19,b1b2 b5b4 a1a2 d5d4 a2a3 e5e4 a3b4 c5b4 c1c2 d4d3 c2d3 e4d3 b2b3 d3d2 e1e2 a5a4 b3a4 b4b3 a4a5
+bfs,alphabeta_eval,61,black,0,17,d1d2 c5c4 a1a2 a5a4 b1b2 c4c3 d2c3 d5d4 c1c2 a4a3 c3d4 e5d4 b2a3 b5b4 a3b4 d4d3 c2d3
+bfs,alphabeta_eval,62,white,1,19,e1e2 c5c4 d1d2 d5d4 a1a2 b5b4 e2e3 a5a4 e3d4 e5d4 c1c2 d4d3 c2c3 b4b3 a2b3 c4b3 c3c4 b3b2 c4c5
+bfs,alphabeta_eval,63,black,0,13,d1d2 a5a4 b1b2 b5b4 e1e2 d5d4 c1c2 d4d3 e2d3 c5c4 d3c4 e5e4 c4c5
+bfs,alphabeta_eval,64,white,0,18,b1b2 e5e4 c1c2 d5d4 e1e2 c5c4 a1a2 b5b4 d1d2 a5a4 c2c3 d4c3 b2c3 b4b3 a2a3 b3b2 e2e3 b2b1
+bfs,alphabeta_eval,65,black,0,13,e1e2 a5a4 c1c2 c5c4 b1b2 b5b4 e2e3 b4b3 c2b3 c4c3 b3a4 c3c2 a4a5
+bfs,alphabeta_eval,66,white,0,16,b1b2 c5c4 c1c2 d5d4 b2b3 a5a4 b3a4 b5a4 e1e2 e5e4 c2c3 d4c3 d1d2 c3d2 e2e3 d2d1
+bfs,alphabeta_eval,67,black,0,13,c1c2 e5e4 e1e2 a5a4 b1b2 a4a3 b2a3 c5c4 e2e3 d5d4 e3d4 c4c3 d4d5
+bfs,alphabeta_eval,68,white,0,8,d1d2 d5d4 b1b2 d4d3 e1e2 d3e2 c1c2 e2e1
+bfs,alphabeta_eval,69,black,0,17,b1b2 a5a4 e1e2 b5b4 a1a2 a4a3 d1d2 a3b2 c1b2 b4b3 a2b3 d5d4 d2d3 c5c4 b3b4 e5e4 b4b5
+bfs,alphabeta_eval,70,white,0,16,e1e2 b5b4 d1d2 d5d4 b1b2 a5a4 d2d3 b4b3 e2e3 d4e3 d3d4 c5d4 c1c2 b3c2 a1a2 c2c1
+bfs,alphabeta_eval,71,black,0,13,e1e2 d5d4 b1b2 c5c4 d1d2 c4c3 d2c3 d4d3 e2d3 e5e4 d3e4 b5b4 e4e5
+bfs,alphabeta_eval,72,white,0,10,b1b2 c5c4 b2b3 c4b3 e1e2 b5b4 a1a2 b3a2 e2e3 a2a1
+bfs,alphabeta_eval,73,black,0,19,e1e2 d5d4 c1c2 c5c4 d1d2 e5e4 a1a2 d4d3 e2e3 d3c2 b1c2 b5b4 c2c3 b4b3 a2b3 c4b3 c3c4 b3b2 c4c5
+bfs,alphabeta_eval,74,white,0,18,e1e2 c5c4 e2e3 d5d4 e3d4 e5d4 b1b2 d4d3 a1a2 b5b4 b2b3 c4c3 a2a3 b4a3 b3b4 a5b4 c1c2 d3d2
+bfs,alphabeta_eval,75,black,0,19,a1a2 e5e4 a2a3 b5b4 a3a4 b4b3 e1e2 b3b2 c1b2 d5d4 b2b3 e4e3 b1b2 d4d3 e2d3 e3e2 d1e2 c5c4 b3c4
+bfs,alphabeta_eval,76,white,0,16,e1e2 b5b4 c1c2 e5e4 c2c3 b4c3 b1b2 d5d4 b2b3 d4d3 b3b4 c5b4 d1d2 c3d2 e2d3 d2d1
+bfs,alphabeta_eval,77,black,0,15,d1d2 a5a4 e1e2 d5d4 c1c2 b5b4 b1b2 a4a3 d2d3 a3b2 a1b2 c5c4 d3c4 b4b3 c4c5
+bfs,alphabeta_eval,78,white,0,12,b1b2 c5c4 d1d2 d5d4 a1a2 a5a4 b2b3 c4b3 d2d3 b3a2 e1e2 a2a1
+bfs,alphabeta_eval,79,black,0,19,a1a2 d5d4 a2a3 a5a4 e1e2 e5e4 b1b2 b5b4 a3b4 c5b4 d1d2 b4b3 d2d3 e4d3 e2d3 a4a3 b2a3 b3b2 c1b2
+bfs,alphabeta_eval,80,white,0,14,d1d2 e5e4 b1b2 c5c4 e1e2 d5d4 d2d3 c4d3 e2e3 d4e3 b2b3 e3e2 b3b4 e2e1
+bfs,alphabeta_eval,81,black,0,13,e1e2 a5a4 c1c2 a4a3 e2e3 a3a2 b1a2 c5c4 a2a3 b5b4 a3b4 e5e4 b4b5
+bfs,alphabeta_eval,82,white,0,14,a1a2 d5d4 e1e2 c5c4 e2e3 d4e3 c1c2 b5b4 b1b2 a5a4 d1d2 e3e2 b2b3 e2e1
+bfs,alphabeta_eval,83,black,0,11,d1d2 e5e4 c1c2 d5d4 e1e2 b5b4 d2d3 b4b3 d3e4 b3b2 e4e5
+bfs,alphabeta_eval,84,white,0,14,d1d2 c5c4 c1c2 e5e4 c2c3 b5b4 c3b4 a5b4 d2d3 c4d3 e1e2 d3e2 b1b2 e2e1
+bfs,alphabeta_eval,85,black,0,15,e1e2 c5c4 d1d2 c4c3 d2c3 e5e4 e2e3 a5a4 b1b2 a4a3 b2a3 d5d4 e3d4 b5b4 d4d5
+bfs,alphabeta_eval,86,white,0,10,c1c2 d5d4 e1e2 e5e4 e2e3 d4e3 d1d2 e3e2 b1b2 e2e1
+bfs,alphabeta_eval,87,black,0,15,b1b2 a5a4 c1c2 c5c4 d1d2 e5e4 c2c3 e4e3 d2e3 a4a3 b2a3 b5b4 c3b4 c4c3 b4b5
+bfs,alphabeta_eval,88,white,0,12,d1d2 d5d4 b1b2 a5a4 e1e2 c5c4 b2b3 c4b3 a1a2 b3a2 d2d3 a2a1
+bfs,alphabeta_eval,89,black,0,11,d1d2 a5a4 c1c2 b5b4 a1a2 d5d4 d2d3 e5e4 d3e4 a4a3 e4e5
+bfs,alphabeta_eval,90,white,0,18,e1e2 b5b4 c1c2 e5e4 a1a2 d5d4 b1b2 c5c4 a2a3 b4a3 b2a3 c4c3 a3a4 e4e3 d1d2 c3d2 c2c3 d2d1
+bfs,alphabeta_eval,91,black,0,13,b1b2 b5b4 c1c2 d5d4 e1e2 c5c4 a1a2 d4d3 e2d3 e5e4 d3d4 a5a4 d4d5
+bfs,alphabeta_eval,92,white,0,16,a1a2 e5e4 d1d2 a5a4 a2a3 b5b4 a3b4 c5b4 e1e2 d5d4 e2e3 d4e3 d2d3 e3e2 d3d4 e2e1
+bfs,alphabeta_eval,93,black,1,18,a1a2 c5c4 c1c2 c4c3 a2a3 b5b4 a3a4 d5d4 d1d2 c3d2 e1d2 e5e4 d2d3 e4e3 c2c3 e3e2 c3d4 e2e1
+bfs,alphabeta_eval,94,white,0,14,c1c2 a5a4 c2c3 e5e4 c3c4 b5c4 e1e2 a4a3 a1a2 e4e3 d1d2 e3d2 b1b2 d2d1
+bfs,alphabeta_eval,95,black,0,11,c1c2 a5a4 d1d2 d5d4 e1e2 c5c4 e2e3 e5e4 e3d4 c4c3 d4d5
+bfs,alphabeta_eval,96,white,0,12,a1a2 d5d4 d1d2 e5e4 d2d3 e4d3 b1b2 a5a4 e1e2 d3e2 a2a3 e2e1
+bfs,alphabeta_eval,97,black,0,9,a1a2 b5b4 c1c2 b4b3 c2b3 a5a4 b3a4 c5c4 a4a5
+bfs,alphabeta_eval,98,white,0,12,a1a2 d5d4 e1e2 a5a4 c1c2 b5b4 c2c3 d4c3 b1b2 c3b2 e2e3 b2b1
+bfs,alphabeta_eval,99,black,0,13,b1b2 e5e4 d1d2 a5a4 e1e2 e4e3 d2e3 c5c4 a1a2 d5d4 e3d4 b5b4 d4d5
+bfs,alphabeta_adv,0,white,0,14,b1b2 b5b4 b2b3 c5c4 b3c4 d5c4 a1a2 c4c3 a2a3 b4a3 d1d2 a3a2 d2d3 a2a1
+bfs,alphabeta_adv,1,black,0,13,d1d2 a5a4 a1a2 a4a3 c1c2 c5c4 c2c3 e5e4 e1e2 b5b4 c3b4 e4e3 b4b5
+bfs,alphabeta_adv,2,white,0,20,a1a2 e5e4 e1e2 a5a4 c1c2 b5b4 d1d2 a4a3 e2e3 c5c4 c2c3 b4b3 d2d3 e4d3 e3e4 d5e4 b1b2 d3d2 b2a3 d2d1
+bfs,alphabeta_adv,3,black,0,15,b1b2 d5d4 e1e2 e5e4 b2b3 b5b4 a1a2 d4d3 e2e3 d3d2 c1d2 a5a4 b3a4 c5c4 a4a5
+bfs,alphabeta_adv,4,white,0,12,c1c2 d5d4 a1a2 e5e4 c2c3 d4c3 e1e2 b5b4 d1d2 c3d2 e2e3 d2d1
+bfs,alphabeta_adv,5,black,0,17,a1a2 d5d4 d1d2 d4d3 c1c2 d3c2 b1c2 e5e4 c2c3 c5c4 a2a3 a5a4 e1e2 b5b4 c3b4 c4c3 b4b5
+bfs,alphabeta_adv,6,white,0,10,b1b2 e5e4 d1d2 d5d4 a1a2 d4d3 c1c2 d3c2 b2b3 c2c1
+bfs,alphabeta_adv,7,black,0,11,d1d2 c5c4 e1e2 c4c3 d2c3 d5d4 b1b2 b5b4 c3c4 b4b3 c4c5
+bfs,alphabeta_adv,8,white,0,14,a1a2 e5e4 b1b2 e4e3 b2b3 a5a4 b3b4 c5b4 e1e2 b4b3 d1d2 b3a2 d2e3 a2a1
+bfs,alphabeta_adv,9,black,0,17,d1d2 e5e4 e1e2 c5c4 a1a2 a5a4 c1c2 e4e3 d2e3 b5b4 b1b2 b4b3 c2b3 a4a3 b3b4 a3b2 b4b5
+bfs,alphabeta_adv,10,white,0,16,b1b2 b5b4 c1c2 a5a4 c2c3 b4b3 c3c4 d5c4 e1e2 e5e4 e2e3 c4c3 d1d2 c3c2 d2d3 c2c1
+bfs,alphabeta_adv,11,black,0,15,b1b2 b5b4 e1e2 a5a4 e2e3 e5e4 c1c2 c5c4 c2c3 b4b3 d1d2 d5d4 e3d4 e4e3 d4d5
+bfs,alphabeta_adv,12,white,0,14,d1d2 e5e4 b1b2 a5a4 e1e2 c5c4 b2b3 c4b3 e2e3 a4a3 a1a2 b3a2 c1c2 a2a1
+bfs,alphabeta_adv,13,black,0,15,e1e2 d5d4 b1b2 c5c4 c1c2 b5b4 b2b3 c4c3 a1a2 d4d3 e2d3 e5e4 d3e4 a5a4 e4e5
+bfs,alphabeta_adv,14,white,0,10,b1b2 b5b4 e1e2 e5e4 d1d2 b4b3 a1a2 b3a2 e2e3 a2a1
+bfs,alphabeta_adv,15,black,0,13,a1a2 d5d4 a2a3 e5e4 e1e2 c5c4 b1b2 d4d3 e2d3 c4c3 d3d4 c3c2 d4d5
+bfs,alphabeta_adv,16,white,0,14,c1c2 d5d4 e1e2 a5a4 a1a2 a4a3 e2e3 d4e3 c2c3 c5c4 b1b2 a3b2 a2a3 b2b1
+bfs,alphabeta_adv,17,black,0,11,d1d2 b5b4 a1a2 b4b3 a2b3 c5c4 c1c2 a5a4 b3a4 e5e4 a4a5
+bfs,alphabeta_adv,18,white,0,14,c1c2 c5c4 d1d2 e5e4 c2c3 b5b4 c3b4 a5b4 e1e2 c4c3 b1b2 c3c2 d2d3 c2c1
+bfs,alphabeta_adv,19,black,0,17,a1a2 b5b4 b1b2 a5a4 b2b3 a4b3 a2b3 c5c4 c1c2 c4b3 c2b3 e5e4 d1d2 d5d4 e1e2 d4d3 e2e3
+bfs,alphabeta_adv,20,white,0,12,c1c2 b5b4 a1a2 a5a4 e1e2 a4a3 c2c3 b4c3 d1d2 c3d2 b1b2 d2d1
+bfs,alphabeta_adv,21,black,0,13,e1e2 b5b4 e2e3 e5e4 b1b2 a5a4 c1c2 a4a3 b2a3 d5d4 a3a4 d4e3 a4a5
+bfs,alphabeta_adv,22,white,0,16,b1b2 c5c4 a1a2 e5e4 b2b3 e4e3 b3b4 a5b4 c1c2 d5d4 d1d2 e3e2 d2d3 c4c3 a2a3 b4a3
+bfs,alphabeta_adv,23,black,0,17,c1c2 a5a4 e1e2 b5b4 e2e3 a4a3 d1d2 a3a2 b1a2 b4b3 c2b3 e5e4 a2a3 d5d4 a3a4 d4e3 a4a5
+bfs,alphabeta_adv,24,white,0,20,b1b2 d5d4 c1c2 e5e4 a1a2 e4e3 d1d2 e3e2 d2d3 c5c4 d3c4 b5c4 a2a3 a5a4 c2c3 d4d3 b2b3 d3d2 b3a4 d2d1
+bfs,alphabeta_adv,25,black,0,11,c1c2 c5c4 d1d2 e5e4 c2c3 e4e3 d2e3 d5d4 c3d4 a5a4 d4d5
+bfs,alphabeta_adv,26,white,0,14,b1b2 d5d4 e1e2 a5a4 b2b3 a4b3 e2e3 d4e3 c1c2 b3c2 d1c2 e3e2 c2c3 e2e1
+bfs,alphabeta_adv,27,black,0,15,c1c2 d5d4 d1d2 e5e4 d2d3 e4d3 c2d3 b5b4 a1a2 b4b3 a2b3 c5c4 b3c4 a5a4 c4c5
+bfs,alphabeta_adv,28,white,0,16,e1e2 e5e4 b1b2 b5b4 a1a2 e4e3 b2b3 c5c4 b3c4 d5c4 d1d2 b4b3 d2e3 b3a2 e3e4 a2a1
+bfs,alphabeta_adv,29,black,0,13,e1e2 a5a4 e2e3 a4a3 a1a2 b5b4 c1c2 b4b3 c2b3 c5c4 b3b4 e5e4 b4b5
+bfs,alphabeta_adv,30,white,0,18,b1b2 e5e4 b2b3 e4e3 b3b4 c5b4 a1a2 d5d4 c1c2 a5a4 c2c3 d4c3 a2a3 b4a3 d1d2 c3d2 e1d2 e3d2
+bfs,alphabeta_adv,31,black,0,17,a1a2 a5a4 e1e2 c5c4 c1c2 e5e4 d1d2 e4e3 d2e3 b5b4 b1b2 a4a3 b2a3 c4c3 a3b4 d5d4 e3d4
+bfs,alphabeta_adv,32,white,0,10,e1e2 d5d4 d1d2 c5c4 c1c2 c4c3 e2e3 c3d2 e3d4 d2d1
+bfs,alphabeta_adv,33,black,0,13,a1a2 e5e4 e1e2 a5a4 b1b2 c5c4 e2e3 a4a3 b2a3 d5d4 e3d4 c4c3 d4d5
+bfs,alphabeta_adv,34,white,0,14,c1c2 d5d4 a1a2 a5a4 e1e2 e5e4 a2a3 e4e3 c2c3 d4c3 b1b2 c3b2 d1d2 b2b1
+bfs,alphabeta_adv,35,black,0,11,e1e2 d5d4 b1b2 d4d3 e2d3 b5b4 b2b3 e5e4 d3e4 a5a4 e4e5
+bfs,alphabeta_adv,36,white,0,14,d1d2 d5d4 c1c2 e5e4 a1a2 e4e3 b1b2 e3e2 c2c3 d4c3 b2b3 c3d2 b3b4 d2e1
+bfs,alphabeta_adv,37,black,0,17,a1a2 a5a4 d1d2 b5b4 d2d3 a4a3 b1b2 a3b2 c1b2 c5c4 e1e2 b4b3 a2a3 c4c3 a3a4 c3c2 a4a5
+bfs,alphabeta_adv,38,white,0,12,c1c2 c5c4 e1e2 e5e4 e2e3 b5b4 c2c3 b4c3 d1d2 c3d2 a1a2 d2d1
+bfs,alphabeta_adv,39,black,0,13,e1e2 b5b4 b1b2 c5c4 e2e3 e5e4 c1c2 a5a4 c2c3 d5d4 e3d4 b4b3 d4d5
+bfs,alphabeta_adv,40,white,0,16,c1c2 b5b4 b1b2 d5d4 c2c3 d4c3 e1e2 c3b2 a1b2 b4b3 e2e3 e5e4 d1d2 c5c4 d2d3 c4d3
+bfs,alphabeta_adv,41,black,0,15,e1e2 c5c4 e2e3 a5a4 a1a2 d5d4 e3e4 b5b4 d1d2 c4c3 d2c3 b4b3 c3c4 b3b2 c4c5
+bfs,alphabeta_adv,42,white,0,16,e1e2 e5e4 a1a2 a5a4 a2a3 b5b4 a3b4 c5b4 e2e3 a4a3 c1c2 b4b3 b1b2 a3b2 d1d2 b2b1
+bfs,alphabeta_adv,43,black,0,11,d1d2 e5e4 c1c2 b5b4 c2c3 c5c4 b1b2 a5a4 c3b4 e4e3 b4b5
+bfs,alphabeta_adv,44,white,0,16,b1b2 a5a4 c1c2 e5e4 c2c3 e4e3 c3c4 b5c4 e1e2 d5d4 b2b3 a4b3 d1d2 e3d2 a1a2 d2d1
+bfs,alphabeta_adv,45,black,0,19,d1d2 c5c4 c1c2 b5b4 d2d3 c4d3 c2d3 e5e4 d3d4 b4b3 b1b2 a5a4 e1e2 a4a3 b2a3 b3b2 a1b2 e4e3 b2b3
+bfs,alphabeta_adv,46,white,0,16,d1d2 a5a4 d2d3 a4a3 d3d4 c5d4 c1c2 e5e4 a1a2 e4e3 e1e2 b5b4 c2c3 d4c3 b1b2 c3b2
+bfs,alphabeta_adv,47,black,0,15,c1c2 e5e4 e1e2 e4e3 b1b2 c5c4 c2c3 a5a4 a1a2 a4a3 b2a3 b5b4 c3b4 d5d4 b4b5
+bfs,alphabeta_adv,48,white,0,10,c1c2 c5c4 e1e2 d5d4 b1b2 c4c3 a1a2 c3b2 a2a3 b2b1
+bfs,alphabeta_adv,49,black,0,17,b1b2 d5d4 a1a2 e5e4 a2a3 a5a4 c1c2 e4e3 b2b3 e3e2 d1e2 d4d3 b3a4 b5a4 c2d3 c5c4 d3c4
+bfs,alphabeta_adv,50,white,0,16,e1e2 e5e4 b1b2 b5b4 a1a2 e4e3 c1c2 a5a4 c2c3 b4c3 b2c3 a4a3 d1d2 e3d2 e2e3 d2d1
+bfs,alphabeta_adv,51,black,0,15,e1e2 a5a4 e2e3 a4a3 c1c2 a3a2 b1a2 d5d4 e3e4 b5b4 a2a3 c5c4 a3b4 d4d3 b4b5
+bfs,alphabeta_adv,52,white,0,12,e1e2 d5d4 b1b2 c5c4 e2e3 d4e3 b2b3 c4b3 d1d2 e3e2 a1a2 e2e1
+bfs,alphabeta_adv,53,black,0,9,c1c2 b5b4 b1b2 a5a4 b2b3 e5e4 b3a4 d5d4 a4a5
+bfs,alphabeta_adv,54,white,0,18,d1d2 d5d4 d2d3 c5c4 d3c4 b5c4 e1e2 c4c3 a1a2 a5a4 c1c2 a4a3 e2e3 d4e3 b1b2 a3b2 a2a3 b2b1
+bfs,alphabeta_adv,55,black,0,11,a1a2 d5d4 d1d2 a5a4 c1c2 b5b4 d2d3 e5e4 d3e4 a4a3 e4e5
+bfs,alphabeta_adv,56,white,0,14,e1e2 a5a4 e2e3 a4a3 e3e4 d5e4 a1a2 e4e3 b1b2 b5b4 c1c2 a3b2 d1d2 b2b1
+bfs,alphabeta_adv,57,black,0,11,c1c2 c5c4 e1e2 d5d4 b1b2 e5e4 c2c3 e4e3 c3d4 a5a4 d4d5
+bfs,alphabeta_adv,58,white,0,18,d1d2 a5a4 a1a2 d5d4 a2a3 b5b4 a3b4 c5b4 d2d3 b4b3 c1c2 b3b2 e1e2 a4a3 e2e3 a3a2 e3d4 a2b1
+bfs,alphabeta_adv,59,black,0,9,b1b2 d5d4 a1a2 b5b4 b2b3 c5c4 b3c4 a5a4 c4c5
+bfs,alphabeta_adv,60,white,0,14,d1d2 c5c4 c1c2 a5a4 d2d3 a4a3 d3d4 e5d4 c2c3 d4c3 b1b2 c3c2 a1a2 c2c1
+bfs,alphabeta_adv,61,black,0,9,a1a2 d5d4 d1d2 b5b4 d2d3 e5e4 d3e4 c5c4 e4e5
+bfs,alphabeta_adv,62,white,0,18,a1a2 b5b4 c1c2 e5e4 d1d2 d5d4 d2d3 e4e3 a2a3 b4a3 e1e2 a5a4 c2c3 d4c3 d3d4 c5d4 b1b2 a3b2
+bfs,alphabeta_adv,63,black,0,13,a1a2 e5e4 e1e2 d5d4 a2a3 c5c4 b1b2 c4c3 b2c3 a5a4 c3d4 b5b4 d4d5
+bfs,alphabeta_adv,64,white,1,17,b1b2 e5e4 e1e2 b5b4 b2b3 c5c4 b3c4 d5c4 e2e3 c4c3 d1d2 c3c2 d2d3 b4b3 d3d4 b3b2 d4d5
+bfs,alphabeta_adv,65,black,0,13,c1c2 e5e4 a1a2 c5c4 e1e2 c4c3 e2e3 b5b4 a2a3 a5a4 a3b4 d5d4 b4b5
+bfs,alphabeta_adv,66,white,0,10,c1c2 a5a4 a1a2 a4a3 e1e2 b5b4 b1b2 a3b2 e2e3 b2b1
+bfs,alphabeta_adv,67,black,0,11,a1a2 b5b4 d1d2 d5d4 d2d3 b4b3 a2b3 a5a4 b3a4 c5c4 a4a5
+bfs,alphabeta_adv,68,white,0,18,b1b2 a5a4 a1a2 e5e4 c1c2 e4e3 a2a3 d5d4 e1e2 c5c4 b2b3 a4b3 a3a4 b5a4 c2c3 b3b2 c3d4 b2b1
+bfs,alphabeta_adv,69,black,0,17,d1d2 e5e4 a1a2 d5d4 a2a3 b5b4 a3a4 c5c4 e1e2 d4d3 e2e3 b4b3 b1b2 c4c3 d2c3 d3d2 c1d2
+bfs,alphabeta_adv,70,white,0,10,d1d2 c5c4 c1c2 d5d4 b1b2 d4d3 a1a2 d3c2 e1e2 c2c1
+bfs,alphabeta_adv,71,black,1,18,b1b2 b5b4 e1e2 b4b3 c1c2 b3c2 d1c2 e5e4 c2c3 e4e3 a1a2 d5d4 c3c4 d4d3 b2b3 d3d2 a2a3 d2d1
+bfs,alphabeta_adv,72,white,0,14,b1b2 b5b4 d1d2 b4b3 e1e2 e5e4 d2d3 e4e3 d3d4 c5d4 c1c2 b3c2 b2b3 c2c1
+bfs,alphabeta_adv,73,black,0,13,b1b2 c5c4 d1d2 e5e4 a1a2 e4e3 d2e3 b5b4 b2b3 a5a4 b3a4 d5d4 a4a5
+bfs,alphabeta_adv,74,white,0,14,e1e2 c5c4 a1a2 a5a4 c1c2 e5e4 d1d2 b5b4 c2c3 b4c3 a2a3 c3d2 e2e3 d2d1
+bfs,alphabeta_adv,75,black,0,15,b1b2 b5b4 e1e2 e5e4 c1c2 d5d4 b2b3 d4d3 c2d3 e4e3 a1a2 a5a4 b3a4 c5c4 a4a5
+bfs,alphabeta_adv,76,white,0,18,a1a2 c5c4 a2a3 e5e4 a3a4 b5a4 b1b2 d5d4 e1e2 c4c3 b2c3 d4c3 c1c2 e4e3 d1d2 c3d2 c2c3 d2d1
+bfs,alphabeta_adv,77,black,0,13,e1e2 d5d4 a1a2 b5b4 c1c2 b4b3 c2b3 d4d3 e2d3 a5a4 b3a4 e5e4 a4a5
+bfs,alphabeta_adv,78,white,0,18,a1a2 b5b4 c1c2 e5e4 b1b2 e4e3 d1d2 e3e2 c2c3 b4c3 d2c3 c5c4 b2b3 c4b3 c3c4 d5c4 a2a3 a5a4
+bfs,alphabeta_adv,79,black,0,17,e1e2 a5a4 a1a2 c5c4 e2e3 b5b4 b1b2 e5e4 c1c2 a4a3 b2a3 b4a3 c2c3 d5d4 e3d4 e4e3 d4d5
+bfs,alphabeta_adv,80,white,0,10,d1d2 d5d4 e1e2 a5a4 e2e3 d4e3 b1b2 e3e2 c1c2 e2e1
+bfs,alphabeta_adv,81,black,1,16,c1c2 a5a4 a1a2 a4a3 d1d2 d5d4 d2d3 c5c4 d3c4 b5c4 c2c3 d4d3 e1e2 d3d2 b1b2 d2d1
+bfs,alphabeta_adv,82,white,0,16,b1b2 d5d4 e1e2 b5b4 a1a2 a5a4 b2b3 a4a3 c1c2 e5e4 d1d2 d4d3 e2e3 d3c2 d2d3 c2c1
+bfs,alphabeta_adv,83,black,0,15,a1a2 c5c4 a2a3 d5d4 e1e2 a5a4 d1d2 c4c3 d2d3 c3c2 b1c2 b5b4 a3b4 a4a3 b4b5
+bfs,alphabeta_adv,84,white,0,14,a1a2 d5d4 d1d2 a5a4 d2d3 c5c4 d3c4 b5c4 b1b2 d4d3 c1c2 d3c2 e1e2 c2c1
+bfs,alphabeta_adv,85,black,0,17,a1a2 c5c4 a2a3 e5e4 e1e2 c4c3 d1d2 c3c2 b1c2 e4e3 d2e3 a5a4 c2c3 b5b4 c3b4 d5d4 b4b5
+bfs,alphabeta_adv,86,white,0,18,e1e2 e5e4 a1a2 a5a4 b1b2 e4e3 d1d2 e3d2 c1d2 d5d4 d2d3 b5b4 b2b3 a4a3 e2e3 d4e3 d3d4 c5d4
+bfs,alphabeta_adv,87,black,0,11,d1d2 d5d4 a1a2 b5b4 d2d3 b4b3 a2b3 e5e4 d3e4 c5c4 e4e5
+bfs,alphabeta_adv,88,white,0,10,a1a2 a5a4 d1d2 d5d4 b1b2 d4d3 e1e2 d3e2 d2d3 e2e1
+bfs,alphabeta_adv,89,black,0,17,a1a2 b5b4 e1e2 b4b3 a2b3 c5c4 b3c4 d5c4 e2e3 e5e4 d1d2 c4c3 d2c3 a5a4 c3c4 a4a3 c4c5
+bfs,alphabeta_adv,90,white,0,14,d1d2 c5c4 a1a2 e5e4 b1b2 a5a4 e1e2 b5b4 c1c2 a4a3 c2c3 a3b2 c3b4 b2b1
+bfs,alphabeta_adv,91,black,0,9,e1e2 e5e4 b1b2 c5c4 e2e3 d5d4 e3d4 a5a4 d4d5
+bfs,alphabeta_adv,92,white,0,12,c1c2 a5a4 e1e2 a4a3 d1d2 e5e4 a1a2 d5d4 b1b2 a3b2 c2c3 b2b1
+bfs,alphabeta_adv,93,black,1,18,a1a2 e5e4 a2a3 e4e3 e1e2 a5a4 d1d2 e3d2 c1d2 b5b4 b1b2 b4b3 e2e3 c5c4 e3e4 d5e4 d2d3 c4d3
+bfs,alphabeta_adv,94,white,0,18,a1a2 a5a4 b1b2 d5d4 b2b3 d4d3 b3b4 c5b4 e1e2 e5e4 e2d3 e4d3 d1d2 a4a3 c1c2 d3c2 d2d3 c2c1
+bfs,alphabeta_adv,95,black,0,9,d1d2 b5b4 c1c2 d5d4 d2d3 c5c4 d3c4 b4b3 c4c5
+bfs,alphabeta_adv,96,white,1,19,a1a2 b5b4 b1b2 a5a4 c1c2 a4a3 b2a3 b4a3 e1e2 d5d4 d1d2 e5e4 e2e3 d4d3 c2d3 e4d3 e3e4 c5c4 e4e5
+bfs,alphabeta_adv,97,black,0,17,a1a2 e5e4 a2a3 e4e3 e1e2 d5d4 b1b2 d4d3 e2d3 e3e2 d1e2 a5a4 e2e3 c5c4 e3e4 c4c3 e4e5
+bfs,alphabeta_adv,98,white,0,12,b1b2 b5b4 a1a2 d5d4 b2b3 e5e4 c1c2 d4d3 d1d2 d3c2 a2a3 c2c1
+bfs,alphabeta_adv,99,black,0,17,d1d2 b5b4 e1e2 b4b3 e2e3 b3b2 a1b2 c5c4 c1c2 e5e4 b2b3 c4b3 c2b3 a5a4 b3a4 d5d4 a4a5
+alphabeta_eval,alphabeta_adv,0,white,0,16,d1d2 d5d4 b1b2 d4d3 a1a2 c5c4 b2b3 e5e4 b3c4 b5c4 a2a3 a5a4 c1c2 d3c2 d2d3 c2c1
+alphabeta_eval,alphabeta_adv,1,black,0,17,b1b2 c5c4 d1d2 e5e4 e1e2 a5a4 a1a2 b5b4 e2e3 a4a3 b2a3 b4a3 c1c2 d5d4 e3d4 e4e3 d4d5
+alphabeta_eval,alphabeta_adv,2,white,0,18,c1c2 e5e4 b1b2 e4e3 d1d2 e3e2 a1a2 d5d4 d2d3 c5c4 b2b3 c4d3 c2d3 b5b4 a2a3 b4a3 b3b4 a5b4
+alphabeta_eval,alphabeta_adv,3,black,1,20,e1e2 c5c4 e2e3 a5a4 b1b2 b5b4 a1a2 b4b3 a2a3 d5d4 e3e4 c4c3 b2c3 d4c3 d1d2 b3b2 c1b2 c3d2 b2b3 d2d1
+alphabeta_eval,alphabeta_adv,4,white,0,18,b1b2 d5d4 c1c2 e5e4 d1d2 d4d3 c2d3 e4d3 a1a2 c5c4 b2b3 c4b3 a2b3 b5b4 e1e2 d3e2 d2d3 e2e1
+alphabeta_eval,alphabeta_adv,5,black,0,19,a1a2 c5c4 a2a3 d5d4 e1e2 a5a4 d1d2 d4d3 e2d3 c4d3 c1c2 d3c2 b1c2 e5e4 c2c3 b5b4 a3b4 a4a3 b4b5
+alphabeta_eval,alphabeta_adv,6,white,1,19,a1a2 c5c4 c1c2 b5b4 b1b2 c4c3 b2c3 b4c3 a2a3 e5e4 d1d2 c3d2 e1d2 a5a4 c2c3 d5d4 c3d4 e4e3 d2e3
+alphabeta_eval,alphabeta_adv,7,black,0,21,c1c2 c5c4 a1a2 b5b4 b1b2 d5d4 b2b3 c4b3 a2b3 e5e4 d1d2 d4d3 c2c3 b4c3 d2c3 d3d2 e1d2 e4e3 d2e3 a5a4 b3a4
+alphabeta_eval,alphabeta_adv,8,white,0,14,a1a2 d5d4 d1d2 a5a4 b1b2 d4d3 b2b3 a4a3 b3b4 c5b4 c1c2 d3c2 d2d3 c2c1
+alphabeta_eval,alphabeta_adv,9,black,1,18,c1c2 d5d4 b1b2 c5c4 b2b3 e5e4 d1d2 c4b3 c2b3 a5a4 b3b4 d4d3 a1a2 a4a3 e1e2 d3e2 d2d3 e4d3
+alphabeta_eval,alphabeta_adv,10,white,0,18,c1c2 e5e4 e1e2 e4e3 b1b2 b5b4 b2b3 c5c4 b3c4 d5c4 a1a2 c4c3 a2a3 b4a3 d1d2 a3a2 d2c3 a2a1
+alphabeta_eval,alphabeta_adv,11,black,0,17,e1e2 c5c4 e2e3 a5a4 b1b2 e5e4 d1d2 b5b4 a1a2 a4a3 b2a3 b4a3 c1c2 c4c3 d2c3 d5d4 c3d4
+alphabeta_eval,alphabeta_adv,12,white,0,16,b1b2 c5c4 c1c2 d5d4 a1a2 c4c3 b2b3 a5a4 b3b4 a4a3 d1d2 d4d3 c2d3 c3c2 d3d4 c2c1
+alphabeta_eval,alphabeta_adv,13,black,0,19,d1d2 a5a4 a1a2 c5c4 a2a3 d5d4 c1c2 d4d3 c2c3 e5e4 b1b2 e4e3 d2e3 d3d2 e1d2 b5b4 a3b4 a4a3 b2a3
+alphabeta_eval,alphabeta_adv,14,white,0,18,c1c2 a5a4 a1a2 a4a3 e1e2 b5b4 d1d2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+alphabeta_eval,alphabeta_adv,15,black,0,19,a1a2 b5b4 b1b2 e5e4 e1e2 a5a4 b2b3 a4b3 a2b3 c5c4 b3c4 d5c4 e2e3 c4c3 c1c2 b4b3 c2b3 c3c2 d1c2
+alphabeta_eval,alphabeta_adv,16,white,0,14,e1e2 b5b4 b1b2 e5e4 d1d2 b4b3 e2e3 c5c4 d2d3 c4d3 c1c2 b3c2 a1a2 c2c1
+alphabeta_eval,alphabeta_adv,17,black,1,18,b1b2 c5c4 e1e2 d5d4 d1d2 e5e4 e2e3 d4d3 a1a2 b5b4 a2a3 b4a3 b2a3 a5a4 c1c2 d3c2 d2d3 c2c1
+alphabeta_eval,alphabeta_adv,18,white,0,18,d1d2 a5a4 e1e2 a4a3 e2e3 e5e4 b1b2 a3a2 b2b3 d5d4 c1c2 d4e3 d2e3 b5b4 c2c3 b4c3 b3b4 c5b4
+alphabeta_eval,alphabeta_adv,19,black,1,18,a1a2 c5c4 a2a3 b5b4 a3a4 e5e4 c1c2 e4e3 b1b2 c4c3 b2c3 b4c3 d1d2 c3d2 e1d2 e3e2 c2c3 e2e1
+alphabeta_eval,alphabeta_adv,20,white,1,19,b1b2 e5e4 d1d2 b5b4 c1c2 a5a4 a1a2 a4a3 b2a3 b4a3 c2c3 d5d4 e1e2 d4d3 e2d3 e4e3 d2e3 c5c4 d3c4
+alphabeta_eval,alphabeta_adv,21,black,0,17,e1e2 d5d4 d1d2 e5e4 d2d3 e4d3 e2d3 b5b4 a1a2 a5a4 b1b2 b4b3 a2a3 c5c4 d3c4 d4d3 c4c5
+alphabeta_eval,alphabeta_adv,22,white,0,18,d1d2 a5a4 c1c2 a4a3 b1b2 a3a2 e1e2 c5c4 c2c3 d5d4 e2e3 d4c3 b2c3 e5e4 d2d3 c4d3 c3c4 b5c4
+alphabeta_eval,alphabeta_adv,23,black,1,18,a1a2 d5d4 d1d2 e5e4 a2a3 c5c4 c1c2 c4c3 d2c3 d4c3 e1e2 e4e3 a3a4 b5a4 b1b2 c3b2 c2c3 b2b1
+alphabeta_eval,alphabeta_adv,24,white,0,16,d1d2 a5a4 b1b2 b5b4 a1a2 b4b3 a2b3 a4b3 e1e2 e5e4 e2e3 c5c4 c1c2 b3c2 b2b3 c2c1
+alphabeta_eval,alphabeta_adv,25,black,0,17,c1c2 e5e4 d1d2 a5a4 c2c3 a4a3 b1b2 a3b2 a1b2 d5d4 e1e2 b5b4 c3b4 c5b4 b2b3 d4d3 e2e3
+alphabeta_eval,alphabeta_adv,26,white,1,19,b1b2 e5e4 c1c2 e4e3 a1a2 b5b4 d1d2 e3e2 c2c3 b4c3 d2c3 c5c4 b2b3 c4b3 a2b3 d5d4 c3d4 a5a4 d4d5
+alphabeta_eval,alphabeta_adv,27,black,0,15,b1b2 d5d4 a1a2 b5b4 b2b3 e5e4 c1c2 d4d3 c2d3 e4d3 d1d2 a5a4 b3a4 b4b3 a4a5
+alphabeta_eval,alphabeta_adv,28,white,1,19,a1a2 a5a4 e1e2 e5e4 b1b2 e4e3 d1d2 e3d2 c1d2 d5d4 b2b3 a4a3 e2e3 d4e3 d2e3 b5b4 e3e4 c5c4 e4e5
+alphabeta_eval,alphabeta_adv,29,black,0,21,d1d2 a5a4 a1a2 e5e4 e1e2 d5d4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 b1b2 c4c3 b2b3 a4b3 a2b3 d4d3 b3b4 d3d2 b4b5
+alphabeta_eval,alphabeta_adv,30,white,0,18,e1e2 c5c4 d1d2 b5b4 a1a2 d5d4 d2d3 c4c3 b1b2 a5a4 b2c3 b4c3 c1c2 a4a3 e2e3 d4e3 d3d4 e5d4
+alphabeta_eval,alphabeta_adv,31,black,0,17,e1e2 c5c4 e2e3 e5e4 b1b2 a5a4 c1c2 b5b4 c2c3 b4c3 b2c3 a4a3 a1a2 d5d4 e3d4 e4e3 d4d5
+alphabeta_eval,alphabeta_adv,32,white,0,18,d1d2 e5e4 c1c2 a5a4 a1a2 a4a3 c2c3 d5d4 e1e2 d4c3 d2c3 e4e3 c3c4 b5c4 b1b2 a3b2 a2a3 b2b1
+alphabeta_eval,alphabeta_adv,33,black,0,19,a1a2 e5e4 e1e2 c5c4 e2e3 b5b4 b1b2 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 a5a4 c2c3 d5d4 c3c4 d4e3 c4c5
+alphabeta_eval,alphabeta_adv,34,white,0,18,d1d2 e5e4 c1c2 c5c4 b1b2 d5d4 a1a2 d4d3 c2d3 e4d3 b2b3 c4b3 a2b3 b5b4 e1e2 d3e2 d2d3 e2e1
+alphabeta_eval,alphabeta_adv,35,black,0,19,b1b2 e5e4 e1e2 b5b4 a1a2 a5a4 b2b3 a4b3 a2b3 c5c4 b3c4 d5c4 e2e3 c4c3 c1c2 b4b3 c2b3 c3c2 d1c2
+alphabeta_eval,alphabeta_adv,36,white,1,17,d1d2 e5e4 b1b2 c5c4 e1e2 a5a4 e2e3 b5b4 c1c2 a4a3 b2a3 b4a3 a1a2 d5d4 e3d4 c4c3 d4d5
+alphabeta_eval,alphabeta_adv,37,black,0,15,d1d2 b5b4 c1c2 a5a4 d2d3 a4a3 b1b2 d5d4 b2a3 b4a3 a1a2 e5e4 d3e4 d4d3 e4e5
+alphabeta_eval,alphabeta_adv,38,white,1,21,b1b2 b5b4 a1a2 e5e4 e1e2 e4e3 d1d2 e3d2 c1d2 a5a4 b2b3 a4b3 a2b3 c5c4 b3c4 d5c4 e2e3 c4c3 e3e4 b4b3 e4e5
+alphabeta_eval,alphabeta_adv,39,black,1,18,c1c2 e5e4 e1e2 c5c4 a1a2 b5b4 d1d2 c4c3 d2c3 b4c3 a2a3 d5d4 a3a4 e4e3 b1b2 c3b2 c2c3 d4c3
+alphabeta_eval,alphabeta_adv,40,white,1,17,a1a2 c5c4 a2a3 d5d4 d1d2 b5b4 a3a4 b4b3 c1c2 b3b2 d2d3 c4d3 c2d3 e5e4 d3e4 d4d3 e4e5
+alphabeta_eval,alphabeta_adv,41,black,0,19,d1d2 c5c4 b1b2 e5e4 c1c2 b5b4 c2c3 b4c3 d2c3 a5a4 e1e2 e4e3 a1a2 a4a3 b2a3 d5d4 c3d4 c4c3 d4d5
+alphabeta_eval,alphabeta_adv,42,white,0,18,b1b2 c5c4 c1c2 e5e4 d1d2 d5d4 c2c3 d4d3 a1a2 b5b4 a2a3 b4c3 b2c3 a5a4 e1e2 d3e2 d2d3 e4d3
+alphabeta_eval,alphabeta_adv,43,black,0,13,d1d2 b5b4 e1e2 a5a4 e2e3 e5e4 a1a2 d5d4 d2d3 d4e3 d3e4 b4b3 e4e5
+alphabeta_eval,alphabeta_adv,44,white,0,18,b1b2 c5c4 a1a2 d5d4 c1c2 c4c3 b2c3 d4c3 e1e2 b5b4 e2e3 e5e4 a2a3 b4a3 d1d2 c3d2 c2c3 d2d1
+alphabeta_eval,alphabeta_adv,45,black,0,19,a1a2 b5b4 b1b2 a5a4 b2b3 a4b3 a2b3 d5d4 c1c2 e5e4 d1d2 e4e3 d2e3 d4e3 e1e2 c5c4 b3c4 b4b3 c4c5
+alphabeta_eval,alphabeta_adv,46,white,0,20,a1a2 b5b4 d1d2 a5a4 c1c2 a4a3 e1e2 c5c4 d2d3 c4d3 c2d3 d5d4 e2e3 d4e3 d3d4 e5d4 b1b2 a3b2 a2a3 b4a3
+alphabeta_eval,alphabeta_adv,47,black,0,17,b1b2 e5e4 e1e2 a5a4 a1a2 c5c4 e2e3 b5b4 d1d2 a4a3 b2a3 b4a3 c1c2 d5d4 e3d4 e4e3 d4d5
+alphabeta_eval,alphabeta_adv,48,white,1,19,a1a2 a5a4 b1b2 e5e4 e1e2 e4e3 d1d2 e3d2 c1d2 d5d4 b2b3 a4a3 e2e3 d4e3 d2e3 c5c4 e3e4 c4c3 e4e5
+alphabeta_eval,alphabeta_adv,49,black,1,20,c1c2 c5c4 d1d2 b5b4 d2d3 a5a4 b1b2 c4d3 c2d3 b4b3 e1e2 d5d4 e2e3 d4e3 d3d4 e5d4 a1a2 b3a2 b2b3 a2a1
+alphabeta_eval,alphabeta_adv,50,white,1,19,d1d2 e5e4 a1a2 c5c4 a2a3 b5b4 b1b2 b4a3 b2a3 d5d4 e1e2 d4d3 e2d3 e4d3 a3a4 c4c3 d2c3 d3d2 c1d2
+alphabeta_eval,alphabeta_adv,51,black,1,18,d1d2 a5a4 a1a2 d5d4 c1c2 a4a3 d2d3 c5c4 d3c4 b5c4 c2c3 d4c3 e1e2 e5e4 e2e3 c3c2 b1c2 c4c3
+alphabeta_eval,alphabeta_adv,52,white,1,17,e1e2 e5e4 a1a2 a5a4 d1d2 a4a3 b1b2 b5b4 e2e3 c5c4 b2a3 b4a3 c1c2 c4c3 d2c3 d5d4 c3d4
+alphabeta_eval,alphabeta_adv,53,black,0,19,c1c2 e5e4 e1e2 b5b4 b1b2 c5c4 e2e3 b4b3 c2c3 a5a4 d1d2 a4a3 b2a3 b3b2 a1b2 d5d4 e3d4 e4e3 d4d5
+alphabeta_eval,alphabeta_adv,54,white,1,21,e1e2 e5e4 a1a2 a5a4 c1c2 a4a3 e2e3 b5b4 d1d2 c5c4 c2c3 b4b3 a2b3 c4b3 d2d3 e4d3 c3c4 d5c4 e3e4 c4c3 e4e5
+alphabeta_eval,alphabeta_adv,55,black,0,19,c1c2 a5a4 d1d2 a4a3 a1a2 e5e4 d2d3 e4d3 c2d3 c5c4 d3d4 c4c3 e1e2 b5b4 e2e3 c3c2 b1c2 b4b3 c2b3
+alphabeta_eval,alphabeta_adv,56,white,1,17,b1b2 b5b4 e1e2 e5e4 a1a2 e4e3 d1d2 d5d4 d2d3 a5a4 b2b3 a4b3 a2b3 c5c4 b3c4 b4b3 c4c5
+alphabeta_eval,alphabeta_adv,57,black,0,17,a1a2 a5a4 d1d2 e5e4 e1e2 c5c4 a2a3 d5d4 c1c2 e4e3 d2e3 d4e3 c2c3 b5b4 a3b4 a4a3 b4b5
+alphabeta_eval,alphabeta_adv,58,white,1,15,b1b2 d5d4 c1c2 b5b4 a1a2 e5e4 b2b3 d4d3 c2d3 e4d3 d1d2 a5a4 b3a4 c5c4 a4a5
+alphabeta_eval,alphabeta_adv,59,black,0,19,c1c2 b5b4 d1d2 c5c4 c2c3 b4c3 d2c3 a5a4 b1b2 e5e4 a1a2 e4e3 e1e2 a4a3 b2a3 d5d4 c3d4 c4c3 d4d5
+alphabeta_eval,alphabeta_adv,60,white,0,18,d1d2 c5c4 a1a2 b5b4 b1b2 b4b3 a2b3 c4b3 e1e2 a5a4 e2e3 e5e4 d2d3 e4d3 e3e4 d5e4 c1c2 d3c2
+alphabeta_eval,alphabeta_adv,61,black,1,16,d1d2 e5e4 c1c2 d5d4 d2d3 e4e3 e1e2 c5c4 b1b2 c4d3 c2d3 a5a4 a1a2 b5b4 b2b3 a4a3
+alphabeta_eval,alphabeta_adv,62,white,0,16,d1d2 b5b4 b1b2 b4b3 e1e2 c5c4 d2d3 a5a4 d3c4 d5c4 e2e3 e5e4 c1c2 b3c2 b2b3 c2c1
+alphabeta_eval,alphabeta_adv,63,black,1,18,d1d2 e5e4 b1b2 c5c4 c1c2 d5d4 c2c3 d4d3 a1a2 b5b4 a2a3 b4a3 b2a3 a5a4 e1e2 d3e2 d2d3 e4d3
+alphabeta_eval,alphabeta_adv,64,white,0,18,d1d2 c5c4 e1e2 d5d4 a1a2 d4d3 e2e3 e5e4 a2a3 b5b4 b1b2 b4a3 b2a3 a5a4 c1c2 d3c2 d2d3 c2c1
+alphabeta_eval,alphabeta_adv,65,black,1,16,d1d2 b5b4 b1b2 a5a4 d2d3 b4b3 e1e2 d5d4 e2e3 d4e3 d3d4 e5d4 a1a2 b3a2 b2b3 a2a1
+alphabeta_eval,alphabeta_adv,66,white,0,16,e1e2 a5a4 e2e3 a4a3 b1b2 a3a2 d1d2 c5c4 b2b3 c4b3 d2d3 b5b4 e3e4 d5d4 c1c2 b3c2
+alphabeta_eval,alphabeta_adv,67,black,0,19,e1e2 b5b4 e2e3 e5e4 a1a2 c5c4 b1b2 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 a5a4 c2c3 d5d4 c3d4 a4a3 b2a3
+alphabeta_eval,alphabeta_adv,68,white,1,21,c1c2 d5d4 d1d2 e5e4 a1a2 e4e3 b1b2 e3e2 d2d3 c5c4 d3c4 b5c4 b2b3 c4c3 a2a3 d4d3 b3b4 a5b4 a3a4 b4b3 a4a5
+alphabeta_eval,alphabeta_adv,69,black,1,18,e1e2 d5d4 c1c2 a5a4 b1b2 e5e4 a1a2 e4e3 c2c3 d4c3 b2c3 a4a3 c3c4 b5c4 d1d2 e3d2 e2e3 d2d1
+alphabeta_eval,alphabeta_adv,70,white,0,18,e1e2 e5e4 c1c2 e4e3 b1b2 a5a4 c2c3 d5d4 a1a2 d4c3 b2c3 a4a3 c3c4 b5c4 d1d2 e3d2 e2e3 d2d1
+alphabeta_eval,alphabeta_adv,71,black,0,19,b1b2 e5e4 e1e2 b5b4 c1c2 c5c4 e2e3 b4b3 c2c3 a5a4 d1d2 a4a3 b2a3 b3b2 a1b2 d5d4 c3d4 c4c3 d4d5
+alphabeta_eval,alphabeta_adv,72,white,1,17,c1c2 b5b4 e1e2 e5e4 a1a2 e4e3 b1b2 c5c4 c2c3 b4c3 b2c3 a5a4 a2a3 d5d4 c3d4 c4c3 d4d5
+alphabeta_eval,alphabeta_adv,73,black,1,20,c1c2 a5a4 d1d2 a4a3 a1a2 b5b4 e1e2 c5c4 c2c3 b4c3 d2c3 d5d4 c3d4 e5d4 e2e3 d4e3 b1b2 e3e2 b2b3 e2e1
+alphabeta_eval,alphabeta_adv,74,white,1,17,d1d2 d5d4 e1e2 c5c4 e2e3 b5b4 c1c2 a5a4 b1b2 d4e3 d2e3 a4a3 b2a3 b4a3 c2c3 e5e4 a1a2
+alphabeta_eval,alphabeta_adv,75,black,1,18,d1d2 d5d4 a1a2 c5c4 a2a3 b5b4 a3a4 b4b3 e1e2 d4d3 e2d3 c4d3 c1c2 b3c2 b1c2 d3c2 d2d3 c2c1
+alphabeta_eval,alphabeta_adv,76,white,0,18,e1e2 e5e4 c1c2 e4e3 b1b2 b5b4 b2b3 c5c4 b3c4 d5c4 a1a2 c4c3 a2a3 b4a3 d1d2 a3a2 d2c3 a2a1
+alphabeta_eval,alphabeta_adv,77,black,0,19,b1b2 a5a4 a1a2 d5d4 d1d2 c5c4 e1e2 b5b4 d2d3 c4c3 b2c3 d4c3 e2e3 c3c2 d3d4 e5d4 e3e4 b4b3 e4e5
+alphabeta_eval,alphabeta_adv,78,white,0,16,a1a2 d5d4 b1b2 e5e4 d1d2 d4d3 a2a3 c5c4 b2b3 c4b3 a3a4 b5a4 c1c2 d3c2 e1e2 c2c1
+alphabeta_eval,alphabeta_adv,79,black,0,21,e1e2 d5d4 a1a2 a5a4 d1d2 e5e4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 b1b2 c4c3 b2b3 a4b3 a2b3 c3c2 b3b4 d4d3 b4b5
+alphabeta_eval,alphabeta_adv,80,white,0,18,b1b2 c5c4 e1e2 b5b4 a1a2 b4b3 a2b3 c4b3 d1d2 d5d4 e2e3 d4e3 d2e3 e5e4 c1c2 b3c2 b2b3 c2c1
+alphabeta_eval,alphabeta_adv,81,black,0,19,a1a2 a5a4 d1d2 d5d4 e1e2 e5e4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 a2a3 d4d3 b1b2 c4c3 b2c3 d3d2 c1d2
+alphabeta_eval,alphabeta_adv,82,white,1,21,b1b2 b5b4 c1c2 a5a4 d1d2 b4b3 c2c3 c5c4 e1e2 d5d4 e2e3 d4c3 b2c3 e5e4 d2d3 b3b2 a1b2 e4d3 e3e4 a4a3 e4e5
+alphabeta_eval,alphabeta_adv,83,black,0,15,e1e2 a5a4 a1a2 d5d4 d1d2 b5b4 d2d3 b4b3 a2a3 b3b2 c1b2 e5e4 d3e4 d4d3 e4e5
+alphabeta_eval,alphabeta_adv,84,white,1,17,e1e2 a5a4 a1a2 e5e4 d1d2 a4a3 b1b2 b5b4 e2e3 c5c4 b2a3 b4a3 c1c2 c4c3 d2c3 d5d4 c3d4
+alphabeta_eval,alphabeta_adv,85,black,0,15,c1c2 b5b4 e1e2 d5d4 b1b2 e5e4 b2b3 e4e3 a1a2 d4d3 c2d3 c5c4 d3c4 a5a4 c4c5
+alphabeta_eval,alphabeta_adv,86,white,1,21,c1c2 a5a4 e1e2 a4a3 e2e3 e5e4 b1b2 a3a2 d1d2 d5d4 e3d4 c5d4 c2c3 d4d3 b2b3 e4e3 c3c4 b5c4 b3b4 e3e2 b4b5
+alphabeta_eval,alphabeta_adv,87,black,1,18,a1a2 b5b4 c1c2 e5e4 b1b2 e4e3 d1d2 e3e2 d2d3 a5a4 c2c3 b4c3 d3d4 c5d4 b2c3 d4c3 a2a3 c3c2
+alphabeta_eval,alphabeta_adv,88,white,0,16,a1a2 a5a4 c1c2 a4a3 d1d2 e5e4 d2d3 e4e3 c2c3 e3e2 d3d4 c5c4 b1b2 a3b2 a2a3 b2b1
+alphabeta_eval,alphabeta_adv,89,black,1,14,e1e2 e5e4 b1b2 b5b4 d1d2 b4b3 e2e3 c5c4 d2d3 c4d3 a1a2 b3a2 b2b3 a2a1
+alphabeta_eval,alphabeta_adv,90,white,0,18,e1e2 a5a4 a1a2 e5e4 d1d2 a4a3 b1b2 b5b4 b2a3 b4a3 d2d3 e4e3 c1c2 d5d4 c2c3 d4c3 d3d4 c5d4
+alphabeta_eval,alphabeta_adv,91,black,1,18,c1c2 b5b4 a1a2 d5d4 d1d2 c5c4 d2d3 c4c3 e1e2 a5a4 e2e3 d4e3 d3d4 e5d4 b1b2 a4a3 b2b3 e3e2
+alphabeta_eval,alphabeta_adv,92,white,0,18,c1c2 a5a4 d1d2 a4a3 e1e2 d5d4 b1b2 a3a2 e2e3 d4e3 d2e3 e5e4 c2c3 c5c4 b2b3 c4b3 c3c4 b5c4
+alphabeta_eval,alphabeta_adv,93,black,0,19,c1c2 c5c4 e1e2 a5a4 a1a2 b5b4 b1b2 a4a3 b2a3 b4a3 c2c3 d5d4 d1d2 d4d3 e2d3 c4d3 c3c4 e5e4 c4c5
+alphabeta_eval,alphabeta_adv,94,white,0,16,a1a2 b5b4 c1c2 d5d4 d1d2 a5a4 e1e2 e5e4 d2d3 e4d3 e2d3 a4a3 c2c3 b4c3 b1b2 c3b2
+alphabeta_eval,alphabeta_adv,95,black,0,19,a1a2 b5b4 e1e2 c5c4 e2e3 a5a4 b1b2 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 e5e4 c2c3 a4a3 b2a3 d5d4 c3d4
+alphabeta_eval,alphabeta_adv,96,white,0,18,c1c2 d5d4 d1d2 e5e4 a1a2 e4e3 a2a3 e3e2 d2d3 c5c4 b1b2 c4d3 c2d3 a5a4 b2b3 a4b3 a3a4 b5a4
+alphabeta_eval,alphabeta_adv,97,black,0,21,d1d2 e5e4 e1e2 b5b4 b1b2 c5c4 a1a2 d5d4 b2b3 c4c3 d2c3 b4c3 c1c2 e4e3 a2a3 d4d3 b3b4 a5b4 a3b4 d3e2 b4b5
+alphabeta_eval,alphabeta_adv,98,white,1,15,d1d2 c5c4 a1a2 d5d4 e1e2 d4d3 e2e3 a5a4 a2a3 e5e4 b1b2 c4c3 b2c3 b5b4 c3b4
+alphabeta_eval,alphabeta_adv,99,black,0,21,b1b2 d5d4 e1e2 c5c4 a1a2 b5b4 b2b3 c4c3 d1d2 e5e4 d2c3 b4c3 c1c2 e4e3 a2a3 d4d3 b3b4 a5b4 a3a4 b4b3 a4a5

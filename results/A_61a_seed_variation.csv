@@ -1,0 +1,5 @@
+﻿n,agent,seeds,nodes_min,nodes_mean,nodes_max
+3,alphabeta,20,65,83.1,91
+3,alphabeta+ordering,20,45,46.8,49
+4,alphabeta,20,9048,10684.4,15059
+4,alphabeta+ordering,20,1812,2045.9,2568

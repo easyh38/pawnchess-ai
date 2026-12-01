@@ -25,9 +25,12 @@ build/
 dist/
 *.egg-info/
 
-# 실험 결과물 (나중에 CSV/그래프로 저장하게 되면 올리지 않기)
-results/
-*.csv
+# 실험 결과물: results/에는 재현용 스크립트·CSV·그래프·결과 요약(A/B_results.md)만 올린다.
+# 보고서 원고와 실행 로그는 올리지 않는다.
+results/ch*_draft.md
+results/footnotes.md
+results/drafts_long/
+results/*.log
 
 # 에디터 / OS
 .vscode/
