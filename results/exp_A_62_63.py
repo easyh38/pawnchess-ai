@@ -6,7 +6,9 @@ from exp_A_common import RESULTS_DIR, env_info, play_series, random_baseline, wr
 from pawnchess import Config, RandomAgent
 from pawnchess.agents import AlphaBetaAdvancedAgent, AlphaBetaEvalAgent
 
-N_GAMES = 100
+import os
+N_GAMES = int(os.environ.get("N_GAMES", "100"))
+SUF = os.environ.get("OUT_SUFFIX", "")
 DEPTH = 4
 AGENT_SEED, OPP_SEED = 0, 1
 CLASSES = {"alphabeta_eval": AlphaBetaEvalAgent, "alphabeta_adv": AlphaBetaAdvancedAgent}
@@ -24,8 +26,8 @@ for n in (4, 5, 6):
         rows62.append(r)
         print({k: r[k] for k in ("n", "agent", "games", "win_rate_white", "win_rate_black",
                                  "nodes_per_move", "ms_per_move", "mean_plies", "mean_branching")}, flush=True)
-write_csv(f"{RESULTS_DIR}/A_62_boardsize.csv", rows62)
-write_csv(f"{RESULTS_DIR}/A_62_random_baseline_bm.csv", base62)
+write_csv(f"{RESULTS_DIR}/A_62_boardsize{SUF}.csv", rows62)
+write_csv(f"{RESULTS_DIR}/A_62_random_baseline_bm{SUF}.csv", base62)
 
 # ---- 6-3 ----
 rows63, base63 = [], []
@@ -43,6 +45,6 @@ for n in (4, 5):
         rows63.append(r)
         print({k: r[k] for k in ("n", "rule", "games", "win_rate_white", "win_rate_black",
                                  "nodes_per_move", "ms_per_move", "mean_plies", "mean_branching")}, flush=True)
-write_csv(f"{RESULTS_DIR}/A_63_pawn_vs_cross.csv", rows63)
-write_csv(f"{RESULTS_DIR}/A_63_random_baseline_bm.csv", base63)
+write_csv(f"{RESULTS_DIR}/A_63_pawn_vs_cross{SUF}.csv", rows63)
+write_csv(f"{RESULTS_DIR}/A_63_random_baseline_bm{SUF}.csv", base63)
 print(env_info())

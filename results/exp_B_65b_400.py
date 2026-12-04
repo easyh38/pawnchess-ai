@@ -7,7 +7,10 @@ import math
 from exp_B_common import Config, run_pair, write_csv, log
 from pawnchess.agents import AlphaBetaAdvancedAgent, ADV_EVAL_WEIGHTS
 
-N_GAMES = 400
+import os
+N_GAMES = int(os.environ.get("N_GAMES", "400"))
+OUT = os.environ.get("OUT_FILE", "B_65b_weights_400.csv")
+HALF = N_GAMES // 2
 cfg = Config(n=5, rule="pawn")
 base = lambda sd: AlphaBetaAdvancedAgent(depth=4, seed=sd)
 
@@ -32,7 +35,7 @@ for j, (name, w) in enumerate(variants):
            "distinct_games": len({g["moves"] for g in games}),
            "ci95_halfwidth": round(ci, 4), "z_vs_50": round(z, 3), "p_two_sided": pval, **s}
     rows.append(row)
-    log(f"{name}: win {p:.4f} ±{ci:.3f} (W {s['a_white_w']}/200, B {s['a_black_w']}/200) z={z:+.2f} p={pval:.4g} "
+    log(f"{name}: win {p:.4f} ±{ci:.3f} (W {s['a_white_w']}/{HALF}, B {s['a_black_w']}/{HALF}) z={z:+.2f} p={pval:.4g} "
         f"ms A {s['ms_per_move_a']:.2f} / B {s['ms_per_move_b']:.2f}, distinct {row['distinct_games']}, {s['elapsed_s']:.0f}s")
 
 # 다중 비교 보정: 기준선 제외 변형 8개, Holm–Bonferroni (α = 0.05)
@@ -45,5 +48,5 @@ for i, r in enumerate(fam):
     r["holm_significant"] = int(still)
     r["bonferroni_significant"] = int(r["p_two_sided"] < 0.05 / m)
 rows[0].update({"holm_threshold": "", "holm_significant": "", "bonferroni_significant": ""})
-write_csv("B_65b_weights_400.csv", rows)
-log("saved B_65b_weights_400.csv")
+write_csv(OUT, rows)
+log(f"saved {OUT}")

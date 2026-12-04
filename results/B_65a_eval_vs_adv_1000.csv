@@ -1,0 +1,2 @@
+﻿n_games,a_wins,a_win_rate,a_white_w,a_white_l,a_black_w,a_black_l,mean_plies,ms_per_move_a,ms_per_move_b,nodes_result,elapsed_s,A,B,distinct_games
+1000,341,0.341,177,323,164,336,17.475,1.9122825716017642,4.761801168275136,2153008,58.85331449995283,alphabeta_eval,alphabeta_adv,973

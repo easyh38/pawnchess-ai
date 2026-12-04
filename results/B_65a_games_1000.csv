@@ -1,0 +1,1001 @@
+﻿game,a_color,a_win,plies,moves
+0,white,0,20,d1d2 d5d4 e1e2 e5e4 a1a2 d4d3 e2e3 c5c4 a2a3 b5b4 a3a4 c4c3 d2c3 b4c3 b1b2 c3b2 c1b2 d3d2 b2b3 d2d1
+1,black,0,13,b1b2 b5b4 e1e2 d5d4 b2b3 e5e4 d1d2 d4d3 e2e3 c5c4 b3c4 a5a4 c4c5
+2,white,0,14,e1e2 b5b4 b1b2 e5e4 a1a2 e4e3 d1d2 d5d4 b2b3 d4d3 c1c2 d3c2 d2e3 c2c1
+3,black,1,18,b1b2 d5d4 d1d2 e5e4 b2b3 c5c4 c1c2 a5a4 b3b4 d4d3 c2d3 c4d3 a1a2 a4a3 e1e2 d3e2 d2d3 e2e1
+4,white,0,18,b1b2 d5d4 e1e2 c5c4 c1c2 c4c3 b2b3 b5b4 a1a2 e5e4 a2a3 b4a3 b3b4 a5b4 e2e3 d4e3 d1d2 e3d2
+5,black,1,20,d1d2 e5e4 c1c2 d5d4 d2d3 e4d3 c2d3 b5b4 b1b2 b4b3 e1e2 a5a4 e2e3 d4e3 d3d4 c5d4 a1a2 d4d3 a2a3 e3e2
+6,white,0,16,a1a2 c5c4 c1c2 b5b4 b1b2 c4c3 b2c3 b4c3 e1e2 a5a4 a2a3 d5d4 d1d2 c3d2 e2e3 d2d1
+7,black,0,19,b1b2 c5c4 a1a2 e5e4 e1e2 d5d4 a2a3 c4c3 b2c3 d4c3 e2e3 b5b4 a3b4 a5b4 c1c2 b4b3 c2b3 c3c2 d1c2
+8,white,0,18,e1e2 c5c4 a1a2 a5a4 e2e3 d5d4 e3e4 d4d3 b1b2 b5b4 d1d2 a4a3 b2b3 c4b3 a2b3 a3a2 c1c2 a2a1
+9,black,0,21,a1a2 e5e4 a2a3 d5d4 c1c2 e4e3 e1e2 a5a4 b1b2 c5c4 c2c3 d4d3 e2d3 c4d3 b2b3 a4b3 c3c4 b5c4 a3a4 e3e2 a4a5
+10,white,1,21,a1a2 a5a4 c1c2 a4a3 e1e2 b5b4 e2e3 e5e4 d1d2 c5c4 c2c3 b4b3 a2b3 c4b3 d2d3 e4d3 c3c4 d5c4 e3e4 b3b2 e4e5
+11,black,0,17,a1a2 e5e4 e1e2 c5c4 d1d2 a5a4 e2e3 a4a3 b1b2 b5b4 b2a3 b4a3 c1c2 c4c3 d2c3 d5d4 c3d4
+12,white,1,17,a1a2 c5c4 c1c2 a5a4 a2a3 e5e4 d1d2 d5d4 b1b2 e4e3 d2e3 d4e3 e1e2 b5b4 a3b4 a4a3 b4b5
+13,black,0,17,c1c2 a5a4 e1e2 a4a3 e2e3 b5b4 d1d2 d5d4 e3e4 b4b3 c2b3 a3a2 b1a2 c5c4 b3b4 d4d3 b4b5
+14,white,0,18,d1d2 c5c4 a1a2 b5b4 c1c2 c4c3 d2c3 b4c3 a2a3 a5a4 e1e2 d5d4 e2e3 d4e3 b1b2 c3b2 c2c3 b2b1
+15,black,0,15,d1d2 b5b4 e1e2 d5d4 d2d3 a5a4 a1a2 a4a3 c1c2 b4b3 c2b3 c5c4 b3b4 e5e4 b4b5
+16,white,0,16,d1d2 a5a4 e1e2 a4a3 e2e3 c5c4 b1b2 a3a2 d2d3 c4d3 b2b3 b5b4 c1c2 d3c2 e3e4 c2c1
+17,black,1,18,d1d2 e5e4 b1b2 a5a4 c1c2 b5b4 c2c3 d5d4 c3c4 a4a3 b2a3 b4a3 a1a2 d4d3 e1e2 d3e2 d2d3 e2e1
+18,white,1,21,d1d2 d5d4 c1c2 e5e4 a1a2 e4e3 b1b2 e3e2 d2d3 c5c4 d3c4 b5c4 b2b3 c4c3 a2a3 d4d3 b3b4 a5b4 a3a4 b4b3 a4a5
+19,black,1,18,a1a2 c5c4 a2a3 b5b4 a3a4 e5e4 b1b2 d5d4 c1c2 c4c3 b2c3 b4c3 d1d2 d4d3 c2d3 c3c2 d3e4 c2c1
+20,white,1,19,a1a2 a5a4 e1e2 e5e4 d1d2 a4a3 b1b2 a3b2 c1b2 b5b4 d2d3 e4e3 a2a3 b4a3 b2a3 c5c4 a3a4 d5d4 a4a5
+21,black,1,16,b1b2 d5d4 c1c2 e5e4 b2b3 c5c4 d1d2 a5a4 b3b4 e4e3 d2e3 d4e3 c2c3 e3e2 a1a2 a4a3
+22,white,0,14,d1d2 b5b4 b1b2 b4b3 e1e2 e5e4 d2d3 e4e3 d3d4 c5d4 a1a2 b3a2 b2b3 a2a1
+23,black,0,19,b1b2 a5a4 d1d2 b5b4 d2d3 c5c4 c1c2 c4d3 c2d3 a4a3 b2a3 b4a3 a1a2 d5d4 e1e2 e5e4 d3e4 d4d3 e2d3
+24,white,0,16,c1c2 b5b4 b1b2 d5d4 a1a2 c5c4 a2a3 e5e4 d1d2 b4b3 c2c3 d4c3 d2d3 c3c2 e1e2 c2c1
+25,black,1,20,b1b2 b5b4 e1e2 c5c4 e2e3 a5a4 c1c2 b4b3 c2b3 c4b3 d1d2 e5e4 d2d3 e4d3 e3e4 d5e4 a1a2 b3a2 b2b3 a2a1
+26,white,0,18,e1e2 b5b4 e2e3 c5c4 a1a2 d5d4 e3e4 a5a4 d1d2 c4c3 d2c3 d4c3 c1c2 a4a3 b1b2 a3b2 a2a3 b2b1
+27,black,1,18,e1e2 b5b4 e2e3 c5c4 d1d2 d5d4 e3e4 a5a4 c1c2 c4c3 d2c3 d4c3 b1b2 b4b3 b2c3 b3c2 c3c4 c2c1
+28,white,0,14,b1b2 d5d4 d1d2 d4d3 a1a2 b5b4 a2a3 b4a3 b2a3 a5a4 c1c2 d3c2 d2d3 c2c1
+29,black,1,16,b1b2 e5e4 e1e2 b5b4 d1d2 b4b3 e2e3 a5a4 d2d3 e4d3 e3e4 d5e4 c1c2 b3c2 b2b3 c2c1
+30,white,1,23,d1d2 a5a4 e1e2 a4a3 a1a2 d5d4 b1b2 a3b2 c1b2 e5e4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 b2b3 c4b3 a2b3 d4d3 b3b4 d3d2 b4b5
+31,black,1,14,b1b2 a5a4 d1d2 d5d4 a1a2 d4d3 a2a3 c5c4 b2b3 c4b3 c1c2 b3c2 e1e2 c2c1
+32,white,0,16,a1a2 b5b4 e1e2 a5a4 d1d2 a4a3 e2e3 d5d4 c1c2 d4e3 d2e3 e5e4 c2c3 b4c3 b1b2 c3b2
+33,black,0,17,e1e2 e5e4 a1a2 c5c4 a2a3 d5d4 b1b2 b5b4 a3a4 d4d3 e2e3 b4b3 d1d2 c4c3 b2c3 b3b2 c1b2
+34,white,0,16,a1a2 e5e4 a2a3 e4e3 e1e2 b5b4 a3a4 b4b3 c1c2 b3b2 c2c3 c5c4 d1d2 e3d2 e2e3 d2d1
+35,black,0,17,d1d2 b5b4 a1a2 e5e4 e1e2 c5c4 e2e3 c4c3 d2c3 b4c3 c1c2 a5a4 a2a3 d5d4 e3d4 e4e3 d4d5
+36,white,0,18,d1d2 e5e4 c1c2 c5c4 a1a2 d5d4 e1e2 c4c3 d2c3 d4c3 a2a3 e4e3 a3a4 b5a4 b1b2 c3b2 c2c3 b2b1
+37,black,0,15,e1e2 b5b4 b1b2 e5e4 c1c2 d5d4 b2b3 e4e3 a1a2 d4d3 c2d3 c5c4 d3c4 a5a4 c4c5
+38,white,0,16,c1c2 d5d4 e1e2 a5a4 b1b2 c5c4 a1a2 c4c3 b2b3 a4b3 a2b3 b5b4 d1d2 c3d2 e2e3 d2d1
+39,black,1,18,b1b2 b5b4 e1e2 a5a4 e2e3 c5c4 a1a2 d5d4 e3e4 b4b3 a2b3 a4b3 c1c2 c4c3 b2c3 b3b2 c3c4 b2b1
+40,white,1,17,b1b2 e5e4 a1a2 e4e3 e1e2 a5a4 d1d2 e3d2 c1d2 d5d4 e2e3 d4e3 d2e3 b5b4 e3e4 a4a3 e4e5
+41,black,0,15,c1c2 b5b4 d1d2 d5d4 d2d3 a5a4 e1e2 b4b3 c2b3 a4b3 b1b2 c5c4 d3c4 e5e4 c4c5
+42,white,0,18,c1c2 b5b4 b1b2 c5c4 e1e2 d5d4 b2b3 c4c3 a1a2 e5e4 a2a3 b4a3 b3b4 a5b4 d1d2 a3a2 d2c3 a2a1
+43,black,0,15,e1e2 a5a4 a1a2 e5e4 c1c2 a4a3 e2e3 b5b4 d1d2 d5d4 d2d3 e4d3 e3e4 d3d2 e4e5
+44,white,0,20,e1e2 c5c4 e2e3 e5e4 c1c2 b5b4 b1b2 b4b3 c2b3 c4b3 d1d2 a5a4 d2d3 e4d3 e3e4 d5e4 a1a2 b3a2 b2b3 a4b3
+45,black,0,15,e1e2 e5e4 a1a2 a5a4 c1c2 e4e3 a2a3 b5b4 b1b2 d5d4 b2b3 a4b3 a3a4 b3b2 a4a5
+46,white,0,18,a1a2 a5a4 d1d2 d5d4 c1c2 a4a3 d2d3 c5c4 d3c4 b5c4 e1e2 c4c3 e2e3 d4e3 b1b2 e3e2 b2b3 e2e1
+47,black,0,15,e1e2 b5b4 b1b2 c5c4 e2e3 e5e4 a1a2 b4b3 a2a3 a5a4 d1d2 d5d4 e3d4 e4e3 d4d5
+48,white,1,21,a1a2 a5a4 c1c2 a4a3 e1e2 e5e4 e2e3 b5b4 d1d2 c5c4 c2c3 b4b3 a2b3 c4b3 d2d3 e4d3 c3c4 d5c4 e3e4 a3a2 e4e5
+49,black,0,19,c1c2 a5a4 b1b2 d5d4 c2c3 d4d3 a1a2 c5c4 d1d2 e5e4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 a3b4 a4a3 b4b5
+50,white,1,17,e1e2 b5b4 a1a2 d5d4 c1c2 a5a4 b1b2 a4a3 b2b3 e5e4 d1d2 d4d3 c2d3 e4d3 e2d3 c5c4 d3c4
+51,black,1,20,a1a2 a5a4 e1e2 e5e4 c1c2 c5c4 b1b2 d5d4 c2c3 d4d3 e2d3 c4d3 d1d2 e4e3 c3c4 b5c4 a2a3 e3e2 b2b3 c4b3
+52,white,0,14,e1e2 c5c4 a1a2 e5e4 c1c2 c4c3 e2e3 b5b4 a2a3 b4a3 d1d2 c3d2 c2c3 d2d1
+53,black,0,19,d1d2 a5a4 a1a2 e5e4 e1e2 d5d4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 a2a3 d4d3 b1b2 c4c3 b2c3 d3d2 c1d2
+54,white,1,19,d1d2 c5c4 a1a2 a5a4 a2a3 d5d4 c1c2 d4d3 c2c3 e5e4 b1b2 e4e3 d2e3 d3d2 e1d2 b5b4 a3b4 a4a3 b2a3
+55,black,1,18,d1d2 e5e4 a1a2 d5d4 a2a3 b5b4 a3a4 b4b3 e1e2 d4d3 e2d3 e4d3 c1c2 b3c2 b1c2 d3c2 d2d3 c2c1
+56,white,0,14,a1a2 d5d4 d1d2 a5a4 b1b2 d4d3 a2a3 c5c4 b2b3 c4b3 e1e2 d3e2 d2d3 e2e1
+57,black,1,16,b1b2 d5d4 d1d2 b5b4 b2b3 d4d3 a1a2 e5e4 a2a3 b4a3 b3b4 a5b4 e1e2 a3a2 e2e3 a2a1
+58,white,0,18,a1a2 d5d4 c1c2 b5b4 d1d2 a5a4 e1e2 c5c4 e2e3 d4e3 d2e3 a4a3 e3e4 c4c3 b1b2 c3b2 c2c3 b4c3
+59,black,1,18,d1d2 a5a4 a1a2 b5b4 d2d3 c5c4 d3c4 d5c4 b1b2 b4b3 a2a3 e5e4 e1e2 e4e3 c1c2 b3c2 b2b3 c2c1
+60,white,1,17,d1d2 a5a4 c1c2 a4a3 a1a2 c5c4 c2c3 d5d4 e1e2 d4c3 d2c3 e5e4 e2e3 b5b4 c3b4 c4c3 b4b5
+61,black,1,20,e1e2 c5c4 e2e3 b5b4 d1d2 d5d4 e3e4 a5a4 c1c2 c4c3 d2d3 b4b3 c2b3 a4b3 a1a2 b3a2 b1a2 c3c2 a2a3 c2c1
+62,white,0,14,a1a2 b5b4 c1c2 c5c4 e1e2 c4c3 e2e3 e5e4 a2a3 b4a3 d1d2 c3d2 c2c3 d2d1
+63,black,0,17,d1d2 e5e4 a1a2 c5c4 e1e2 a5a4 e2e3 a4a3 b1b2 b5b4 b2a3 b4a3 c1c2 c4c3 d2c3 d5d4 c3d4
+64,white,0,20,a1a2 b5b4 d1d2 a5a4 c1c2 a4a3 e1e2 c5c4 c2c3 b4c3 d2c3 d5d4 c3d4 e5d4 e2e3 d4e3 b1b2 e3e2 b2b3 e2e1
+65,black,0,21,e1e2 e5e4 a1a2 d5d4 a2a3 a5a4 b1b2 d4d3 e2d3 e4d3 c1c2 d3d2 b2b3 a4b3 c2b3 c5c4 b3c4 b5c4 a3a4 c4c3 a4a5
+66,white,1,19,b1b2 a5a4 a1a2 b5b4 c1c2 a4a3 b2a3 b4a3 e1e2 c5c4 c2c3 d5d4 d1d2 d4d3 e2d3 c4d3 c3c4 e5e4 c4c5
+67,black,0,19,a1a2 b5b4 b1b2 e5e4 e1e2 c5c4 e2e3 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 a5a4 c2c3 a4a3 b2a3 d5d4 c3d4
+68,white,1,19,b1b2 a5a4 c1c2 e5e4 d1d2 b5b4 a1a2 a4a3 b2a3 b4a3 c2c3 d5d4 e1e2 d4d3 e2d3 e4e3 d2e3 c5c4 d3d4
+69,black,0,17,c1c2 d5d4 b1b2 a5a4 b2b3 c5c4 b3b4 a4a3 a1a2 d4d3 c2c3 e5e4 d1d2 e4e3 d2e3 d3d2 e1d2
+70,white,0,16,b1b2 b5b4 d1d2 b4b3 e1e2 a5a4 d2d3 d5d4 e2e3 d4e3 d3d4 c5d4 c1c2 e3e2 c2b3 e2e1
+71,black,0,17,a1a2 d5d4 a2a3 b5b4 a3a4 e5e4 c1c2 e4e3 b1b2 d4d3 c2d3 e3e2 d1e2 b4b3 e2e3 c5c4 d3c4
+72,white,0,18,c1c2 b5b4 b1b2 e5e4 e1e2 e4e3 b2b3 c5c4 b3c4 d5c4 a1a2 c4c3 a2a3 b4a3 d1d2 e3d2 e2e3 d2d1
+73,black,0,17,a1a2 c5c4 a2a3 d5d4 b1b2 e5e4 c1c2 e4e3 b2b3 a5a4 b3b4 c4c3 e1e2 d4d3 e2d3 e3e2 d1e2
+74,white,0,16,e1e2 c5c4 a1a2 a5a4 e2e3 d5d4 e3e4 d4d3 b1b2 b5b4 a2a3 b4a3 c1c2 a3a2 c2d3 a2a1
+75,black,0,15,c1c2 b5b4 e1e2 d5d4 d1d2 a5a4 d2d3 b4b3 c2b3 a4b3 b1b2 e5e4 d3e4 d4d3 e4e5
+76,white,0,20,a1a2 b5b4 b1b2 a5a4 d1d2 b4b3 a2a3 c5c4 e1e2 d5d4 d2d3 c4c3 b2c3 d4c3 e2e3 b3b2 c1b2 c3b2 e3e4 b2b1
+77,black,0,17,d1d2 e5e4 b1b2 c5c4 c1c2 b5b4 b2b3 c4b3 c2b3 d5d4 e1e2 d4d3 e2e3 a5a4 b3a4 b4b3 a4a5
+78,white,0,18,c1c2 c5c4 b1b2 e5e4 d1d2 d5d4 a1a2 d4d3 c2d3 e4d3 b2b3 c4b3 a2b3 b5b4 e1e2 d3e2 d2d3 e2e1
+79,black,1,18,a1a2 a5a4 d1d2 b5b4 d2d3 e5e4 e1e2 e4e3 b1b2 a4a3 b2a3 b4a3 c1c2 d5d4 c2c3 d4c3 d3d4 c5d4
+80,white,0,18,e1e2 a5a4 c1c2 a4a3 a1a2 e5e4 e2e3 d5d4 e3d4 c5d4 d1d2 b5b4 d2d3 e4e3 c2c3 b4c3 b1b2 c3b2
+81,black,0,15,b1b2 d5d4 c1c2 b5b4 b2b3 e5e4 d1d2 d4d3 c2d3 e4d3 a1a2 a5a4 b3a4 c5c4 a4a5
+82,white,1,19,d1d2 b5b4 e1e2 c5c4 a1a2 e5e4 e2e3 b4b3 a2b3 c4b3 c1c2 a5a4 c2b3 a4b3 b1b2 d5d4 e3d4 e4e3 d4d5
+83,black,0,13,d1d2 e5e4 c1c2 d5d4 d2d3 e4e3 a1a2 c5c4 c2c3 b5b4 d3c4 b4b3 c4c5
+84,white,1,19,e1e2 a5a4 a1a2 e5e4 b1b2 e4e3 d1d2 e3d2 c1d2 d5d4 b2b3 a4a3 e2e3 d4e3 d2e3 c5c4 e3e4 b5b4 e4e5
+85,black,0,17,d1d2 a5a4 a1a2 c5c4 e1e2 b5b4 e2e3 d5d4 e3e4 b4b3 a2a3 d4d3 b1b2 c4c3 d2c3 d3d2 c1d2
+86,white,0,16,d1d2 c5c4 b1b2 d5d4 a1a2 d4d3 b2b3 e5e4 b3c4 b5c4 a2a3 a5a4 c1c2 d3c2 d2d3 c2c1
+87,black,0,17,d1d2 a5a4 a1a2 e5e4 e1e2 c5c4 c1c2 b5b4 c2c3 b4c3 d2c3 e4e3 a2a3 d5d4 c3d4 c4c3 d4d5
+88,white,1,17,e1e2 e5e4 a1a2 a5a4 d1d2 a4a3 b1b2 b5b4 e2e3 c5c4 b2a3 b4a3 c1c2 c4c3 d2c3 d5d4 c3d4
+89,black,1,20,b1b2 b5b4 e1e2 a5a4 e2e3 e5e4 c1c2 a4a3 b2a3 b4a3 c2c3 a3a2 c3c4 d5c4 d1d2 c4c3 d2d3 c3c2 d3d4 c2c1
+90,white,1,17,a1a2 c5c4 c1c2 a5a4 d1d2 a4a3 c2c3 d5d4 e1e2 d4c3 d2c3 e5e4 e2e3 b5b4 c3b4 c4c3 b4b5
+91,black,0,19,b1b2 c5c4 d1d2 b5b4 c1c2 b4b3 c2b3 c4b3 e1e2 d5d4 e2e3 a5a4 e3d4 e5d4 d2d3 a4a3 b2a3 b3b2 a1b2
+92,white,0,16,d1d2 e5e4 b1b2 d5d4 a1a2 d4d3 a2a3 c5c4 b2b3 c4b3 a3a4 b5a4 c1c2 b3b2 c2d3 b2b1
+93,black,1,18,e1e2 a5a4 e2e3 d5d4 e3e4 d4d3 d1d2 c5c4 b1b2 b5b4 a1a2 a4a3 b2b3 c4b3 a2b3 a3a2 c1c2 a2a1
+94,white,0,20,b1b2 d5d4 c1c2 c5c4 d1d2 d4d3 c2d3 c4d3 b2b3 e5e4 a1a2 b5b4 a2a3 b4a3 b3b4 a5b4 e1e2 a3a2 e2d3 a2a1
+95,black,1,20,c1c2 a5a4 d1d2 e5e4 c2c3 a4a3 b1b2 a3b2 a1b2 d5d4 e1e2 d4c3 b2c3 b5b4 c3c4 b4b3 e2e3 b3b2 d2d3 b2b1
+96,white,0,14,d1d2 e5e4 e1e2 b5b4 b1b2 b4b3 e2e3 c5c4 d2d3 c4d3 a1a2 b3a2 b2b3 a2a1
+97,black,0,21,a1a2 a5a4 d1d2 b5b4 d2d3 c5c4 e1e2 c4d3 e2d3 e5e4 d3d4 b4b3 a2b3 a4b3 c1c2 b3b2 c2c3 e4e3 c3c4 d5c4 d4d5
+98,white,0,18,b1b2 a5a4 d1d2 e5e4 a1a2 b5b4 e1e2 b4b3 a2b3 a4b3 d2d3 e4e3 d3d4 c5d4 c1c2 b3c2 b2b3 c2c1
+99,black,1,20,c1c2 a5a4 a1a2 b5b4 b1b2 c5c4 c2c3 b4c3 b2c3 d5d4 c3d4 e5d4 d1d2 c4c3 d2c3 d4c3 e1e2 c3c2 e2e3 c2c1
+100,white,0,20,b1b2 c5c4 e1e2 e5e4 e2e3 b5b4 c1c2 b4b3 c2b3 c4b3 d1d2 a5a4 d2d3 e4d3 e3e4 d5e4 a1a2 b3a2 b2b3 a4b3
+101,black,0,21,e1e2 e5e4 b1b2 b5b4 a1a2 a5a4 b2b3 a4b3 a2b3 c5c4 b3c4 d5c4 d1d2 c4c3 d2d3 e4d3 e2d3 c3c2 d3d4 b4b3 d4d5
+102,white,0,20,d1d2 a5a4 a1a2 d5d4 e1e2 a4a3 b1b2 a3b2 c1b2 c5c4 d2d3 c4c3 b2c3 d4c3 d3d4 e5d4 e2e3 c3c2 e3e4 c2c1
+103,black,0,17,d1d2 d5d4 a1a2 e5e4 a2a3 b5b4 a3a4 b4b3 e1e2 d4d3 e2e3 c5c4 b1b2 c4c3 b2c3 b3b2 c1b2
+104,white,0,18,d1d2 a5a4 c1c2 a4a3 a1a2 e5e4 c2c3 b5b4 e1e2 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+105,black,0,19,c1c2 a5a4 e1e2 b5b4 e2e3 c5c4 b1b2 a4a3 b2a3 b4a3 d1d2 d5d4 a1a2 d4d3 c2d3 c4c3 d2c3 e5e4 d3d4
+106,white,0,14,a1a2 a5a4 b1b2 d5d4 d1d2 d4d3 b2b3 a4a3 b3b4 c5b4 c1c2 d3c2 e1e2 c2c1
+107,black,0,17,c1c2 c5c4 b1b2 d5d4 c2c3 d4c3 b2c3 a5a4 e1e2 a4a3 a1a2 e5e4 e2e3 b5b4 c3b4 c4c3 b4b5
+108,white,0,18,b1b2 e5e4 a1a2 e4e3 c1c2 c5c4 d1d2 e3e2 b2b3 c4b3 c2b3 b5b4 d2d3 d5d4 a2a3 b4a3 b3b4 a5b4
+109,black,1,18,b1b2 d5d4 c1c2 c5c4 b2b3 c4b3 c2b3 a5a4 b3b4 d4d3 d1d2 a4a3 a1a2 e5e4 e1e2 d3e2 d2d3 e2e1
+110,white,1,19,a1a2 c5c4 a2a3 a5a4 c1c2 d5d4 b1b2 c4c3 b2c3 d4c3 d1d2 c3d2 e1d2 e5e4 c2c3 e4e3 d2e3 b5b4 c3b4
+111,black,1,18,e1e2 c5c4 e2e3 e5e4 d1d2 b5b4 c1c2 b4b3 c2b3 c4b3 a1a2 b3b2 a2a3 a5a4 d2d3 e4d3 e3e4 d5e4
+112,white,0,18,c1c2 b5b4 d1d2 e5e4 a1a2 d5d4 d2d3 e4e3 b1b2 a5a4 b2b3 a4b3 a2b3 e3e2 c2c3 b4c3 b3b4 c5b4
+113,black,1,18,e1e2 c5c4 e2e3 b5b4 c1c2 a5a4 b1b2 c4c3 b2c3 b4c3 a1a2 a4a3 e3e4 d5e4 d1d2 c3d2 c2c3 d2d1
+114,white,1,17,a1a2 a5a4 b1b2 c5c4 e1e2 d5d4 c1c2 c4c3 b2c3 d4c3 a2a3 e5e4 e2e3 b5b4 a3b4 a4a3 b4b5
+115,black,0,19,d1d2 e5e4 c1c2 c5c4 c2c3 b5b4 b1b2 b4c3 d2c3 e4e3 e1e2 a5a4 a1a2 a4a3 b2a3 d5d4 a3a4 d4c3 a4a5
+116,white,0,16,e1e2 b5b4 c1c2 d5d4 b1b2 c5c4 a1a2 c4c3 b2c3 b4c3 a2a3 a5a4 d1d2 c3d2 e2e3 d2d1
+117,black,0,19,e1e2 d5d4 a1a2 c5c4 a2a3 a5a4 d1d2 d4d3 e2d3 c4d3 c1c2 d3c2 b1c2 e5e4 c2c3 e4e3 d2e3 b5b4 c3b4
+118,white,0,18,e1e2 b5b4 a1a2 a5a4 d1d2 a4a3 c1c2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+119,black,0,17,e1e2 e5e4 b1b2 a5a4 a1a2 c5c4 a2a3 e4e3 d1d2 d5d4 d2e3 d4e3 c1c2 b5b4 a3b4 c4c3 b4b5
+120,white,0,14,e1e2 e5e4 b1b2 b5b4 a1a2 e4e3 d1d2 d5d4 b2b3 d4d3 c1c2 d3e2 c2c3 e2e1
+121,black,1,16,d1d2 e5e4 b1b2 b5b4 e1e2 b4b3 e2e3 a5a4 d2d3 e4d3 e3e4 d5e4 c1c2 b3c2 b2b3 c2c1
+122,white,0,14,e1e2 d5d4 a1a2 c5c4 c1c2 c4c3 a2a3 a5a4 e2e3 d4e3 d1d2 e3d2 b1b2 d2d1
+123,black,1,18,c1c2 b5b4 e1e2 c5c4 e2e3 d5d4 e3e4 d4d3 c2d3 c4d3 d1d2 a5a4 a1a2 a4a3 b1b2 a3b2 a2a3 b2b1
+124,white,0,14,b1b2 b5b4 d1d2 b4b3 e1e2 e5e4 d2d3 e4e3 d3d4 c5d4 a1a2 b3a2 b2b3 a2a1
+125,black,1,18,b1b2 e5e4 e1e2 b5b4 d1d2 c5c4 a1a2 b4b3 a2b3 c4b3 d2d3 e4e3 d3d4 a5a4 c1c2 b3c2 b2b3 a4b3
+126,white,1,19,b1b2 a5a4 a1a2 b5b4 c1c2 a4a3 b2a3 b4a3 d1d2 e5e4 c2c3 d5d4 e1e2 d4d3 e2d3 e4e3 d2e3 c5c4 d3c4
+127,black,0,19,d1d2 c5c4 b1b2 a5a4 c1c2 b5b4 c2c3 b4c3 b2c3 a4a3 a1a2 d5d4 e1e2 d4d3 e2d3 c4d3 c3c4 e5e4 c4c5
+128,white,0,18,e1e2 a5a4 d1d2 a4a3 c1c2 d5d4 b1b2 a3a2 e2e3 d4e3 d2e3 e5e4 b2b3 b5b4 c2c3 b4c3 b3b4 c5b4
+129,black,0,17,a1a2 b5b4 c1c2 d5d4 d1d2 e5e4 d2d3 e4e3 e1e2 a5a4 b1b2 a4a3 b2b3 c5c4 b3c4 b4b3 c4c5
+130,white,1,17,a1a2 e5e4 a2a3 e4e3 c1c2 d5d4 b1b2 a5a4 d1d2 c5c4 d2e3 d4e3 e1e2 c4c3 b2c3 b5b4 c3b4
+131,black,0,13,d1d2 a5a4 a1a2 e5e4 e1e2 b5b4 e2e3 d5d4 d2d3 e4d3 e3e4 c5c4 e4e5
+132,white,0,18,c1c2 d5d4 a1a2 a5a4 e1e2 e5e4 b1b2 e4e3 c2c3 d4c3 b2c3 a4a3 c3c4 b5c4 d1d2 e3d2 e2e3 d2d1
+133,black,0,19,d1d2 a5a4 a1a2 e5e4 e1e2 d5d4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 a2a3 d4d3 b1b2 d3d2 c1d2 c4c3 b2c3
+134,white,0,18,c1c2 d5d4 b1b2 c5c4 d1d2 d4d3 c2d3 c4d3 a1a2 b5b4 a2a3 b4a3 b2a3 a5a4 e1e2 d3e2 d2d3 e2e1
+135,black,0,19,d1d2 c5c4 c1c2 e5e4 c2c3 b5b4 b1b2 b4c3 d2c3 a5a4 a1a2 e4e3 e1e2 a4a3 b2a3 d5d4 c3d4 c4c3 d4d5
+136,white,0,18,a1a2 c5c4 a2a3 e5e4 b1b2 e4e3 e1e2 b5b4 c1c2 b4a3 b2a3 d5d4 a3a4 c4c3 d1d2 c3d2 c2c3 d2d1
+137,black,1,18,e1e2 d5d4 a1a2 c5c4 a2a3 b5b4 a3a4 b4b3 d1d2 d4d3 e2d3 c4d3 c1c2 d3c2 b1c2 b3c2 d2d3 c2c1
+138,white,1,17,a1a2 e5e4 d1d2 c5c4 b1b2 a5a4 a2a3 d5d4 e1e2 e4e3 d2e3 d4e3 c1c2 b5b4 a3b4 c4c3 b4b5
+139,black,0,19,c1c2 c5c4 d1d2 d5d4 c2c3 a5a4 b1b2 d4d3 a1a2 e5e4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 a3b4 a4a3 b4b5
+140,white,1,19,a1a2 c5c4 c1c2 d5d4 a2a3 a5a4 b1b2 d4d3 c2c3 e5e4 d1d2 e4e3 d2e3 d3d2 e1d2 b5b4 e3e4 b4c3 d2c3
+141,black,1,16,b1b2 d5d4 d1d2 b5b4 b2b3 d4d3 a1a2 e5e4 a2a3 b4a3 b3b4 c5b4 c1c2 d3c2 e1e2 c2c1
+142,white,0,14,e1e2 e5e4 b1b2 b5b4 a1a2 e4e3 d1d2 d5d4 b2b3 d4d3 c1c2 e3d2 c2d3 d2d1
+143,black,0,19,c1c2 c5c4 b1b2 a5a4 c2c3 d5d4 d1d2 d4d3 a1a2 e5e4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 a3b4 a4a3 b2a3
+144,white,0,18,c1c2 b5b4 e1e2 e5e4 d1d2 a5a4 a1a2 a4a3 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+145,black,1,20,d1d2 d5d4 a1a2 e5e4 a2a3 c5c4 c1c2 d4d3 c2d3 c4d3 b1b2 a5a4 b2b3 a4b3 a3a4 b5a4 e1e2 b3b2 e2d3 e4d3
+146,white,1,21,d1d2 c5c4 b1b2 e5e4 a1a2 a5a4 c1c2 b5b4 a2a3 b4a3 b2a3 d5d4 e1e2 d4d3 e2d3 c4d3 c2c3 e4e3 c3c4 e3e2 c4c5
+147,black,0,21,a1a2 d5d4 d1d2 a5a4 b1b2 c5c4 c1c2 b5b4 d2d3 c4c3 b2c3 d4c3 e1e2 a4a3 e2e3 b4b3 d3d4 e5d4 e3e4 b3a2 e4e5
+148,white,0,14,e1e2 c5c4 a1a2 b5b4 c1c2 c4c3 e2e3 e5e4 a2a3 b4a3 b1b2 c3b2 d1d2 b2b1
+149,black,0,15,d1d2 b5b4 e1e2 d5d4 d2d3 a5a4 c1c2 b4b3 c2b3 a4b3 b1b2 e5e4 d3e4 d4d3 e4e5
+150,white,1,15,b1b2 a5a4 e1e2 d5d4 d1d2 b5b4 a1a2 b4b3 a2b3 a4b3 d2d3 e5e4 d3e4 d4d3 e4e5
+151,black,1,18,c1c2 a5a4 a1a2 a4a3 d1d2 b5b4 e1e2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+152,white,0,18,d1d2 d5d4 e1e2 c5c4 e2e3 b5b4 a1a2 a5a4 c1c2 d4e3 d2e3 c4c3 e3e4 a4a3 b1b2 c3b2 c2c3 b4c3
+153,black,0,15,a1a2 b5b4 e1e2 e5e4 b1b2 d5d4 b2b3 e4e3 c1c2 d4d3 c2d3 a5a4 b3a4 c5c4 a4a5
+154,white,1,15,b1b2 e5e4 d1d2 b5b4 a1a2 d5d4 e1e2 d4d3 e2d3 e4d3 b2b3 a5a4 b3a4 c5c4 a4a5
+155,black,0,15,c1c2 b5b4 d1d2 d5d4 d2d3 a5a4 a1a2 a4a3 e1e2 b4b3 c2b3 e5e4 d3e4 d4d3 e4e5
+156,white,0,18,a1a2 a5a4 d1d2 d5d4 c1c2 a4a3 d2d3 c5c4 d3c4 b5c4 e1e2 c4c3 e2e3 d4e3 b1b2 c3b2 c2c3 b2b1
+157,black,0,21,b1b2 e5e4 e1e2 a5a4 a1a2 b5b4 b2b3 a4b3 a2b3 c5c4 b3c4 d5c4 d1d2 c4c3 d2d3 e4d3 e2d3 b4b3 d3d4 b3b2 d4d5
+158,white,0,18,a1a2 e5e4 d1d2 b5b4 c1c2 a5a4 e1e2 a4a3 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+159,black,0,19,c1c2 e5e4 b1b2 c5c4 c2c3 b5b4 d1d2 b4b3 e1e2 a5a4 e2e3 a4a3 b2a3 b3b2 a1b2 d5d4 a3a4 d4c3 b2c3
+160,white,0,16,e1e2 b5b4 e2e3 d5d4 e3e4 c5c4 d1d2 a5a4 c1c2 b4b3 a1a2 b3a2 b1a2 a4a3 c2c3 d4d3
+161,black,0,19,a1a2 d5d4 a2a3 e5e4 e1e2 a5a4 d1d2 b5b4 d2d3 e4d3 a3b4 c5b4 e2d3 a4a3 c1c2 b4b3 c2b3 a3a2 b1a2
+162,white,0,18,c1c2 d5d4 a1a2 a5a4 d1d2 a4a3 d2d3 c5c4 d3c4 b5c4 e1e2 c4c3 e2e3 d4e3 b1b2 e3e2 b2b3 e2e1
+163,black,1,16,a1a2 b5b4 c1c2 c5c4 e1e2 e5e4 d1d2 d5d4 e2e3 d4d3 c2d3 c4d3 b1b2 a5a4 a2a3 b4b3
+164,white,0,18,c1c2 c5c4 e1e2 d5d4 d1d2 c4c3 d2d3 b5b4 b1b2 a5a4 b2c3 b4c3 e2e3 d4e3 a1a2 e3e2 d3d4 e2e1
+165,black,0,15,d1d2 d5d4 a1a2 b5b4 d2d3 a5a4 c1c2 a4a3 e1e2 b4b3 c2b3 c5c4 b3b4 e5e4 b4b5
+166,white,0,18,d1d2 a5a4 e1e2 a4a3 c1c2 d5d4 b1b2 a3a2 d2d3 c5c4 b2b3 c4b3 c2b3 b5b4 e2e3 d4e3 d3d4 e5d4
+167,black,0,21,d1d2 d5d4 a1a2 e5e4 a2a3 a5a4 e1e2 d4d3 e2d3 e4d3 c1c2 d3c2 b1c2 b5b4 a3b4 c5b4 d2d3 b4b3 d3d4 b3b2 d4d5
+168,white,1,19,b1b2 e5e4 d1d2 a5a4 c1c2 d5d4 a1a2 d4d3 c2c3 c5c4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 a3b4 a4a3 b2a3
+169,black,0,15,c1c2 d5d4 b1b2 b5b4 b2b3 e5e4 a1a2 d4d3 c2d3 e4d3 d1d2 a5a4 b3a4 b4b3 a4a5
+170,white,0,16,b1b2 d5d4 d1d2 d4d3 a1a2 c5c4 b2b3 e5e4 b3c4 b5c4 a2a3 a5a4 c1c2 d3c2 d2d3 c2c1
+171,black,0,17,b1b2 c5c4 d1d2 e5e4 e1e2 a5a4 a1a2 b5b4 e2e3 a4a3 b2a3 b4a3 c1c2 c4c3 d2c3 d5d4 c3d4
+172,white,1,17,e1e2 a5a4 b1b2 e5e4 a1a2 e4e3 d1d2 e3d2 c1d2 d5d4 e2e3 d4e3 d2e3 c5c4 e3e4 a4a3 e4e5
+173,black,0,19,c1c2 c5c4 a1a2 d5d4 a2a3 e5e4 b1b2 c4c3 b2c3 d4c3 d1d2 c3d2 e1d2 a5a4 c2c3 e4e3 d2e3 b5b4 c3b4
+174,white,1,17,d1d2 d5d4 e1e2 e5e4 d2d3 e4e3 c1c2 b5b4 b1b2 a5a4 b2b3 a4b3 c2b3 c5c4 d3c4 d4d3 c4c5
+175,black,1,18,a1a2 d5d4 a2a3 b5b4 a3a4 e5e4 d1d2 b4b3 e1e2 d4d3 e2d3 e4d3 c1c2 d3c2 b1c2 b3b2 c2c3 b2b1
+176,white,0,18,c1c2 e5e4 b1b2 e4e3 a1a2 b5b4 d1d2 e3e2 c2c3 b4c3 d2c3 a5a4 a2a3 c5c4 b2b3 c4b3 c3c4 d5c4
+177,black,0,17,c1c2 b5b4 d1d2 e5e4 d2d3 c5c4 d3d4 a5a4 e1e2 a4a3 e2e3 c4c3 a1a2 b4b3 c2b3 c3c2 b1c2
+178,white,1,21,d1d2 d5d4 a1a2 a5a4 e1e2 a4a3 b1b2 a3b2 c1b2 e5e4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 a2a3 d4d3 a3a4 d3d2 a4a5
+179,black,1,14,d1d2 b5b4 b1b2 b4b3 e1e2 c5c4 d2d3 c4d3 e2d3 d5d4 c1c2 b3c2 b2b3 c2c1
+180,white,1,17,a1a2 b5b4 b1b2 c5c4 a2a3 d5d4 e1e2 e5e4 d1d2 b4a3 b2a3 c4c3 d2c3 a5a4 c3d4 e4e3 d4d5
+181,black,1,20,e1e2 b5b4 e2e3 c5c4 c1c2 a5a4 d1d2 d5d4 e3e4 c4c3 d2d3 b4b3 c2b3 a4b3 a1a2 c3c2 b1c2 b3c2 a2a3 c2c1
+182,white,0,18,d1d2 b5b4 c1c2 a5a4 b1b2 b4b3 c2c3 c5c4 e1e2 d5d4 e2e3 d4c3 d2c3 e5e4 a1a2 b3a2 b2b3 a4b3
+183,black,0,17,b1b2 a5a4 c1c2 e5e4 c2c3 e4e3 d1d2 e3d2 e1d2 d5d4 a1a2 b5b4 c3b4 c5b4 d2d3 b4b3 a2a3
+184,white,0,16,e1e2 b5b4 a1a2 e5e4 d1d2 a5a4 b1b2 b4b3 a2b3 a4b3 e2e3 c5c4 c1c2 b3c2 b2b3 c2c1
+185,black,0,17,e1e2 b5b4 b1b2 c5c4 e2e3 d5d4 e3e4 d4d3 a1a2 b4b3 a2a3 a5a4 d1d2 c4c3 d2c3 d3d2 c1d2
+186,white,0,18,d1d2 d5d4 a1a2 a5a4 e1e2 a4a3 b1b2 a3b2 c1b2 c5c4 b2b3 c4c3 d2c3 d4c3 e2e3 c3c2 e3e4 c2c1
+187,black,0,17,d1d2 c5c4 a1a2 b5b4 c1c2 d5d4 d2d3 c4d3 c2d3 a5a4 b1b2 b4b3 a2a3 e5e4 d3e4 d4d3 e4e5
+188,white,1,15,a1a2 e5e4 a2a3 e4e3 c1c2 c5c4 d1d2 e3e2 c2c3 b5b4 a3b4 a5b4 c3b4 d5d4 b4b5
+189,black,0,15,b1b2 b5b4 e1e2 d5d4 b2b3 e5e4 c1c2 e4e3 a1a2 d4d3 c2d3 a5a4 b3a4 c5c4 a4a5
+190,white,0,16,e1e2 b5b4 d1d2 c5c4 e2e3 d5d4 e3e4 a5a4 c1c2 b4b3 a1a2 b3a2 b1a2 a4a3 c2c3 d4d3
+191,black,0,17,e1e2 c5c4 e2e3 a5a4 a1a2 d5d4 e3e4 b5b4 d1d2 c4c3 d2d3 a4a3 c1c2 b4b3 a2b3 a3a2 b1a2
+192,white,0,18,c1c2 d5d4 b1b2 b5b4 d1d2 c5c4 a1a2 d4d3 c2d3 c4d3 a2a3 b4a3 b2a3 a5a4 e1e2 d3e2 d2d3 e2e1
+193,black,0,13,c1c2 c5c4 a1a2 a5a4 a2a3 e5e4 e1e2 c4c3 e2e3 b5b4 a3b4 d5d4 b4b5
+194,white,1,15,a1a2 c5c4 d1d2 e5e4 a2a3 d5d4 e1e2 c4c3 b1b2 c3c2 b2b3 b5b4 a3a4 e4e3 d2d3
+195,black,1,18,a1a2 d5d4 a2a3 c5c4 b1b2 b5b4 a3a4 e5e4 c1c2 d4d3 c2d3 c4d3 d1d2 b4b3 e1e2 d3e2 d2d3 e4d3
+196,white,1,19,d1d2 d5d4 c1c2 e5e4 b1b2 d4d3 c2c3 a5a4 a1a2 c5c4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 a3b4 a4a3 b4b5
+197,black,0,19,c1c2 c5c4 d1d2 e5e4 c2c3 b5b4 b1b2 b4c3 d2c3 e4e3 e1e2 a5a4 a1a2 a4a3 b2a3 d5d4 c3d4 c4c3 d4d5
+198,white,0,18,e1e2 c5c4 e2e3 a5a4 b1b2 b5b4 a1a2 d5d4 e3e4 c4c3 b2c3 b4c3 c1c2 a4a3 d1d2 c3d2 c2c3 d4c3
+199,black,1,16,d1d2 b5b4 a1a2 a5a4 d2d3 c5c4 e1e2 a4a3 c1c2 e5e4 d3d4 e4e3 c2c3 b4c3 b1b2 c3b2
+200,white,0,18,d1d2 c5c4 e1e2 a5a4 c1c2 a4a3 b1b2 a3a2 c2c3 d5d4 e2e3 d4c3 b2c3 e5e4 d2d3 c4d3 c3c4 b5c4
+201,black,0,17,d1d2 a5a4 a1a2 c5c4 e1e2 e5e4 e2e3 a4a3 b1b2 b5b4 b2a3 b4a3 c1c2 d5d4 e3d4 c4c3 d4d5
+202,white,0,18,e1e2 c5c4 e2e3 b5b4 a1a2 d5d4 e3e4 d4d3 d1d2 b4b3 a2b3 c4b3 c1c2 d3c2 b1c2 b3c2 d2d3 c2c1
+203,black,0,19,a1a2 d5d4 d1d2 e5e4 a2a3 c5c4 e1e2 c4c3 d2c3 d4c3 e2e3 b5b4 a3b4 a5b4 c1c2 b4b3 c2b3 c3c2 b1c2
+204,white,0,18,e1e2 c5c4 e2e3 d5d4 d1d2 a5a4 c1c2 a4a3 e3e4 c4c3 d2c3 d4c3 b1b2 a3b2 a1b2 c3b2 c2c3 b2b1
+205,black,1,18,c1c2 e5e4 b1b2 e4e3 e1e2 b5b4 b2b3 c5c4 b3c4 d5c4 c2c3 b4c3 a1a2 c3c2 d1c2 a5a4 a2a3 c4c3
+206,white,1,17,e1e2 b5b4 b1b2 e5e4 a1a2 e4e3 d1d2 d5d4 d2d3 a5a4 c1c2 b4b3 c2b3 a4b3 a2b3 c5c4 b3c4
+207,black,0,19,c1c2 c5c4 e1e2 b5b4 e2e3 e5e4 d1d2 c4c3 d2c3 b4c3 b1b2 c3b2 a1b2 a5a4 c2c3 a4a3 b2a3 d5d4 c3d4
+208,white,0,14,d1d2 d5d4 b1b2 d4d3 a1a2 b5b4 a2a3 b4a3 b2a3 a5a4 e1e2 d3e2 d2d3 e2e1
+209,black,0,19,a1a2 c5c4 a2a3 a5a4 c1c2 d5d4 b1b2 d4d3 c2c3 e5e4 d1d2 e4e3 d2e3 d3d2 e1d2 b5b4 e3e4 b4a3 e4e5
+210,white,0,18,e1e2 b5b4 c1c2 a5a4 d1d2 a4a3 b1b2 a3a2 b2b3 c5c4 e2e3 c4b3 c2b3 e5e4 d2d3 e4d3 e3e4 d5e4
+211,black,0,17,d1d2 a5a4 a1a2 c5c4 e1e2 e5e4 b1b2 d5d4 a2a3 e4e3 d2e3 d4e3 c1c2 c4c3 b2c3 b5b4 c3b4
+212,white,0,16,d1d2 c5c4 c1c2 d5d4 a1a2 b5b4 e1e2 c4c3 d2c3 d4c3 e2e3 e5e4 b1b2 c3b2 a2a3 b2b1
+213,black,1,18,b1b2 a5a4 e1e2 b5b4 e2e3 e5e4 c1c2 d5d4 d1d2 d4e3 d2e3 b4b3 c2c3 c5c4 a1a2 b3a2 b2b3 a2a1
+214,white,0,18,b1b2 a5a4 a1a2 d5d4 c1c2 e5e4 e1e2 e4e3 c2c3 d4c3 b2c3 a4a3 c3c4 b5c4 d1d2 e3d2 e2e3 d2d1
+215,black,0,19,b1b2 c5c4 c1c2 a5a4 c2c3 d5d4 d1d2 d4c3 b2c3 a4a3 a1a2 e5e4 e1e2 e4e3 d2e3 b5b4 c3b4 c4c3 b4b5
+216,white,0,18,c1c2 e5e4 d1d2 a5a4 a1a2 a4a3 c2c3 b5b4 e1e2 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+217,black,1,18,d1d2 c5c4 a1a2 d5d4 a2a3 b5b4 a3a4 b4b3 e1e2 d4d3 e2d3 c4d3 c1c2 b3c2 b1c2 d3c2 d2d3 c2c1
+218,white,0,20,b1b2 a5a4 e1e2 b5b4 a1a2 b4b3 a2a3 c5c4 e2e3 d5d4 e3e4 c4c3 b2c3 d4c3 d1d2 c3d2 c1d2 b3b2 d2d3 b2b1
+219,black,0,17,e1e2 c5c4 e2e3 d5d4 e3e4 b5b4 d1d2 a5a4 a1a2 b4b3 a2a3 d4d3 b1b2 c4c3 b2c3 b3b2 c1b2
+220,white,1,17,e1e2 e5e4 c1c2 e4e3 a1a2 c5c4 c2c3 b5b4 b1b2 b4c3 b2c3 a5a4 a2a3 d5d4 c3d4 c4c3 d4d5
+221,black,0,17,d1d2 e5e4 c1c2 c5c4 c2c3 b5b4 a1a2 b4c3 d2c3 e4e3 e1e2 a5a4 a2a3 d5d4 c3d4 c4c3 d4d5
+222,white,0,18,c1c2 a5a4 e1e2 a4a3 a1a2 e5e4 e2e3 d5d4 e3d4 c5d4 d1d2 b5b4 d2d3 e4e3 b1b2 a3b2 a2a3 b2b1
+223,black,0,17,c1c2 c5c4 d1d2 e5e4 c2c3 b5b4 a1a2 b4c3 d2c3 e4e3 e1e2 a5a4 a2a3 d5d4 c3d4 c4c3 d4d5
+224,white,1,17,b1b2 c5c4 a1a2 a5a4 a2a3 d5d4 e1e2 c4c3 b2c3 d4c3 c1c2 e5e4 e2e3 b5b4 a3b4 a4a3 b4b5
+225,black,0,19,c1c2 c5c4 a1a2 b5b4 e1e2 e5e4 d1d2 c4c3 d2d3 e4d3 c2d3 d5d4 e2e3 c3c2 b1c2 d4e3 d3d4 e3e2 d4d5
+226,white,0,16,b1b2 a5a4 c1c2 b5b4 a1a2 a4a3 b2a3 b4a3 e1e2 d5d4 c2c3 d4c3 e2e3 e5e4 d1d2 c3d2
+227,black,0,19,d1d2 a5a4 a1a2 e5e4 e1e2 d5d4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 a2a3 c4c3 c1c2 d4d3 c2d3 c3c2 b1c2
+228,white,0,18,a1a2 c5c4 d1d2 a5a4 e1e2 a4a3 e2e3 d5d4 c1c2 d4e3 d2e3 b5b4 e3e4 c4c3 b1b2 a3b2 a2a3 b4a3
+229,black,0,19,e1e2 c5c4 e2e3 b5b4 a1a2 a5a4 d1d2 c4c3 d2c3 b4c3 a2a3 d5d4 e3d4 e5d4 c1c2 d4d3 c2d3 c3c2 b1c2
+230,white,0,16,b1b2 e5e4 d1d2 d5d4 e1e2 d4d3 e2e3 a5a4 a1a2 b5b4 a2a3 b4b3 c1c2 b3c2 b2b3 c2c1
+231,black,1,18,c1c2 a5a4 d1d2 a4a3 a1a2 b5b4 e1e2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+232,white,1,15,a1a2 e5e4 a2a3 e4e3 d1d2 e3e2 b1b2 a5a4 d2d3 b5b4 d3d4 c5c4 a3b4 a4a3 b4b5
+233,black,0,15,c1c2 b5b4 d1d2 d5d4 d2d3 a5a4 e1e2 b4b3 c2b3 a4b3 b1b2 c5c4 d3c4 e5e4 c4c5
+234,white,1,21,e1e2 a5a4 a1a2 e5e4 c1c2 a4a3 e2e3 b5b4 d1d2 c5c4 c2c3 b4b3 a2b3 c4b3 d2d3 e4d3 e3e4 d5e4 c3c4 d3d2 c4c5
+235,black,0,15,b1b2 d5d4 e1e2 b5b4 b2b3 e5e4 c1c2 e4e3 a1a2 d4d3 c2d3 a5a4 b3a4 c5c4 a4a5
+236,white,1,17,c1c2 c5c4 e1e2 e5e4 a1a2 a5a4 b1b2 d5d4 c2c3 d4c3 b2c3 e4e3 a2a3 b5b4 c3b4 c4c3 b4b5
+237,black,0,15,c1c2 a5a4 a1a2 d5d4 d1d2 b5b4 d2d3 a4a3 e1e2 b4b3 c2b3 c5c4 d3c4 d4d3 c4c5
+238,white,1,15,b1b2 b5b4 c1c2 a5a4 e1e2 a4a3 e2e3 a3a2 b2b3 c5c4 e3e4 d5d4 b3c4 b4b3 c4c5
+239,black,1,18,d1d2 e5e4 a1a2 b5b4 c1c2 a5a4 e1e2 a4a3 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+240,white,0,18,e1e2 a5a4 b1b2 e5e4 d1d2 d5d4 a1a2 d4d3 e2d3 e4d3 b2b3 a4a3 b3b4 c5b4 c1c2 d3c2 d2d3 c2c1
+241,black,0,17,b1b2 b5b4 e1e2 c5c4 e2e3 d5d4 e3e4 d4d3 a1a2 b4b3 a2a3 a5a4 d1d2 c4c3 d2c3 d3d2 c1d2
+242,white,1,17,d1d2 a5a4 b1b2 c5c4 e1e2 d5d4 c1c2 e5e4 c2c3 d4c3 d2c3 e4e3 a1a2 a4a3 b2a3 b5b4 a3b4
+243,black,0,17,a1a2 e5e4 a2a3 c5c4 b1b2 b5b4 a3a4 e4e3 c1c2 c4c3 b2b3 d5d4 e1e2 d4d3 e2d3 e3e2 d1e2
+244,white,0,18,a1a2 b5b4 b1b2 e5e4 e1e2 e4e3 d1d2 e3d2 c1d2 c5c4 d2d3 c4c3 b2c3 b4c3 a2a3 c3c2 d3d4 c2c1
+245,black,1,18,c1c2 e5e4 b1b2 b5b4 e1e2 e4e3 b2b3 c5c4 b3c4 d5c4 c2c3 b4c3 a1a2 a5a4 d1d2 c3d2 a2a3 c4c3
+246,white,0,18,e1e2 b5b4 e2e3 c5c4 d1d2 a5a4 a1a2 b4b3 a2b3 a4b3 c1c2 b3b2 c2c3 e5e4 d2d3 c4d3 c3c4 d5c4
+247,black,0,17,d1d2 e5e4 c1c2 b5b4 c2c3 b4c3 d2c3 c5c4 e1e2 e4e3 a1a2 a5a4 a2a3 d5d4 c3d4 c4c3 d4d5
+248,white,1,19,e1e2 e5e4 a1a2 a5a4 d1d2 a4a3 b1b2 a3b2 c1b2 b5b4 d2d3 e4e3 a2a3 b4a3 b2a3 d5d4 a3a4 c5c4 a4a5
+249,black,0,19,e1e2 e5e4 b1b2 b5b4 a1a2 c5c4 e2e3 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 a5a4 c2c3 a4a3 b2a3 d5d4 c3d4
+250,white,0,18,e1e2 c5c4 d1d2 e5e4 b1b2 b5b4 c1c2 b4b3 c2b3 c4b3 d2d3 e4d3 e2d3 d5d4 a1a2 b3a2 b2b3 a2a1
+251,black,0,15,e1e2 a5a4 a1a2 d5d4 d1d2 b5b4 d2d3 b4b3 a2a3 b3b2 c1b2 e5e4 d3e4 d4d3 e4e5
+252,white,0,18,c1c2 a5a4 d1d2 a4a3 a1a2 c5c4 d2d3 c4c3 e1e2 d5d4 e2e3 d4e3 d3d4 e5d4 b1b2 b5b4 b2b3 e3e2
+253,black,0,19,e1e2 a5a4 a1a2 e5e4 b1b2 d5d4 a2a3 d4d3 e2d3 e4d3 c1c2 c5c4 c2d3 c4d3 d1d2 b5b4 a3b4 a4a3 b2a3
+254,white,1,15,e1e2 e5e4 b1b2 b5b4 a1a2 e4e3 d1d2 d5d4 d2e3 d4e3 b2b3 c5c4 b3c4 a5a4 c4c5
+255,black,0,19,e1e2 a5a4 e2e3 e5e4 a1a2 d5d4 e3d4 c5d4 b1b2 d4d3 b2b3 a4b3 a2b3 b5b4 d1d2 e4e3 d2e3 d3d2 c1d2
+256,white,1,17,a1a2 a5a4 c1c2 a4a3 d1d2 c5c4 c2c3 d5d4 e1e2 d4c3 d2c3 e5e4 e2e3 b5b4 c3b4 c4c3 b4b5
+257,black,0,17,e1e2 e5e4 b1b2 c5c4 e2e3 a5a4 a1a2 b5b4 d1d2 a4a3 b2a3 b4a3 c1c2 d5d4 e3d4 e4e3 d4d5
+258,white,1,17,e1e2 a5a4 a1a2 e5e4 b1b2 e4e3 d1d2 d5d4 a2a3 c5c4 d2e3 d4e3 c1c2 b5b4 a3b4 a4a3 b4b5
+259,black,0,17,e1e2 b5b4 e2e3 e5e4 d1d2 c5c4 a1a2 c4c3 d2c3 b4c3 c1c2 a5a4 a2a3 d5d4 e3d4 e4e3 d4d5
+260,white,1,21,c1c2 a5a4 e1e2 a4a3 a1a2 b5b4 e2e3 e5e4 d1d2 c5c4 c2c3 b4b3 a2b3 c4b3 d2d3 e4d3 c3c4 d5c4 e3e4 a3a2 e4e5
+261,black,1,20,a1a2 c5c4 a2a3 a5a4 c1c2 d5d4 d1d2 d4d3 c2d3 c4d3 b1b2 e5e4 b2b3 a4b3 a3a4 b5a4 e1e2 b3b2 e2d3 e4d3
+262,white,0,18,a1a2 b5b4 b1b2 c5c4 e1e2 b4b3 a2b3 c4b3 e2e3 d5d4 e3e4 d4d3 c1c2 b3c2 d1c2 d3c2 b2b3 c2c1
+263,black,0,19,d1d2 e5e4 c1c2 b5b4 c2c3 b4c3 d2c3 c5c4 b1b2 e4e3 e1e2 a5a4 a1a2 a4a3 b2a3 d5d4 c3d4 c4c3 d4d5
+264,white,0,18,d1d2 a5a4 a1a2 d5d4 c1c2 a4a3 d2d3 c5c4 d3c4 b5c4 e1e2 c4c3 e2e3 d4e3 b1b2 a3b2 a2a3 b2b1
+265,black,0,21,e1e2 b5b4 e2e3 c5c4 d1d2 a5a4 a1a2 b4b3 a2b3 c4b3 c1c2 b3b2 d2d3 d5d4 c2c3 d4c3 d3d4 e5d4 e3d4 c3c2 d4d5
+266,white,0,20,d1d2 b5b4 c1c2 d5d4 b1b2 c5c4 d2d3 c4d3 c2d3 b4b3 e1e2 a5a4 e2e3 d4e3 d3d4 e5d4 a1a2 e3e2 a2a3 d4d3
+267,black,0,19,a1a2 b5b4 c1c2 e5e4 b1b2 a5a4 b2b3 a4b3 c2b3 e4e3 d1d2 d5d4 d2e3 d4e3 e1e2 c5c4 b3c4 b4b3 a2b3
+268,white,0,20,a1a2 e5e4 d1d2 d5d4 a2a3 c5c4 c1c2 d4d3 c2d3 c4d3 b1b2 a5a4 b2b3 a4b3 a3a4 b5a4 e1e2 b3b2 e2d3 b2b1
+269,black,0,17,a1a2 d5d4 d1d2 e5e4 a2a3 a5a4 c1c2 b5b4 b1b2 b4a3 b2a3 e4e3 d2e3 d4e3 c2c3 c5c4 e1e2
+270,white,0,18,b1b2 e5e4 a1a2 e4e3 c1c2 d5d4 e1e2 a5a4 c2c3 d4c3 b2c3 a4a3 c3c4 b5c4 d1d2 e3d2 e2e3 d2d1
+271,black,0,19,d1d2 e5e4 c1c2 d5d4 d2d3 e4d3 c2d3 a5a4 a1a2 c5c4 d3c4 b5c4 a2a3 c4c3 e1e2 d4d3 e2d3 c3c2 b1c2
+272,white,0,16,b1b2 a5a4 a1a2 e5e4 d1d2 d5d4 e1e2 d4d3 e2d3 e4d3 a2a3 c5c4 c1c2 d3c2 d2d3 c2c1
+273,black,0,15,d1d2 d5d4 a1a2 b5b4 d2d3 a5a4 c1c2 a4a3 e1e2 b4b3 c2b3 c5c4 b3c4 e5e4 c4c5
+274,white,1,17,d1d2 c5c4 e1e2 a5a4 a1a2 a4a3 b1b2 b5b4 e2e3 e5e4 b2a3 b4a3 c1c2 d5d4 e3d4 c4c3 d4d5
+275,black,0,17,a1a2 d5d4 a2a3 b5b4 a3a4 c5c4 d1d2 b4b3 e1e2 d4d3 e2e3 e5e4 b1b2 c4c3 d2c3 d3d2 c1d2
+276,white,1,19,d1d2 e5e4 e1e2 d5d4 c1c2 e4e3 d2e3 d4e3 c2c3 a5a4 b1b2 b5b4 a1a2 b4b3 a2b3 a4a3 b2a3 c5c4 b3c4
+277,black,1,20,e1e2 b5b4 b1b2 a5a4 e2e3 e5e4 c1c2 b4b3 c2b3 a4b3 d1d2 c5c4 d2d3 e4d3 e3e4 d5e4 a1a2 b3a2 b2b3 c4b3
+278,white,0,20,d1d2 b5b4 c1c2 c5c4 b1b2 b4b3 c2b3 c4b3 d2d3 a5a4 e1e2 d5d4 e2e3 d4e3 d3d4 e5d4 a1a2 d4d3 a2a3 e3e2
+279,black,0,17,a1a2 e5e4 a2a3 e4e3 b1b2 b5b4 a3a4 c5c4 c1c2 c4c3 b2b3 d5d4 e1e2 d4d3 c2d3 c3c2 d1c2
+280,white,0,18,e1e2 c5c4 e2e3 b5b4 d1d2 e5e4 a1a2 c4c3 b1b2 c3d2 c1d2 a5a4 b2b3 a4a3 d2d3 e4d3 e3e4 d5e4
+281,black,1,18,d1d2 e5e4 a1a2 d5d4 a2a3 c5c4 c1c2 c4c3 d2c3 d4c3 e1e2 e4e3 a3a4 b5a4 b1b2 c3b2 c2c3 b2b1
+282,white,1,19,c1c2 a5a4 b1b2 c5c4 d1d2 b5b4 a1a2 a4a3 b2a3 b4a3 d2d3 c4d3 c2d3 d5d4 e1e2 e5e4 d3e4 d4d3 e2d3
+283,black,1,18,d1d2 c5c4 e1e2 e5e4 e2e3 b5b4 c1c2 b4b3 c2b3 c4b3 a1a2 b3b2 d2d3 e4d3 a2a3 d3d2 e3e4 d2d1
+284,white,1,15,a1a2 d5d4 a2a3 e5e4 d1d2 c5c4 e1e2 c4c3 b1b2 c3c2 b2b3 d4d3 e2e3 a5a4 b3b4
+285,black,1,18,c1c2 e5e4 a1a2 a5a4 e1e2 a4a3 e2e3 d5d4 e3d4 c5d4 d1d2 b5b4 d2d3 e4e3 c2c3 e3e2 c3b4 e2e1
+286,white,1,17,d1d2 a5a4 e1e2 a4a3 a1a2 d5d4 b1b2 b5b4 b2b3 e5e4 d2d3 e4e3 c1c2 c5c4 b3c4 b4b3 c4c5
+287,black,0,15,c1c2 b5b4 d1d2 d5d4 d2d3 a5a4 e1e2 b4b3 c2b3 a4b3 b1b2 c5c4 d3c4 d4d3 c4c5
+288,white,0,18,b1b2 e5e4 c1c2 e4e3 e1e2 b5b4 b2b3 c5c4 b3c4 d5c4 a1a2 c4c3 a2a3 b4a3 d1d2 a3a2 d2e3 a2a1
+289,black,0,17,d1d2 e5e4 e1e2 c5c4 a1a2 b5b4 e2e3 c4c3 d2c3 b4c3 c1c2 a5a4 a2a3 d5d4 e3d4 e4e3 d4d5
+290,white,0,18,a1a2 b5b4 c1c2 e5e4 b1b2 e4e3 d1d2 e3e2 a2a3 b4a3 b2a3 a5a4 c2c3 c5c4 d2d3 c4d3 c3c4 d5c4
+291,black,1,18,b1b2 a5a4 d1d2 c5c4 c1c2 b5b4 c2c3 b4b3 e1e2 d5d4 e2e3 d4e3 d2e3 e5e4 a1a2 b3a2 b2b3 a2a1
+292,white,1,21,b1b2 a5a4 a1a2 e5e4 d1d2 c5c4 e1e2 b5b4 a2a3 b4a3 b2a3 d5d4 c1c2 d4d3 e2d3 c4d3 c2c3 e4e3 c3c4 e3e2 c4c5
+293,black,0,17,c1c2 e5e4 a1a2 e4e3 a2a3 d5d4 b1b2 c5c4 b2b3 a5a4 b3b4 c4c3 e1e2 d4d3 e2d3 e3e2 d1e2
+294,white,0,18,d1d2 d5d4 a1a2 a5a4 c1c2 a4a3 d2d3 c5c4 d3c4 b5c4 e1e2 c4c3 e2e3 d4e3 b1b2 c3b2 c2c3 b2b1
+295,black,0,15,e1e2 b5b4 b1b2 e5e4 a1a2 d5d4 b2b3 e4e3 c1c2 d4d3 c2d3 c5c4 d3c4 a5a4 c4c5
+296,white,0,18,d1d2 a5a4 e1e2 a4a3 e2e3 e5e4 b1b2 a3a2 c1c2 d5d4 e3d4 c5d4 d2d3 e4e3 c2c3 e3e2 b2b3 e2e1
+297,black,0,21,d1d2 d5d4 a1a2 a5a4 e1e2 e5e4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 b1b2 c4c3 b2b3 a4b3 a2b3 d4d3 b3b4 d3d2 b4b5
+298,white,1,17,c1c2 c5c4 a1a2 e5e4 d1d2 b5b4 c2c3 b4c3 d2c3 e4e3 e1e2 a5a4 a2a3 d5d4 c3d4 c4c3 d4d5
+299,black,0,13,e1e2 a5a4 a1a2 c5c4 c1c2 e5e4 e2e3 c4c3 a2a3 b5b4 a3b4 a4a3 b4b5
+300,white,1,17,c1c2 b5b4 b1b2 a5a4 e1e2 a4a3 d1d2 a3a2 d2d3 e5e4 e2e3 b4b3 d3e4 d5e4 c2b3 c5c4 b3c4
+301,black,0,15,a1a2 d5d4 d1d2 b5b4 d2d3 a5a4 e1e2 a4a3 c1c2 b4b3 c2b3 c5c4 d3c4 e5e4 c4c5
+302,white,0,18,d1d2 c5c4 e1e2 d5d4 e2e3 d4e3 d2e3 b5b4 a1a2 a5a4 c1c2 a4a3 e3e4 c4c3 b1b2 a3b2 a2a3 b2b1
+303,black,0,17,c1c2 b5b4 d1d2 c5c4 c2c3 b4c3 d2c3 d5d4 b1b2 d4c3 b2c3 e5e4 e1e2 a5a4 e2e3 a4a3 a1a2
+304,white,1,17,e1e2 b5b4 e2e3 a5a4 c1c2 a4a3 d1d2 e5e4 b1b2 c5c4 b2a3 b4a3 a1a2 c4c3 d2c3 d5d4 c3d4
+305,black,1,16,b1b2 a5a4 d1d2 b5b4 d2d3 b4b3 e1e2 d5d4 e2e3 d4e3 d3d4 c5d4 c1c2 b3c2 a1a2 c2c1
+306,white,0,16,e1e2 d5d4 c1c2 b5b4 a1a2 e5e4 d1d2 e4e3 d2e3 d4e3 c2c3 b4c3 b1b2 c3b2 a2a3 b2b1
+307,black,1,18,c1c2 c5c4 b1b2 e5e4 c2c3 e4e3 d1d2 e3e2 a1a2 b5b4 a2a3 b4a3 b2a3 a5a4 d2d3 c4d3 c3c4 d5c4
+308,white,0,18,c1c2 a5a4 a1a2 a4a3 d1d2 e5e4 c2c3 d5d4 e1e2 d4c3 d2c3 e4e3 c3c4 b5c4 b1b2 a3b2 a2a3 b2b1
+309,black,0,15,d1d2 d5d4 a1a2 a5a4 c1c2 b5b4 d2d3 a4a3 e1e2 b4b3 c2b3 e5e4 d3e4 c5c4 e4e5
+310,white,0,18,a1a2 e5e4 e1e2 a5a4 d1d2 a4a3 b1b2 b5b4 b2a3 b4a3 d2d3 e4e3 c1c2 d5d4 c2c3 d4c3 d3d4 c5d4
+311,black,0,19,b1b2 a5a4 c1c2 d5d4 c2c3 d4d3 d1d2 e5e4 a1a2 c5c4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 e3e4 b4c3 d2c3
+312,white,0,20,b1b2 d5d4 c1c2 e5e4 e1e2 e4e3 a1a2 c5c4 b2b3 c4b3 c2b3 b5b4 a2a3 b4a3 b3b4 a5b4 d1d2 a3a2 d2e3 d4e3
+313,black,0,19,e1e2 e5e4 b1b2 b5b4 a1a2 c5c4 e2e3 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 a5a4 c2c3 a4a3 b2a3 d5d4 c3d4
+314,white,1,19,c1c2 c5c4 a1a2 a5a4 b1b2 b5b4 c2c3 b4b3 a2b3 a4b3 e1e2 d5d4 d1d2 d4d3 e2d3 c4d3 c3c4 e5e4 c4c5
+315,black,0,15,d1d2 b5b4 c1c2 d5d4 d2d3 a5a4 a1a2 a4a3 e1e2 b4b3 c2b3 c5c4 d3c4 e5e4 c4c5
+316,white,0,18,c1c2 d5d4 b1b2 b5b4 d1d2 c5c4 a1a2 d4d3 c2d3 c4d3 a2a3 b4a3 b2a3 a5a4 e1e2 d3e2 d2d3 e2e1
+317,black,0,17,c1c2 d5d4 e1e2 b5b4 b1b2 a5a4 b2b3 a4a3 a1a2 e5e4 d1d2 e4e3 d2d3 c5c4 b3c4 b4b3 c2b3
+318,white,0,18,a1a2 a5a4 b1b2 d5d4 e1e2 c5c4 d1d2 d4d3 e2d3 c4d3 b2b3 a4b3 a2b3 b5b4 c1c2 d3c2 d2d3 c2c1
+319,black,1,20,b1b2 b5b4 e1e2 c5c4 e2e3 a5a4 a1a2 b4b3 a2a3 d5d4 e3e4 c4c3 b2c3 d4c3 d1d2 b3b2 c1b2 c3d2 b2b3 d2d1
+320,white,0,20,e1e2 c5c4 b1b2 a5a4 d1d2 b5b4 a1a2 b4b3 a2b3 c4b3 d2d3 d5d4 e2e3 d4e3 d3d4 e5d4 c1c2 b3c2 b2b3 a4b3
+321,black,0,17,e1e2 c5c4 e2e3 e5e4 b1b2 a5a4 d1d2 b5b4 c1c2 a4a3 b2a3 b4a3 a1a2 d5d4 e3d4 e4e3 d4d5
+322,white,1,15,a1a2 c5c4 a2a3 d5d4 e1e2 a5a4 d1d2 d4d3 e2e3 e5e4 b1b2 b5b4 a3b4 c4c3 b4b5
+323,black,1,18,a1a2 d5d4 a2a3 c5c4 e1e2 b5b4 a3a4 b4b3 b1b2 c4c3 b2c3 d4c3 d1d2 b3b2 c1b2 c3c2 e2e3 c2c1
+324,white,0,18,e1e2 d5d4 a1a2 b5b4 d1d2 c5c4 d2d3 c4c3 b1b2 a5a4 b2c3 b4c3 e2e3 d4e3 a2a3 e3e2 c1c2 e2e1
+325,black,0,13,b1b2 d5d4 e1e2 a5a4 a1a2 e5e4 a2a3 b5b4 b2b3 b4a3 b3a4 a3a2 a4a5
+326,white,0,18,b1b2 c5c4 d1d2 d5d4 e1e2 d4d3 e2e3 e5e4 a1a2 b5b4 a2a3 b4a3 b2a3 a5a4 c1c2 d3c2 d2d3 c2c1
+327,black,0,17,d1d2 a5a4 a1a2 c5c4 a2a3 e5e4 b1b2 d5d4 c1c2 e4e3 d2e3 d4e3 e1e2 b5b4 a3b4 c4c3 b4b5
+328,white,0,14,b1b2 e5e4 e1e2 b5b4 a1a2 e4e3 d1d2 d5d4 b2b3 d4d3 d2e3 d3e2 e3e4 e2e1
+329,black,0,19,a1a2 a5a4 e1e2 b5b4 e2e3 d5d4 e3e4 c5c4 b1b2 c4c3 b2c3 d4c3 d1d2 c3c2 d2d3 b4b3 d3d4 b3a2 d4e5
+330,white,0,18,e1e2 c5c4 d1d2 a5a4 c1c2 a4a3 b1b2 a3a2 b2b3 c4b3 c2b3 b5b4 e2e3 e5e4 d2d3 e4d3 e3e4 d5e4
+331,black,0,15,a1a2 b5b4 b1b2 e5e4 e1e2 c5c4 e2e3 b4b3 a2a3 a5a4 d1d2 d5d4 e3d4 c4c3 d4d5
+332,white,0,18,d1d2 b5b4 a1a2 c5c4 c1c2 c4c3 d2c3 b4c3 e1e2 d5d4 a2a3 a5a4 e2e3 d4e3 b1b2 e3e2 b2c3 e2e1
+333,black,1,18,a1a2 c5c4 a2a3 e5e4 d1d2 b5b4 a3a4 b4b3 b1b2 d5d4 e1e2 e4e3 d2d3 c4d3 e2d3 e3e2 c1c2 e2e1
+334,white,1,19,d1d2 c5c4 e1e2 b5b4 a1a2 e5e4 c1c2 c4c3 d2d3 e4d3 c2d3 d5d4 e2e3 c3c2 b1c2 b4b3 e3e4 a5a4 e4e5
+335,black,1,18,e1e2 c5c4 e2e3 d5d4 e3e4 d4d3 d1d2 a5a4 b1b2 b5b4 a1a2 a4a3 b2b3 c4b3 a2b3 a3a2 c1c2 a2a1
+336,white,0,18,a1a2 d5d4 e1e2 e5e4 c1c2 a5a4 b1b2 e4e3 c2c3 d4c3 b2c3 a4a3 c3c4 b5c4 d1d2 e3d2 e2e3 d2d1
+337,black,0,21,d1d2 c5c4 b1b2 a5a4 e1e2 d5d4 d2d3 c4d3 e2d3 b5b4 c1c2 b4b3 c2c3 d4c3 b2c3 b3b2 a1b2 e5e4 d3e4 a4a3 b2a3
+338,white,0,18,c1c2 d5d4 d1d2 b5b4 b1b2 c5c4 e1e2 b4b3 c2b3 c4b3 e2e3 d4e3 d2e3 e5e4 a1a2 b3a2 b2b3 a2a1
+339,black,0,19,e1e2 d5d4 c1c2 e5e4 d1d2 e4e3 d2e3 d4e3 b1b2 a5a4 c2c3 b5b4 a1a2 b4b3 a2b3 a4a3 b2a3 c5c4 b3b4
+340,white,0,20,e1e2 c5c4 d1d2 d5d4 b1b2 d4d3 e2e3 e5e4 a1a2 b5b4 b2b3 c4c3 d2c3 b4c3 a2a3 d3d2 c1d2 c3c2 a3a4 c2c1
+341,black,0,21,b1b2 e5e4 e1e2 a5a4 a1a2 b5b4 b2b3 a4b3 a2b3 c5c4 b3c4 d5c4 d1d2 c4c3 d2d3 e4d3 e2d3 b4b3 d3d4 c3c2 d4d5
+342,white,0,18,a1a2 a5a4 e1e2 e5e4 c1c2 c5c4 b1b2 d5d4 c2c3 d4d3 a2a3 d3e2 d1e2 e4e3 b2b3 c4b3 c3c4 b5c4
+343,black,0,13,a1a2 e5e4 e1e2 a5a4 d1d2 b5b4 e2e3 d5d4 d2d3 a4a3 d3e4 b4b3 e4e5
+344,white,0,18,b1b2 d5d4 c1c2 b5b4 a1a2 c5c4 d1d2 d4d3 c2d3 c4d3 a2a3 b4a3 b2a3 a5a4 e1e2 d3e2 d2d3 e2e1
+345,black,1,20,a1a2 d5d4 d1d2 c5c4 a2a3 a5a4 c1c2 d4d3 c2d3 c4d3 b1b2 e5e4 b2b3 a4b3 a3a4 b5a4 e1e2 d3e2 d2d3 e4d3
+346,white,0,18,a1a2 a5a4 c1c2 a4a3 d1d2 d5d4 d2d3 c5c4 d3c4 b5c4 e1e2 c4c3 e2e3 d4e3 b1b2 a3b2 a2a3 b2b1
+347,black,1,20,b1b2 c5c4 e1e2 d5d4 a1a2 a5a4 a2a3 d4d3 e2d3 c4d3 c1c2 d3d2 b2b3 e5e4 b3b4 e4e3 c2c3 e3e2 c3c4 e2e1
+348,white,0,18,e1e2 b5b4 d1d2 a5a4 a1a2 a4a3 c1c2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+349,black,0,15,b1b2 e5e4 e1e2 c5c4 a1a2 b5b4 e2e3 b4b3 a2a3 a5a4 d1d2 c4c3 d2c3 d5d4 c3d4
+350,white,0,14,b1b2 b5b4 d1d2 b4b3 e1e2 d5d4 e2e3 d4e3 d2e3 e5e4 c1c2 b3c2 a1a2 c2c1
+351,black,0,19,e1e2 e5e4 a1a2 b5b4 b1b2 c5c4 e2e3 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 a5a4 c2c3 a4a3 b2a3 d5d4 c3d4
+352,white,0,18,e1e2 a5a4 c1c2 a4a3 d1d2 c5c4 b1b2 a3a2 b2b3 c4b3 c2b3 b5b4 d2d3 d5d4 e2e3 d4e3 d3d4 e5d4
+353,black,0,19,e1e2 e5e4 b1b2 c5c4 a1a2 d5d4 a2a3 c4c3 b2c3 d4c3 e2e3 b5b4 a3b4 a5b4 c1c2 b4b3 c2b3 c3c2 d1c2
+354,white,1,21,d1d2 a5a4 e1e2 a4a3 b1b2 a3a2 c1c2 b5b4 b2b3 c5c4 b3c4 d5c4 d2d3 c4c3 e2e3 b4b3 d3d4 e5d4 e3d4 b3c2 d4d5
+355,black,0,19,d1d2 d5d4 a1a2 c5c4 a2a3 a5a4 e1e2 d4d3 e2d3 c4d3 c1c2 d3c2 b1c2 e5e4 c2c3 e4e3 d2e3 b5b4 c3b4
+356,white,1,19,d1d2 e5e4 b1b2 c5c4 c1c2 b5b4 c2c3 b4b3 e1e2 a5a4 e2e3 a4a3 b2a3 b3b2 a1b2 d5d4 c3d4 c4c3 d2c3
+357,black,1,16,e1e2 a5a4 e2e3 a4a3 a1a2 d5d4 e3e4 d4d3 c1c2 d3d2 c2c3 c5c4 b1b2 a3b2 a2a3 b2b1
+358,white,0,16,b1b2 b5b4 d1d2 b4b3 e1e2 c5c4 d2d3 a5a4 d3c4 d5c4 e2e3 e5e4 c1c2 b3c2 a1a2 c2c1
+359,black,0,15,a1a2 a5a4 d1d2 d5d4 e1e2 b5b4 d2d3 b4b3 a2a3 b3b2 c1b2 e5e4 d3e4 c5c4 e4e5
+360,white,0,18,d1d2 a5a4 b1b2 d5d4 c1c2 e5e4 b2b3 a4a3 a1a2 e4e3 d2e3 d4e3 e1e2 b5b4 c2c3 b4c3 b3b4 c5b4
+361,black,0,17,d1d2 e5e4 e1e2 a5a4 a1a2 c5c4 b1b2 d5d4 e2e3 d4e3 d2e3 c4c3 b2c3 b5b4 c3b4 a4a3 c1c2
+362,white,0,14,d1d2 b5b4 e1e2 d5d4 b1b2 b4b3 e2e3 d4e3 d2e3 e5e4 c1c2 b3c2 a1a2 c2c1
+363,black,0,17,e1e2 c5c4 e2e3 e5e4 a1a2 b5b4 d1d2 c4c3 d2c3 b4c3 a2a3 a5a4 c1c2 d5d4 e3d4 e4e3 d4d5
+364,white,0,12,d1d2 b5b4 e1e2 a5a4 a1a2 a4a3 b1b2 b4b3 b2a3 b3a2 a3a4 a2a1
+365,black,0,15,a1a2 a5a4 d1d2 d5d4 e1e2 b5b4 d2d3 a4a3 c1c2 b4b3 c2b3 c5c4 b3c4 e5e4 c4c5
+366,white,1,17,c1c2 b5b4 d1d2 a5a4 e1e2 a4a3 e2e3 c5c4 d2d3 e5e4 d3d4 c4c3 a1a2 b4b3 c2b3 c3c2 b1c2
+367,black,0,15,b1b2 d5d4 a1a2 b5b4 b2b3 e5e4 c1c2 d4d3 c2d3 e4d3 d1d2 c5c4 b3c4 b4b3 c4c5
+368,white,0,18,e1e2 c5c4 e2e3 b5b4 b1b2 a5a4 c1c2 c4c3 b2c3 b4c3 a1a2 a4a3 e3e4 d5e4 d1d2 c3d2 c2c3 d2d1
+369,black,0,21,b1b2 c5c4 a1a2 b5b4 b2b3 c4c3 c1c2 e5e4 d1d2 d5d4 d2c3 b4c3 e1e2 e4e3 a2a3 d4d3 b3b4 a5b4 a3b4 d3e2 b4b5
+370,white,0,14,a1a2 d5d4 b1b2 b5b4 d1d2 d4d3 a2a3 b4a3 b2a3 a5a4 c1c2 d3c2 e1e2 c2c1
+371,black,1,18,d1d2 b5b4 e1e2 c5c4 e2e3 d5d4 e3e4 a5a4 c1c2 b4b3 c2b3 c4b3 b1b2 d4d3 a1a2 b3a2 b2b3 a2a1
+372,white,0,18,a1a2 b5b4 b1b2 e5e4 e1e2 e4e3 d1d2 e3d2 c1d2 c5c4 d2d3 c4c3 b2c3 b4c3 e2e3 c3c2 a2a3 c2c1
+373,black,1,18,e1e2 b5b4 b1b2 a5a4 e2e3 e5e4 a1a2 d5d4 d1d2 d4e3 d2e3 b4b3 a2a3 c5c4 c1c2 b3c2 b2b3 c4b3
+374,white,0,14,d1d2 b5b4 b1b2 b4b3 e1e2 d5d4 e2e3 d4e3 d2e3 e5e4 c1c2 b3c2 b2b3 c2c1
+375,black,0,19,b1b2 b5b4 e1e2 c5c4 e2e3 a5a4 a1a2 c4c3 b2c3 b4c3 a2a3 d5d4 e3d4 e5d4 c1c2 d4d3 c2d3 c3c2 d1c2
+376,white,0,18,a1a2 a5a4 b1b2 e5e4 d1d2 d5d4 c1c2 d4d3 c2d3 e4d3 a2a3 c5c4 b2b3 c4b3 e1e2 b3b2 e2e3 b2b1
+377,black,0,19,d1d2 b5b4 e1e2 c5c4 e2e3 d5d4 e3e4 a5a4 c1c2 b4b3 c2b3 a4b3 a1a2 b3b2 a2a3 c4c3 a3a4 c3d2 a4a5
+378,white,0,18,b1b2 c5c4 e1e2 e5e4 d1d2 d5d4 a1a2 d4d3 e2d3 c4d3 a2a3 a5a4 b2b3 a4b3 a3a4 b5a4 c1c2 b3c2
+379,black,0,19,b1b2 a5a4 c1c2 c5c4 c2c3 d5d4 a1a2 d4d3 d1d2 e5e4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 e3e4 b4b3 e4e5
+380,white,1,17,a1a2 e5e4 e1e2 a5a4 b1b2 e4e3 d1d2 d5d4 a2a3 c5c4 d2e3 d4e3 c1c2 c4c3 b2c3 b5b4 c3b4
+381,black,0,17,a1a2 c5c4 a2a3 a5a4 d1d2 e5e4 e1e2 d5d4 e2e3 d4e3 d2e3 c4c3 c1c2 b5b4 a3b4 a4a3 b4b5
+382,white,0,14,d1d2 b5b4 b1b2 b4b3 e1e2 e5e4 e2e3 c5c4 d2d3 c4d3 c1c2 d3d2 c2c3 d2d1
+383,black,1,20,a1a2 c5c4 a2a3 d5d4 c1c2 e5e4 d1d2 e4e3 d2e3 d4e3 c2c3 e3e2 a3a4 b5a4 b1b2 a4a3 b2b3 a3a2 b3c4 a2a1
+384,white,0,18,c1c2 c5c4 b1b2 d5d4 e1e2 c4c3 b2c3 d4c3 e2e3 e5e4 a1a2 b5b4 a2a3 b4a3 d1d2 c3d2 c2c3 d2d1
+385,black,1,18,c1c2 e5e4 a1a2 e4e3 a2a3 b5b4 a3a4 d5d4 e1e2 c5c4 b1b2 b4b3 c2c3 d4c3 b2c3 b3b2 d1d2 b2b1
+386,white,1,15,d1d2 a5a4 b1b2 d5d4 e1e2 b5b4 a1a2 b4b3 a2b3 a4b3 d2d3 e5e4 d3e4 c5c4 e4e5
+387,black,0,17,c1c2 a5a4 b1b2 b5b4 b2b3 a4a3 e1e2 d5d4 a1a2 e5e4 d1d2 e4e3 d2d3 c5c4 b3c4 b4b3 c4c5
+388,white,0,18,e1e2 e5e4 d1d2 b5b4 a1a2 a5a4 c1c2 a4a3 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+389,black,0,15,a1a2 b5b4 e1e2 e5e4 b1b2 d5d4 b2b3 d4d3 e2e3 d3d2 c1d2 c5c4 b3c4 b4b3 c4c5
+390,white,0,18,b1b2 e5e4 a1a2 e4e3 c1c2 a5a4 d1d2 e3e2 a2a3 b5b4 c2c3 b4c3 b2c3 c5c4 d2d3 c4d3 c3c4 d5c4
+391,black,1,18,b1b2 b5b4 e1e2 a5a4 e2e3 e5e4 c1c2 b4b3 c2b3 a4b3 d1d2 c5c4 d2d3 c4d3 a1a2 b3a2 b2b3 a2a1
+392,white,0,18,c1c2 a5a4 a1a2 a4a3 d1d2 b5b4 e1e2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+393,black,0,21,a1a2 a5a4 e1e2 e5e4 b1b2 b5b4 b2b3 a4b3 a2b3 c5c4 b3c4 d5c4 d1d2 c4c3 d2d3 e4d3 e2d3 b4b3 d3d4 b3b2 d4d5
+394,white,1,19,b1b2 c5c4 a1a2 a5a4 c1c2 b5b4 d1d2 a4a3 b2a3 b4a3 d2d3 c4d3 c2d3 d5d4 e1e2 e5e4 d3e4 d4d3 e4e5
+395,black,0,19,d1d2 d5d4 a1a2 a5a4 b1b2 c5c4 c1c2 d4d3 c2c3 e5e4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 e3e4 b4a3 b2a3
+396,white,1,17,a1a2 c5c4 a2a3 a5a4 e1e2 e5e4 c1c2 d5d4 d1d2 c4c3 d2c3 d4c3 e2e3 b5b4 a3b4 a4a3 b4b5
+397,black,0,17,a1a2 e5e4 a2a3 c5c4 d1d2 a5a4 c1c2 d5d4 c2c3 d4c3 d2c3 e4e3 e1e2 b5b4 c3b4 c4c3 b4b5
+398,white,0,18,c1c2 b5b4 e1e2 a5a4 b1b2 a4a3 e2e3 a3a2 b2b3 c5c4 b3c4 d5c4 e3e4 c4c3 d1d2 c3d2 c2c3 d2d1
+399,black,1,20,b1b2 b5b4 e1e2 e5e4 c1c2 c5c4 e2e3 b4b3 c2b3 c4b3 d1d2 a5a4 d2d3 e4d3 e3e4 d5e4 a1a2 d3d2 a2b3 a4b3
+400,white,1,17,d1d2 a5a4 c1c2 a4a3 a1a2 c5c4 c2c3 d5d4 e1e2 d4c3 d2c3 e5e4 e2e3 b5b4 c3b4 c4c3 b4b5
+401,black,1,18,c1c2 e5e4 d1d2 b5b4 d2d3 c5c4 d3d4 e4e3 e1e2 b4b3 c2b3 c4b3 b1b2 a5a4 a1a2 b3a2 b2b3 a2a1
+402,white,1,15,c1c2 d5d4 e1e2 b5b4 b1b2 e5e4 d1d2 e4e3 d2e3 d4e3 b2b3 c5c4 b3c4 a5a4 c4c5
+403,black,0,15,b1b2 e5e4 e1e2 b5b4 a1a2 d5d4 b2b3 d4d3 e2e3 d3d2 c1d2 a5a4 b3a4 c5c4 a4a5
+404,white,0,18,e1e2 d5d4 c1c2 e5e4 b1b2 e4e3 a1a2 a5a4 c2c3 d4c3 b2c3 a4a3 c3c4 b5c4 d1d2 e3d2 e2e3 d2d1
+405,black,0,15,a1a2 b5b4 c1c2 c5c4 d1d2 e5e4 c2c3 b4b3 a2a3 a5a4 b1b2 e4e3 d2e3 d5d4 e3d4
+406,white,0,18,d1d2 d5d4 c1c2 e5e4 b1b2 d4d3 c2d3 e4d3 a1a2 a5a4 b2b3 a4a3 b3b4 c5b4 e1e2 d3e2 d2d3 e2e1
+407,black,0,17,d1d2 e5e4 b1b2 a5a4 c1c2 d5d4 d2d3 e4d3 c2d3 c5c4 e1e2 c4d3 e2d3 a4a3 b2a3 b5b4 a3b4
+408,white,0,16,d1d2 a5a4 b1b2 b5b4 e1e2 b4b3 e2e3 c5c4 d2d3 c4d3 e3e4 d5e4 a1a2 b3a2 b2b3 a2a1
+409,black,0,15,a1a2 b5b4 e1e2 e5e4 b1b2 d5d4 b2b3 d4d3 e2e3 d3d2 c1d2 c5c4 b3c4 b4b3 c4c5
+410,white,0,16,c1c2 e5e4 a1a2 e4e3 b1b2 c5c4 a2a3 d5d4 b2b3 c4b3 c2b3 d4d3 a3a4 b5b4 d1d2 e3e2
+411,black,1,20,e1e2 b5b4 b1b2 a5a4 e2e3 c5c4 a1a2 b4b3 a2a3 d5d4 e3e4 c4c3 b2c3 d4c3 d1d2 b3b2 c1b2 c3d2 b2b3 d2d1
+412,white,1,21,c1c2 e5e4 b1b2 e4e3 a1a2 a5a4 d1d2 e3e2 a2a3 b5b4 a3b4 c5b4 c2c3 b4b3 d2d3 a4a3 c3c4 d5c4 d3c4 a3a2 c4c5
+413,black,1,18,c1c2 e5e4 b1b2 b5b4 e1e2 e4e3 b2b3 c5c4 b3c4 d5c4 c2c3 b4c3 a1a2 a5a4 a2a3 c3c2 d1d2 c2c1
+414,white,0,14,d1d2 e5e4 b1b2 b5b4 e1e2 b4b3 d2d3 e4e3 d3d4 c5d4 c1c2 b3c2 a1a2 c2c1
+415,black,1,20,a1a2 a5a4 d1d2 c5c4 a2a3 d5d4 c1c2 d4d3 c2d3 c4d3 b1b2 e5e4 b2b3 a4b3 a3a4 b5a4 e1e2 d3e2 d2d3 e2e1
+416,white,0,18,a1a2 c5c4 a2a3 d5d4 d1d2 e5e4 c1c2 c4c3 d2c3 d4c3 e1e2 e4e3 a3a4 b5a4 b1b2 c3b2 c2c3 b2b1
+417,black,0,17,e1e2 d5d4 d1d2 e5e4 d2d3 e4d3 e2d3 a5a4 c1c2 c5c4 b1b2 c4c3 b2c3 a4a3 c3d4 b5b4 d4d5
+418,white,0,14,b1b2 d5d4 a1a2 a5a4 d1d2 d4d3 b2b3 a4a3 b3b4 c5b4 c1c2 d3c2 e1e2 c2c1
+419,black,0,21,a1a2 c5c4 a2a3 e5e4 b1b2 d5d4 e1e2 b5b4 a3a4 c4c3 b2c3 d4c3 d1d2 c3c2 d2d3 e4d3 e2d3 b4b3 d3d4 b3b2 d4d5
+420,white,0,14,b1b2 b5b4 e1e2 e5e4 d1d2 b4b3 d2d3 e4e3 d3d4 c5d4 c1c2 b3c2 a1a2 c2c1
+421,black,0,15,d1d2 d5d4 a1a2 a5a4 e1e2 b5b4 d2d3 a4a3 c1c2 b4b3 c2b3 c5c4 b3b4 c4c3 b4b5
+422,white,0,20,b1b2 d5d4 c1c2 c5c4 d1d2 d4d3 c2d3 c4d3 b2b3 b5b4 a1a2 e5e4 a2a3 b4a3 b3b4 a5b4 e1e2 b4b3 e2d3 e4d3
+423,black,0,15,a1a2 b5b4 e1e2 e5e4 b1b2 c5c4 e2e3 b4b3 a2a3 a5a4 d1d2 d5d4 e3d4 c4c3 d4d5
+424,white,0,18,e1e2 c5c4 d1d2 a5a4 c1c2 a4a3 b1b2 a3a2 b2b3 c4b3 c2b3 b5b4 d2d3 d5d4 e2e3 d4e3 d3d4 e5d4
+425,black,1,18,b1b2 d5d4 c1c2 c5c4 b2b3 e5e4 d1d2 c4b3 c2b3 a5a4 b3b4 a4a3 a1a2 d4d3 e1e2 d3e2 d2d3 e2e1
+426,white,0,18,c1c2 c5c4 a1a2 d5d4 d1d2 e5e4 a2a3 d4d3 c2d3 e4d3 b1b2 a5a4 b2b3 c4b3 e1e2 b3b2 e2d3 b2b1
+427,black,1,20,d1d2 d5d4 a1a2 a5a4 c1c2 e5e4 d2d3 e4e3 a2a3 c5c4 d3c4 b5c4 b1b2 e3e2 c2c3 d4d3 b2b3 d3d2 b3a4 d2d1
+428,white,0,16,d1d2 c5c4 e1e2 d5d4 e2e3 a5a4 b1b2 b5b4 c1c2 d4d3 c2c3 b4c3 d2c3 d3d2 e3e4 d2d1
+429,black,0,21,d1d2 c5c4 b1b2 d5d4 c1c2 e5e4 c2c3 d4d3 a1a2 b5b4 a2a3 b4c3 d2c3 a5a4 b2b3 d3d2 e1d2 a4b3 a3a4 b3b2 a4a5
+430,white,0,18,d1d2 c5c4 b1b2 a5a4 a1a2 b5b4 e1e2 b4b3 a2b3 a4b3 d2d3 c4d3 e2d3 d5d4 c1c2 b3c2 b2b3 c2c1
+431,black,0,15,d1d2 b5b4 e1e2 d5d4 d2d3 a5a4 c1c2 b4b3 c2b3 a4b3 b1b2 c5c4 d3c4 d4d3 c4c5
+432,white,1,17,d1d2 d5d4 a1a2 a5a4 e1e2 a4a3 b1b2 b5b4 b2b3 e5e4 d2d3 e4e3 c1c2 c5c4 d3c4 d4d3 c2d3
+433,black,1,20,c1c2 d5d4 b1b2 e5e4 b2b3 c5c4 d1d2 c4b3 c2b3 d4d3 a1a2 b5b4 a2a3 b4a3 b3b4 a5b4 e1e2 b4b3 e2e3 b3b2
+434,white,0,18,d1d2 d5d4 c1c2 a5a4 a1a2 a4a3 d2d3 c5c4 d3c4 b5c4 e1e2 c4c3 e2e3 d4e3 b1b2 c3b2 c2c3 b2b1
+435,black,0,21,a1a2 d5d4 a2a3 a5a4 e1e2 c5c4 b1b2 d4d3 e2d3 c4d3 c1c2 d3d2 b2b3 a4b3 c2b3 e5e4 a3a4 b5a4 b3b4 a4a3 b4b5
+436,white,1,17,b1b2 d5d4 e1e2 b5b4 b2b3 e5e4 c1c2 e4e3 a1a2 d4d3 e2d3 e3e2 d1e2 a5a4 b3a4 b4b3 a4a5
+437,black,1,16,e1e2 e5e4 b1b2 d5d4 b2b3 a5a4 c1c2 c5c4 b3b4 a4a3 a1a2 c4c3 d1d2 c3d2 c2c3 d2d1
+438,white,1,17,b1b2 e5e4 c1c2 e4e3 a1a2 d5d4 a2a3 a5a4 d1d2 c5c4 d2e3 d4e3 e1e2 c4c3 b2c3 b5b4 c3b4
+439,black,0,15,c1c2 a5a4 a1a2 d5d4 d1d2 b5b4 d2d3 a4a3 e1e2 b4b3 c2b3 c5c4 d3c4 e5e4 c4c5
+440,white,0,18,b1b2 a5a4 d1d2 b5b4 c1c2 b4b3 c2b3 a4b3 e1e2 e5e4 d2d3 e4e3 d3d4 c5d4 a1a2 b3a2 b2b3 a2a1
+441,black,0,19,d1d2 c5c4 c1c2 a5a4 c2c3 d5d4 b1b2 d4d3 a1a2 e5e4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 c3b4 c4c3 b2c3
+442,white,0,18,d1d2 b5b4 c1c2 c5c4 a1a2 c4c3 d2d3 a5a4 e1e2 d5d4 e2e3 d4e3 d3d4 e5d4 a2a3 e3e2 a3b4 e2e1
+443,black,0,17,a1a2 b5b4 d1d2 e5e4 c1c2 a5a4 e1e2 c5c4 c2c3 b4b3 a2b3 a4b3 b1b2 d5d4 c3d4 c4c3 d4d5
+444,white,0,14,e1e2 c5c4 c1c2 e5e4 a1a2 c4c3 e2e3 b5b4 a2a3 b4a3 b1b2 a3b2 d1d2 b2b1
+445,black,0,19,b1b2 c5c4 c1c2 a5a4 c2c3 d5d4 d1d2 d4d3 a1a2 e5e4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 e3e4 b4c3 d2c3
+446,white,0,18,c1c2 a5a4 a1a2 a4a3 d1d2 d5d4 d2d3 c5c4 d3c4 b5c4 e1e2 c4c3 e2e3 d4e3 b1b2 c3b2 c2c3 b2b1
+447,black,0,19,d1d2 c5c4 a1a2 a5a4 e1e2 d5d4 a2a3 d4d3 e2d3 c4d3 c1c2 d3c2 b1c2 e5e4 c2c3 e4e3 d2e3 b5b4 c3b4
+448,white,0,18,e1e2 d5d4 c1c2 c5c4 d1d2 c4c3 d2d3 b5b4 b1b2 a5a4 b2c3 b4c3 a1a2 a4a3 e2e3 d4e3 d3d4 e5d4
+449,black,1,16,c1c2 d5d4 e1e2 c5c4 a1a2 b5b4 b1b2 a5a4 a2a3 b4b3 c2b3 c4b3 e2e3 d4e3 d1d2 e3d2
+450,white,1,21,a1a2 a5a4 d1d2 d5d4 e1e2 a4a3 b1b2 a3b2 c1b2 e5e4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 a2a3 c4c3 a3a4 c3c2 a4a5
+451,black,0,17,e1e2 d5d4 b1b2 a5a4 c1c2 b5b4 b2b3 a4b3 c2b3 e5e4 d1d2 e4e3 d2d3 c5c4 d3c4 d4d3 c4c5
+452,white,0,18,c1c2 e5e4 b1b2 e4e3 a1a2 b5b4 d1d2 e3e2 b2b3 c5c4 d2d3 c4d3 c2d3 d5d4 a2a3 b4a3 b3b4 a5b4
+453,black,1,18,b1b2 d5d4 e1e2 e5e4 b2b3 a5a4 a1a2 a4a3 d1d2 e4e3 d2e3 d4e3 c1c2 b5b4 c2c3 b4c3 b3b4 c5b4
+454,white,1,19,c1c2 c5c4 b1b2 b5b4 e1e2 e5e4 d1d2 b4b3 c2c3 a5a4 e2e3 a4a3 b2a3 b3b2 a1b2 d5d4 e3d4 e4e3 d2e3
+455,black,0,19,c1c2 e5e4 b1b2 c5c4 c2c3 b5b4 d1d2 b4c3 d2c3 a5a4 e1e2 e4e3 a1a2 a4a3 b2a3 d5d4 c3d4 c4c3 d4d5
+456,white,1,19,a1a2 b5b4 e1e2 c5c4 b1b2 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 e5e4 e2e3 a5a4 c2c3 a4a3 b2a3 d5d4 c3d4
+457,black,0,15,b1b2 b5b4 e1e2 d5d4 b2b3 e5e4 c1c2 e4e3 a1a2 d4d3 c2d3 a5a4 b3a4 b4b3 a4a5
+458,white,0,16,d1d2 b5b4 b1b2 b4b3 e1e2 c5c4 d2d3 a5a4 d3c4 d5c4 e2e3 e5e4 a1a2 b3a2 c1c2 a2a1
+459,black,0,19,b1b2 c5c4 a1a2 d5d4 a2a3 e5e4 c1c2 c4c3 b2c3 d4c3 d1d2 c3d2 e1d2 a5a4 c2c3 e4e3 d2e3 b5b4 c3b4
+460,white,1,17,a1a2 a5a4 d1d2 d5d4 e1e2 a4a3 b1b2 b5b4 b2b3 e5e4 c1c2 d4d3 e2d3 e4d3 c2d3 c5c4 d3c4
+461,black,0,19,d1d2 a5a4 a1a2 b5b4 d2d3 e5e4 c1c2 e4d3 c2d3 b4b3 a2b3 a4b3 b1b2 d5d4 e1e2 c5c4 d3c4 d4d3 c4c5
+462,white,0,20,c1c2 e5e4 e1e2 e4e3 b1b2 a5a4 b2b3 a4b3 c2b3 d5d4 a1a2 b5b4 a2a3 b4a3 b3b4 c5b4 d1d2 b4b3 d2d3 b3b2
+463,black,0,15,c1c2 b5b4 b1b2 d5d4 b2b3 e5e4 e1e2 e4e3 a1a2 d4d3 c2d3 a5a4 b3a4 c5c4 a4a5
+464,white,0,18,a1a2 a5a4 c1c2 a4a3 e1e2 d5d4 d1d2 c5c4 e2e3 d4e3 d2e3 b5b4 e3e4 c4c3 b1b2 c3b2 c2c3 b4c3
+465,black,0,21,c1c2 b5b4 a1a2 a5a4 e1e2 e5e4 e2e3 a4a3 d1d2 c5c4 c2c3 b4b3 a2b3 c4b3 d2d3 e4d3 c3c4 d5c4 e3e4 a3a2 e4e5
+466,white,0,12,b1b2 e5e4 a1a2 e4e3 e1e2 d5d4 d1d2 d4d3 e2d3 e3e2 c1c2 e2e1
+467,black,1,18,a1a2 c5c4 a2a3 b5b4 a3a4 b4b3 b1b2 e5e4 d1d2 d5d4 e1e2 e4e3 d2d3 c4d3 e2d3 e3e2 c1c2 e2e1
+468,white,0,18,c1c2 b5b4 e1e2 c5c4 b1b2 d5d4 a1a2 c4c3 b2c3 d4c3 e2e3 e5e4 a2a3 b4a3 d1d2 c3d2 c2c3 d2d1
+469,black,0,17,a1a2 e5e4 a2a3 d5d4 d1d2 a5a4 c1c2 b5b4 b1b2 b4a3 b2a3 e4e3 d2e3 d4d3 c2d3 c5c4 d3c4
+470,white,0,14,b1b2 d5d4 d1d2 d4d3 a1a2 a5a4 a2a3 c5c4 b2b3 c4b3 e1e2 d3e2 c1c2 e2e1
+471,black,0,17,a1a2 a5a4 d1d2 c5c4 e1e2 e5e4 a2a3 d5d4 c1c2 e4e3 d2e3 d4e3 c2c3 b5b4 c3b4 c4c3 b4b5
+472,white,0,18,d1d2 b5b4 c1c2 c5c4 a1a2 c4c3 d2c3 b4c3 a2a3 a5a4 e1e2 d5d4 e2e3 d4e3 b1b2 c3b2 c2c3 b2b1
+473,black,0,21,a1a2 a5a4 d1d2 e5e4 e1e2 d5d4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 b1b2 c4c3 b2b3 a4b3 a2b3 c3c2 b3b4 d4d3 b4b5
+474,white,0,18,b1b2 e5e4 c1c2 e4e3 e1e2 b5b4 b2b3 c5c4 b3c4 d5c4 a1a2 c4c3 a2a3 b4a3 d1d2 c3d2 c2c3 d2d1
+475,black,0,15,d1d2 e5e4 c1c2 c5c4 c2c3 b5b4 a1a2 b4b3 a2a3 b3b2 a3a4 d5d4 c3d4 e4e3 d4d5
+476,white,0,16,b1b2 a5a4 d1d2 e5e4 a1a2 b5b4 b2b3 a4a3 c1c2 c5c4 e1e2 c4b3 d2d3 b3a2 d3d4 a2a1
+477,black,1,18,b1b2 d5d4 e1e2 e5e4 b2b3 a5a4 a1a2 a4a3 d1d2 e4e3 d2e3 d4e3 c1c2 b5b4 c2c3 b4c3 b3b4 c5b4
+478,white,1,17,b1b2 a5a4 d1d2 e5e4 e1e2 c5c4 e2e3 b5b4 c1c2 a4a3 b2a3 b4a3 a1a2 d5d4 e3d4 e4e3 d4d5
+479,black,1,14,e1e2 b5b4 b1b2 e5e4 d1d2 b4b3 e2e3 c5c4 d2d3 c4d3 c1c2 d3c2 a1a2 c2c1
+480,white,1,17,c1c2 d5d4 b1b2 e5e4 a1a2 e4e3 a2a3 a5a4 d1d2 c5c4 d2e3 d4e3 e1e2 b5b4 a3b4 c4c3 b4b5
+481,black,0,19,e1e2 e5e4 a1a2 d5d4 a2a3 c5c4 d1d2 c4c3 d2c3 d4c3 e2e3 b5b4 a3b4 a5b4 c1c2 b4b3 c2b3 c3c2 b1c2
+482,white,0,20,c1c2 e5e4 e1e2 e4e3 a1a2 d5d4 b1b2 c5c4 c2c3 d4c3 b2c3 b5b4 c3b4 a5b4 a2a3 b4a3 d1d2 e3d2 e2e3 d2d1
+483,black,0,15,a1a2 a5a4 d1d2 d5d4 e1e2 b5b4 d2d3 b4b3 a2a3 b3b2 c1b2 e5e4 d3e4 c5c4 e4e5
+484,white,0,14,a1a2 d5d4 e1e2 c5c4 c1c2 c4c3 a2a3 a5a4 e2e3 d4e3 d1d2 e3d2 b1b2 d2d1
+485,black,0,15,c1c2 b5b4 b1b2 d5d4 b2b3 e5e4 e1e2 e4e3 a1a2 d4d3 c2d3 a5a4 b3a4 c5c4 a4a5
+486,white,0,18,a1a2 c5c4 d1d2 b5b4 c1c2 c4c3 d2c3 b4c3 e1e2 d5d4 a2a3 a5a4 e2e3 d4e3 b1b2 c3b2 c2c3 b2b1
+487,black,0,19,d1d2 e5e4 a1a2 a5a4 e1e2 d5d4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 a2a3 c4c3 c1c2 d4d3 c2d3 c3c2 b1c2
+488,white,0,14,b1b2 b5b4 d1d2 b4b3 e1e2 d5d4 e2e3 d4e3 d2e3 e5e4 c1c2 b3c2 b2b3 c2c1
+489,black,0,13,e1e2 e5e4 a1a2 a5a4 c1c2 c5c4 e2e3 c4c3 a2a3 d5d4 e3d4 e4e3 d4d5
+490,white,0,16,e1e2 b5b4 a1a2 c5c4 d1d2 e5e4 c1c2 c4c3 d2d3 e4d3 e2d3 d5d4 a2a3 b4a3 b1b2 a3b2
+491,black,1,20,c1c2 b5b4 b1b2 e5e4 e1e2 c5c4 e2e3 b4b3 c2b3 c4b3 d1d2 a5a4 d2d3 e4d3 e3e4 d5e4 a1a2 d3d2 a2b3 d2d1
+492,white,0,18,d1d2 a5a4 b1b2 e5e4 e1e2 b5b4 a1a2 b4b3 a2b3 a4b3 d2d3 e4e3 d3d4 c5d4 c1c2 b3c2 b2b3 c2c1
+493,black,0,15,c1c2 a5a4 a1a2 e5e4 e1e2 b5b4 e2e3 d5d4 d1d2 a4a3 d2d3 c5c4 d3c4 b4b3 c4c5
+494,white,0,18,a1a2 b5b4 c1c2 a5a4 e1e2 e5e4 d1d2 a4a3 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+495,black,0,17,b1b2 a5a4 a1a2 b5b4 b2b3 a4a3 c1c2 e5e4 d1d2 c5c4 e1e2 c4c3 d2c3 b4c3 b3b4 e4e3 b4b5
+496,white,0,18,b1b2 e5e4 c1c2 e4e3 a1a2 b5b4 d1d2 e3e2 a2a3 b4a3 b2a3 a5a4 d2d3 d5d4 c2c3 d4c3 d3d4 c5d4
+497,black,0,17,a1a2 a5a4 e1e2 b5b4 e2e3 d5d4 e3e4 c5c4 d1d2 b4b3 a2a3 d4d3 b1b2 c4c3 d2c3 d3d2 c1d2
+498,white,1,19,c1c2 e5e4 d1d2 b5b4 b1b2 c5c4 c2c3 b4b3 e1e2 a5a4 e2e3 a4a3 b2a3 b3b2 a1b2 d5d4 c3d4 c4c3 b2c3
+499,black,1,18,b1b2 b5b4 e1e2 a5a4 e2e3 e5e4 c1c2 b4b3 c2b3 a4b3 d1d2 c5c4 d2d3 c4d3 a1a2 b3a2 b2b3 a2a1
+500,white,1,19,c1c2 e5e4 d1d2 d5d4 e1e2 e4e3 d2e3 d4e3 c2c3 a5a4 b1b2 b5b4 a1a2 b4b3 a2b3 a4a3 b2a3 c5c4 b3b4
+501,black,0,17,b1b2 a5a4 d1d2 c5c4 c1c2 d5d4 d2d3 c4d3 c2d3 b5b4 a1a2 b4b3 a2a3 e5e4 d3e4 d4d3 e4e5
+502,white,0,18,c1c2 b5b4 e1e2 e5e4 b1b2 e4e3 b2b3 c5c4 b3c4 d5c4 a1a2 c4c3 a2a3 b4a3 d1d2 a3a2 d2e3 a2a1
+503,black,1,16,b1b2 d5d4 d1d2 e5e4 b2b3 d4d3 a1a2 b5b4 a2a3 b4a3 b3b4 c5b4 e1e2 d3e2 d2d3 e2e1
+504,white,1,19,b1b2 d5d4 e1e2 a5a4 c1c2 c5c4 c2c3 d4c3 b2c3 e5e4 d1d2 a4a3 a1a2 e4e3 d2e3 b5b4 c3b4 c4c3 b4b5
+505,black,1,18,c1c2 d5d4 b1b2 e5e4 b2b3 a5a4 d1d2 a4a3 a1a2 e4e3 d2e3 d4e3 e1e2 b5b4 c2c3 b4c3 b3b4 c5b4
+506,white,0,18,a1a2 e5e4 d1d2 b5b4 e1e2 a5a4 b1b2 b4b3 a2b3 a4b3 d2d3 e4e3 d3d4 c5d4 c1c2 b3c2 b2b3 c2c1
+507,black,0,13,d1d2 d5d4 a1a2 b5b4 d2d3 a5a4 b1b2 b4b3 a2a3 c5c4 d3c4 e5e4 c4c5
+508,white,1,19,a1a2 e5e4 e1e2 a5a4 b1b2 e4e3 d1d2 e3d2 c1d2 d5d4 b2b3 a4a3 e2e3 d4e3 d2e3 c5c4 e3e4 c4b3 e4e5
+509,black,0,19,b1b2 e5e4 e1e2 b5b4 c1c2 c5c4 e2e3 b4b3 c2c3 a5a4 d1d2 a4a3 b2a3 b3b2 a1b2 d5d4 c3d4 c4c3 b2c3
+510,white,1,17,a1a2 b5b4 d1d2 e5e4 c1c2 d5d4 d2d3 e4e3 e1e2 a5a4 b1b2 b4b3 c2b3 a4b3 a2b3 c5c4 b3c4
+511,black,0,17,c1c2 a5a4 e1e2 c5c4 a1a2 a4a3 c2c3 d5d4 d1d2 d4c3 d2c3 e5e4 e2e3 b5b4 c3b4 c4c3 b4b5
+512,white,0,22,e1e2 c5c4 d1d2 b5b4 c1c2 c4c3 d2c3 b4c3 b1b2 d5d4 b2b3 e5e4 a1a2 d4d3 e2d3 e4d3 b3b4 a5b4 c2d3 c3c2 d3d4 c2c1
+513,black,0,19,a1a2 e5e4 e1e2 b5b4 b1b2 a5a4 b2b3 a4b3 a2b3 c5c4 b3c4 d5c4 e2e3 c4c3 c1c2 b4b3 c2b3 c3c2 d1c2
+514,white,0,18,d1d2 a5a4 c1c2 a4a3 b1b2 a3a2 b2b3 b5b4 e1e2 c5c4 e2e3 c4b3 c2b3 e5e4 d2d3 e4d3 e3e4 d5e4
+515,black,1,18,c1c2 a5a4 e1e2 a4a3 e2e3 d5d4 e3e4 c5c4 d1d2 c4c3 d2c3 d4c3 b1b2 a3b2 a1b2 c3b2 c2c3 b2b1
+516,white,0,20,e1e2 d5d4 c1c2 b5b4 b1b2 e5e4 a1a2 a5a4 b2b3 a4b3 c2b3 e4e3 a2a3 b4a3 b3b4 c5b4 d1d2 b4b3 d2d3 b3b2
+517,black,1,18,d1d2 b5b4 e1e2 a5a4 e2e3 d5d4 e3e4 a4a3 c1c2 d4d3 a1a2 c5c4 c2c3 b4c3 d2c3 d3d2 b1b2 d2d1
+518,white,0,18,a1a2 a5a4 c1c2 a4a3 e1e2 d5d4 d1d2 e5e4 c2c3 d4c3 d2c3 e4e3 c3c4 b5c4 b1b2 a3b2 a2a3 b2b1
+519,black,0,13,e1e2 e5e4 a1a2 c5c4 e2e3 a5a4 a2a3 c4c3 c1c2 b5b4 a3b4 d5d4 b4b5
+520,white,1,19,e1e2 b5b4 e2e3 d5d4 e3e4 c5c4 b1b2 d4d3 a1a2 b4b3 a2a3 d3d2 c1d2 a5a4 d2d3 c4c3 d3d4 c3c2 d4d5
+521,black,1,20,b1b2 c5c4 e1e2 e5e4 e2e3 b5b4 c1c2 b4b3 c2b3 c4b3 d1d2 a5a4 d2d3 e4d3 e3e4 d5e4 a1a2 b3a2 b2b3 a4b3
+522,white,1,19,d1d2 e5e4 a1a2 b5b4 e1e2 d5d4 c1c2 e4e3 d2e3 d4e3 b1b2 c5c4 c2c3 b4b3 a2b3 c4b3 c3c4 a5a4 c4c5
+523,black,0,17,e1e2 e5e4 b1b2 c5c4 e2e3 a5a4 c1c2 b5b4 a1a2 a4a3 b2a3 b4a3 c2c3 d5d4 e3d4 e4e3 d4d5
+524,white,0,18,e1e2 d5d4 a1a2 a5a4 b1b2 c5c4 d1d2 d4d3 e2d3 c4d3 b2b3 a4b3 a2b3 b5b4 c1c2 d3c2 d2d3 c2c1
+525,black,1,18,b1b2 b5b4 e1e2 a5a4 e2e3 c5c4 c1c2 c4c3 b2c3 b4c3 a1a2 a4a3 e3e4 d5e4 d1d2 c3d2 c2c3 d2d1
+526,white,0,18,b1b2 c5c4 a1a2 b5b4 c1c2 c4c3 b2b3 d5d4 d1d2 e5e4 d2c3 d4c3 e1e2 e4e3 a2a3 b4a3 b3b4 a5b4
+527,black,0,17,a1a2 e5e4 e1e2 a5a4 c1c2 c5c4 b1b2 d5d4 c2c3 d4c3 b2c3 a4a3 e2e3 b5b4 c3b4 c4c3 b4b5
+528,white,1,17,a1a2 e5e4 b1b2 e4e3 e1e2 a5a4 d1d2 d5d4 a2a3 c5c4 d2e3 d4e3 c1c2 b5b4 a3b4 a4a3 b4b5
+529,black,0,21,a1a2 e5e4 e1e2 a5a4 d1d2 d5d4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 b1b2 c4c3 b2b3 a4b3 a2b3 c3c2 b3b4 d4d3 b4b5
+530,white,0,20,c1c2 c5c4 d1d2 d5d4 b1b2 d4d3 c2d3 c4d3 b2b3 b5b4 a1a2 e5e4 a2a3 b4a3 b3b4 a5b4 e1e2 d3e2 d2d3 e2e1
+531,black,0,17,d1d2 c5c4 b1b2 a5a4 a1a2 e5e4 a2a3 d5d4 e1e2 e4e3 d2e3 d4e3 c1c2 c4c3 b2c3 b5b4 c3b4
+532,white,0,14,d1d2 b5b4 a1a2 d5d4 b1b2 d4d3 a2a3 b4a3 b2a3 a5a4 e1e2 d3e2 c1c2 e2e1
+533,black,1,18,b1b2 b5b4 e1e2 c5c4 e2e3 d5d4 e3e4 d4d3 a1a2 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 d3d2 c2c3 d2d1
+534,white,0,18,c1c2 b5b4 e1e2 a5a4 b1b2 a4a3 b2a3 b4a3 c2c3 e5e4 d1d2 a3a2 e2e3 c5c4 d2d3 e4d3 e3e4 d5e4
+535,black,0,19,a1a2 c5c4 a2a3 d5d4 c1c2 a5a4 b1b2 c4c3 b2c3 d4c3 d1d2 c3d2 e1d2 e5e4 c2c3 b5b4 a3b4 a4a3 b4b5
+536,white,1,19,c1c2 e5e4 d1d2 d5d4 b1b2 d4d3 c2c3 a5a4 a1a2 c5c4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 a3b4 a4a3 b4b5
+537,black,0,15,a1a2 d5d4 d1d2 b5b4 d2d3 a5a4 e1e2 a4a3 c1c2 b4b3 c2b3 e5e4 d3e4 d4d3 e4e5
+538,white,0,20,a1a2 b5b4 c1c2 a5a4 e1e2 a4a3 d1d2 c5c4 c2c3 b4c3 d2c3 d5d4 c3d4 e5d4 e2e3 d4e3 b1b2 a3b2 a2a3 b2b1
+539,black,0,17,e1e2 e5e4 a1a2 d5d4 a2a3 b5b4 a3a4 b4b3 d1d2 d4d3 e2e3 c5c4 b1b2 c4c3 b2c3 b3b2 c1b2
+540,white,0,18,e1e2 a5a4 e2e3 a4a3 b1b2 a3a2 b2b3 b5b4 c1c2 c5c4 b3c4 d5c4 e3e4 c4c3 d1d2 c3d2 c2c3 b4c3
+541,black,0,17,d1d2 c5c4 e1e2 a5a4 e2e3 a4a3 c1c2 b5b4 d2d3 e5e4 d3d4 c4c3 a1a2 b4b3 c2b3 c3c2 b1c2
+542,white,0,20,c1c2 c5c4 b1b2 e5e4 e1e2 e4e3 b2b3 c4b3 c2b3 b5b4 a1a2 d5d4 a2a3 b4a3 b3b4 a5b4 d1d2 b4b3 d2e3 d4e3
+543,black,0,13,e1e2 b5b4 b1b2 d5d4 b2b3 e5e4 d1d2 d4d3 e2e3 a5a4 b3a4 b4b3 a4a5
+544,white,0,18,d1d2 e5e4 e1e2 d5d4 b1b2 d4d3 e2d3 e4d3 a1a2 a5a4 b2b3 a4a3 b3b4 c5b4 c1c2 d3c2 d2d3 c2c1
+545,black,1,18,c1c2 d5d4 a1a2 a5a4 d1d2 e5e4 d2d3 e4e3 a2a3 b5b4 a3b4 c5b4 e1e2 a4a3 c2c3 b4c3 b1b2 a3b2
+546,white,1,17,c1c2 c5c4 a1a2 e5e4 e1e2 e4e3 c2c3 b5b4 b1b2 b4c3 b2c3 a5a4 a2a3 d5d4 c3d4 c4c3 d4d5
+547,black,0,17,d1d2 e5e4 c1c2 c5c4 c2c3 b5b4 e1e2 b4c3 d2c3 a5a4 e2e3 a4a3 a1a2 d5d4 c3d4 c4c3 d4d5
+548,white,0,18,b1b2 e5e4 e1e2 b5b4 c1c2 e4e3 b2b3 c5c4 b3c4 d5c4 a1a2 c4c3 a2a3 b4a3 d1d2 e3d2 e2e3 d2d1
+549,black,0,15,d1d2 d5d4 a1a2 a5a4 e1e2 b5b4 d2d3 b4b3 a2a3 b3b2 c1b2 e5e4 d3e4 c5c4 e4e5
+550,white,1,15,c1c2 a5a4 b1b2 c5c4 e1e2 e5e4 c2c3 e4e3 a1a2 a4a3 b2a3 b5b4 a3b4 d5d4 b4b5
+551,black,0,13,d1d2 d5d4 a1a2 b5b4 d2d3 a5a4 b1b2 b4b3 a2a3 c5c4 d3c4 d4d3 c4c5
+552,white,0,18,c1c2 a5a4 a1a2 a4a3 d1d2 b5b4 e1e2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+553,black,1,20,c1c2 d5d4 d1d2 a5a4 a1a2 e5e4 d2d3 e4d3 c2d3 a4a3 e1e2 b5b4 e2e3 d4e3 d3d4 c5d4 b1b2 e3e2 b2b3 d4d3
+554,white,0,18,a1a2 d5d4 e1e2 a5a4 c1c2 e5e4 b1b2 e4e3 c2c3 d4c3 b2c3 a4a3 c3c4 b5c4 d1d2 e3d2 e2e3 d2d1
+555,black,0,13,c1c2 e5e4 e1e2 c5c4 a1a2 a5a4 c2c3 a4a3 e2e3 d5d4 e3d4 b5b4 d4d5
+556,white,0,14,d1d2 d5d4 a1a2 a5a4 b1b2 d4d3 a2a3 c5c4 b2b3 c4b3 c1c2 b3c2 e1e2 c2c1
+557,black,1,18,e1e2 c5c4 e2e3 a5a4 b1b2 b5b4 c1c2 c4c3 b2c3 b4c3 a1a2 a4a3 e3e4 d5e4 d1d2 c3d2 c2c3 d2d1
+558,white,0,16,d1d2 e5e4 e1e2 d5d4 b1b2 d4d3 e2e3 a5a4 a1a2 b5b4 b2b3 a4a3 c1c2 d3c2 d2d3 c2c1
+559,black,0,17,c1c2 a5a4 e1e2 b5b4 e2e3 e5e4 d1d2 b4b3 c2b3 a4b3 a1a2 c5c4 a2a3 b3b2 a3a4 d5d4 a4a5
+560,white,0,18,b1b2 a5a4 c1c2 c5c4 d1d2 b5b4 a1a2 a4a3 b2a3 b4a3 d2d3 c4c3 e1e2 d5d4 e2e3 d4e3 d3d4 e5d4
+561,black,0,13,b1b2 b5b4 e1e2 d5d4 b2b3 e5e4 d1d2 e4e3 d2d3 c5c4 b3c4 a5a4 c4c5
+562,white,0,18,e1e2 d5d4 d1d2 c5c4 c1c2 c4c3 d2d3 b5b4 b1b2 a5a4 b2c3 b4c3 a1a2 a4a3 e2e3 d4e3 d3d4 e5d4
+563,black,0,13,d1d2 a5a4 a1a2 e5e4 e1e2 b5b4 e2e3 d5d4 d2d3 b4b3 d3e4 c5c4 e4e5
+564,white,0,18,b1b2 b5b4 c1c2 c5c4 d1d2 b4b3 c2b3 c4b3 e1e2 e5e4 d2d3 e4d3 e2d3 d5d4 a1a2 b3a2 b2b3 a2a1
+565,black,0,17,c1c2 c5c4 a1a2 e5e4 e1e2 a5a4 d1d2 b5b4 c2c3 b4c3 d2c3 e4e3 a2a3 d5d4 c3d4 c4c3 d4d5
+566,white,0,18,e1e2 e5e4 a1a2 a5a4 b1b2 e4e3 d1d2 d5d4 d2e3 d4e3 b2b3 a4a3 c1c2 b5b4 c2c3 b4c3 b3b4 c5b4
+567,black,0,21,c1c2 d5d4 e1e2 c5c4 d1d2 c4c3 d2d3 a5a4 b1b2 b5b4 b2c3 d4c3 a1a2 a4a3 e2e3 b4b3 d3d4 e5d4 e3e4 b3c2 e4e5
+568,white,1,17,a1a2 a5a4 c1c2 a4a3 e1e2 d5d4 d1d2 c5c4 c2c3 d4c3 d2c3 e5e4 e2e3 b5b4 c3b4 c4c3 b4b5
+569,black,0,19,c1c2 b5b4 a1a2 c5c4 b1b2 d5d4 b2b3 c4b3 a2b3 e5e4 d1d2 e4e3 d2e3 d4e3 e1e2 a5a4 b3a4 b4b3 a4a5
+570,white,1,17,b1b2 c5c4 a1a2 a5a4 a2a3 e5e4 e1e2 e4e3 d1d2 d5d4 d2e3 d4e3 c1c2 c4c3 b2c3 b5b4 c3b4
+571,black,0,17,c1c2 c5c4 b1b2 b5b4 c2c3 b4c3 b2c3 e5e4 d1d2 a5a4 e1e2 a4a3 a1a2 d5d4 c3d4 e4e3 d4d5
+572,white,0,14,b1b2 e5e4 a1a2 e4e3 e1e2 b5b4 d1d2 d5d4 b2b3 d4d3 c1c2 e3d2 e2d3 d2d1
+573,black,1,18,e1e2 b5b4 e2e3 e5e4 a1a2 d5d4 d1d2 d4e3 d2e3 a5a4 b1b2 b4b3 a2b3 a4b3 c1c2 b3c2 b2b3 c2c1
+574,white,0,18,c1c2 d5d4 d1d2 a5a4 e1e2 a4a3 b1b2 a3a2 d2d3 c5c4 b2b3 c4d3 c2d3 b5b4 e2e3 d4e3 d3d4 e5d4
+575,black,1,18,d1d2 b5b4 e1e2 c5c4 e2e3 d5d4 e3e4 a5a4 a1a2 b4b3 a2b3 a4b3 b1b2 d4d3 c1c2 d3c2 d2d3 c2c1
+576,white,1,19,a1a2 d5d4 b1b2 a5a4 c1c2 b5b4 e1e2 a4a3 b2a3 b4a3 d1d2 e5e4 e2e3 d4d3 c2d3 e4d3 e3e4 c5c4 e4e5
+577,black,0,19,b1b2 b5b4 e1e2 e5e4 c1c2 c5c4 e2e3 b4b3 c2c3 a5a4 d1d2 a4a3 b2a3 b3b2 a1b2 d5d4 c3d4 c4c3 b2c3
+578,white,0,14,b1b2 b5b4 e1e2 e5e4 d1d2 b4b3 e2e3 c5c4 d2d3 c4d3 c1c2 d3d2 c2b3 d2d1
+579,black,0,15,b1b2 b5b4 e1e2 e5e4 a1a2 c5c4 e2e3 b4b3 a2a3 a5a4 d1d2 d5d4 e3d4 c4c3 d4d5
+580,white,1,17,a1a2 c5c4 b1b2 e5e4 e1e2 e4e3 d1d2 d5d4 a2a3 a5a4 d2e3 d4e3 c1c2 c4c3 b2c3 b5b4 c3b4
+581,black,0,19,e1e2 e5e4 a1a2 b5b4 b1b2 a5a4 b2b3 a4b3 a2b3 c5c4 b3c4 d5c4 e2e3 b4b3 d1d2 b3b2 c1b2 c4c3 d2c3
+582,white,1,17,a1a2 c5c4 d1d2 a5a4 a2a3 e5e4 b1b2 d5d4 e1e2 e4e3 d2e3 d4e3 c1c2 c4c3 b2c3 b5b4 c3b4
+583,black,0,19,a1a2 d5d4 a2a3 a5a4 b1b2 c5c4 c1c2 d4d3 c2c3 e5e4 d1d2 e4e3 d2e3 d3d2 e1d2 b5b4 e3e4 b4a3 e4e5
+584,white,1,17,d1d2 c5c4 e1e2 a5a4 b1b2 e5e4 e2e3 b5b4 a1a2 a4a3 b2a3 b4a3 c1c2 d5d4 e3d4 e4e3 d4d5
+585,black,1,16,d1d2 e5e4 e1e2 d5d4 d2d3 e4e3 a1a2 c5c4 d3c4 b5c4 a2a3 d4d3 e2d3 e3e2 c1c2 e2e1
+586,white,0,18,d1d2 c5c4 b1b2 a5a4 c1c2 d5d4 a1a2 d4d3 c2d3 c4d3 b2b3 a4b3 a2b3 b5b4 e1e2 d3e2 d2d3 e2e1
+587,black,0,19,d1d2 a5a4 a1a2 e5e4 e1e2 b5b4 e2e3 b4b3 a2b3 a4b3 c1c2 c5c4 c2b3 c4b3 b1b2 d5d4 e3d4 e4e3 d4d5
+588,white,0,14,d1d2 b5b4 b1b2 b4b3 e1e2 e5e4 d2d3 e4e3 d3d4 c5d4 c1c2 b3c2 a1a2 c2c1
+589,black,0,17,d1d2 c5c4 c1c2 b5b4 c2c3 e5e4 b1b2 b4c3 b2c3 a5a4 a1a2 a4a3 e1e2 d5d4 c3d4 c4c3 d4d5
+590,white,1,17,b1b2 b5b4 a1a2 d5d4 c1c2 a5a4 b2b3 a4a3 d1d2 e5e4 d2d3 e4d3 c2d3 c5c4 d3c4 d4d3 c4c5
+591,black,0,15,a1a2 e5e4 a2a3 a5a4 b1b2 d5d4 c1c2 b5b4 d1d2 b4b3 c2b3 e4e3 b3a4 d4d3 a4a5
+592,white,0,16,d1d2 c5c4 a1a2 e5e4 e1e2 d5d4 c1c2 c4c3 d2d3 e4e3 a2a3 a5a4 b1b2 c3b2 c2c3 b2b1
+593,black,1,18,b1b2 d5d4 e1e2 e5e4 b2b3 c5c4 b3c4 b5c4 a1a2 c4c3 a2a3 a5a4 c1c2 e4e3 d1d2 e3d2 e2e3 d2d1
+594,white,0,18,a1a2 c5c4 c1c2 b5b4 b1b2 c4c3 b2b3 d5d4 d1d2 e5e4 d2c3 d4c3 e1e2 e4e3 a2a3 b4a3 b3b4 a5b4
+595,black,1,16,b1b2 b5b4 e1e2 e5e4 d1d2 b4b3 e2e3 a5a4 d2d3 e4d3 e3e4 d5e4 a1a2 b3a2 c1c2 a2a1
+596,white,0,20,b1b2 b5b4 a1a2 c5c4 d1d2 b4b3 a2b3 c4b3 d2d3 a5a4 e1e2 d5d4 e2e3 d4e3 d3d4 e5d4 c1c2 b3c2 b2b3 a4b3
+597,black,0,17,d1d2 e5e4 b1b2 a5a4 e1e2 b5b4 a1a2 d5d4 b2b3 a4b3 a2b3 d4d3 e2e3 c5c4 b3c4 b4b3 c4c5
+598,white,1,17,b1b2 e5e4 c1c2 e4e3 a1a2 c5c4 a2a3 d5d4 b2b3 a5a4 b3b4 c4c3 e1e2 d4d3 c2d3 c3c2 d1c2
+599,black,0,15,a1a2 b5b4 b1b2 d5d4 b2b3 e5e4 c1c2 d4d3 c2d3 e4d3 d1d2 a5a4 b3a4 b4b3 a4a5
+600,white,1,17,a1a2 a5a4 b1b2 c5c4 a2a3 e5e4 c1c2 d5d4 c2c3 d4c3 b2c3 e4e3 e1e2 b5b4 c3b4 c4c3 b4b5
+601,black,0,19,d1d2 c5c4 e1e2 e5e4 a1a2 d5d4 a2a3 c4c3 d2c3 d4c3 e2e3 b5b4 a3b4 a5b4 c1c2 b4b3 c2b3 c3c2 b1c2
+602,white,1,19,e1e2 d5d4 d1d2 e5e4 c1c2 e4e3 d2e3 d4e3 c2c3 c5c4 a1a2 b5b4 b1b2 b4b3 a2b3 c4b3 c3c4 a5a4 c4c5
+603,black,1,18,c1c2 d5d4 a1a2 c5c4 a2a3 e5e4 d1d2 c4c3 d2c3 d4c3 e1e2 e4e3 a3a4 b5a4 b1b2 c3b2 c2c3 b2b1
+604,white,0,16,e1e2 e5e4 d1d2 c5c4 a1a2 d5d4 c1c2 c4c3 d2c3 d4c3 e2e3 b5b4 b1b2 c3b2 c2c3 b2b1
+605,black,0,15,b1b2 a5a4 e1e2 c5c4 a1a2 d5d4 a2a3 d4d3 e2e3 e5e4 d1d2 c4c3 b2c3 b5b4 c3b4
+606,white,0,18,d1d2 d5d4 a1a2 a5a4 c1c2 a4a3 d2d3 c5c4 d3c4 b5c4 e1e2 c4c3 e2e3 d4e3 b1b2 a3b2 a2a3 b2b1
+607,black,0,23,d1d2 d5d4 a1a2 e5e4 a2a3 a5a4 e1e2 d4d3 e2d3 e4d3 c1c2 d3c2 b1c2 b5b4 a3b4 c5b4 c2c3 b4c3 d2c3 a4a3 c3c4 a3a2 c4c5
+608,white,0,18,d1d2 e5e4 c1c2 a5a4 e1e2 a4a3 b1b2 a3a2 c2c3 d5d4 b2b3 d4c3 b3b4 c5b4 d2d3 c3c2 d3e4 c2c1
+609,black,0,13,a1a2 b5b4 d1d2 d5d4 d2d3 a5a4 b1b2 b4b3 a2a3 c5c4 d3c4 d4d3 c4c5
+610,white,1,19,a1a2 c5c4 d1d2 d5d4 c1c2 e5e4 c2c3 d4c3 d2c3 e4e3 e1e2 b5b4 b1b2 b4b3 a2b3 c4b3 c3c4 a5a4 c4c5
+611,black,1,20,d1d2 d5d4 a1a2 e5e4 a2a3 a5a4 c1c2 d4d3 c2d3 e4d3 b1b2 c5c4 b2b3 a4b3 a3a4 b5a4 e1e2 b3b2 e2e3 b2b1
+612,white,1,17,a1a2 d5d4 e1e2 a5a4 d1d2 a4a3 b1b2 b5b4 b2b3 e5e4 d2d3 e4d3 e2d3 c5c4 d3c4 d4d3 c4c5
+613,black,0,21,a1a2 e5e4 e1e2 a5a4 c1c2 e4e3 a2a3 d5d4 b1b2 c5c4 c2c3 d4d3 e2d3 c4d3 b2b3 a4b3 c3c4 b5c4 a3a4 b3b2 a4a5
+614,white,0,18,a1a2 a5a4 c1c2 a4a3 d1d2 d5d4 d2d3 c5c4 d3c4 b5c4 e1e2 c4c3 e2e3 d4e3 b1b2 e3e2 b2a3 e2e1
+615,black,0,19,e1e2 a5a4 a1a2 b5b4 e2e3 c5c4 d1d2 c4c3 d2c3 b4c3 a2a3 d5d4 e3d4 e5d4 c1c2 d4d3 c2d3 c3c2 b1c2
+616,white,1,17,e1e2 c5c4 e2e3 d5d4 e3e4 b5b4 b1b2 d4d3 c1c2 d3d2 b2b3 c4b3 c2b3 a5a4 b3a4 b4b3 a4a5
+617,black,1,16,d1d2 d5d4 a1a2 a5a4 b1b2 d4d3 a2a3 c5c4 b2b3 a4b3 a3a4 b5a4 c1c2 b3b2 e1e2 b2b1
+618,white,0,14,d1d2 b5b4 b1b2 b4b3 e1e2 d5d4 e2e3 d4e3 d2e3 e5e4 c1c2 b3c2 b2b3 c2c1
+619,black,0,19,e1e2 a5a4 a1a2 d5d4 d1d2 c5c4 a2a3 d4d3 e2d3 c4d3 c1c2 d3c2 b1c2 e5e4 c2c3 b5b4 c3b4 e4e3 b4b5
+620,white,1,21,b1b2 a5a4 a1a2 c5c4 d1d2 e5e4 c1c2 b5b4 a2a3 b4a3 b2a3 d5d4 e1e2 d4d3 c2d3 e4d3 e2e3 c4c3 e3e4 c3d2 e4e5
+621,black,0,17,b1b2 d5d4 d1d2 e5e4 b2b3 a5a4 c1c2 c5c4 b3b4 d4d3 c2c3 a4a3 a1a2 e4e3 d2e3 d3d2 e1d2
+622,white,1,17,a1a2 d5d4 c1c2 c5c4 b1b2 c4c3 b2c3 d4c3 d1d2 b5b4 d2c3 b4c3 e1e2 e5e4 a2a3 a5a4 e2e3
+623,black,0,21,d1d2 d5d4 a1a2 e5e4 a2a3 a5a4 e1e2 d4d3 e2d3 e4d3 c1c2 d3c2 b1c2 b5b4 a3b4 c5b4 d2d3 b4b3 d3d4 b3c2 d4d5
+624,white,0,18,c1c2 b5b4 d1d2 a5a4 b1b2 b4b3 c2b3 a4b3 e1e2 c5c4 d2d3 c4d3 e2d3 d5d4 a1a2 b3a2 b2b3 a2a1
+625,black,0,19,b1b2 c5c4 c1c2 b5b4 c2c3 e5e4 d1d2 b4c3 d2c3 e4e3 e1e2 a5a4 a1a2 a4a3 b2a3 d5d4 a3a4 d4c3 a4a5
+626,white,0,18,e1e2 a5a4 d1d2 a4a3 b1b2 a3a2 c1c2 d5d4 c2c3 d4c3 d2c3 c5c4 e2e3 e5e4 b2b3 c4b3 c3c4 b5c4
+627,black,0,17,c1c2 c5c4 e1e2 a5a4 e2e3 e5e4 b1b2 b5b4 d1d2 a4a3 b2a3 b4a3 a1a2 c4c3 d2c3 d5d4 c3d4
+628,white,0,18,b1b2 a5a4 a1a2 e5e4 d1d2 d5d4 e1e2 d4d3 e2d3 e4d3 b2b3 a4a3 b3b4 c5b4 c1c2 d3c2 d2d3 c2c1
+629,black,0,17,d1d2 e5e4 c1c2 d5d4 d2d3 e4d3 c2d3 c5c4 e1e2 c4d3 e2d3 a5a4 b1b2 a4a3 b2a3 b5b4 a3b4
+630,white,0,16,d1d2 c5c4 c1c2 a5a4 e1e2 a4a3 e2e3 b5b4 d2d3 c4d3 c2d3 b4b3 a1a2 b3b2 d3d4 e5e4
+631,black,0,15,e1e2 c5c4 e2e3 b5b4 a1a2 e5e4 b1b2 b4b3 a2a3 a5a4 d1d2 c4c3 d2c3 d5d4 c3d4
+632,white,0,20,b1b2 b5b4 c1c2 c5c4 d1d2 b4b3 c2b3 c4b3 d2d3 a5a4 e1e2 d5d4 e2e3 d4e3 d3d4 e5d4 a1a2 b3a2 b2b3 a2a1
+633,black,1,16,e1e2 b5b4 b1b2 a5a4 e2e3 e5e4 a1a2 d5d4 d1d2 d4d3 a2a3 b4b3 c1c2 b3c2 b2b3 c2c1
+634,white,0,16,a1a2 d5d4 b1b2 b5b4 e1e2 a5a4 c1c2 a4a3 b2a3 b4a3 c2c3 d4c3 d1d2 c3d2 e2e3 d2d1
+635,black,1,18,a1a2 e5e4 a2a3 b5b4 a3a4 b4b3 d1d2 d5d4 e1e2 d4d3 e2d3 e4d3 c1c2 d3c2 b1c2 b3b2 d2d3 b2b1
+636,white,1,17,c1c2 e5e4 e1e2 e4e3 a1a2 c5c4 c2c3 b5b4 b1b2 b4c3 b2c3 a5a4 a2a3 d5d4 c3d4 c4c3 d4d5
+637,black,0,19,d1d2 e5e4 a1a2 c5c4 e1e2 d5d4 a2a3 b5b4 a3a4 c4c3 d2c3 b4c3 b1b2 c3c2 b2b3 e4e3 b3b4 d4d3 b4a5
+638,white,1,21,b1b2 a5a4 c1c2 b5b4 e1e2 a4a3 d1d2 a3a2 b2b3 c5c4 b3c4 d5c4 d2d3 c4c3 e2e3 b4b3 d3d4 e5d4 e3d4 b3c2 d4d5
+639,black,1,20,b1b2 a5a4 a1a2 c5c4 e1e2 e5e4 c1c2 d5d4 c2c3 d4d3 e2d3 c4d3 d1d2 e4e3 c3c4 b5c4 b2b3 e3e2 b3c4 e2e1
+640,white,0,14,d1d2 b5b4 e1e2 d5d4 b1b2 b4b3 e2e3 d4e3 d2e3 e5e4 c1c2 b3c2 b2b3 c2c1
+641,black,0,17,c1c2 c5c4 d1d2 e5e4 c2c3 b5b4 a1a2 b4c3 d2c3 e4e3 e1e2 a5a4 a2a3 d5d4 c3d4 c4c3 d4d5
+642,white,0,18,b1b2 a5a4 e1e2 c5c4 e2e3 b5b4 c1c2 c4c3 b2c3 b4c3 a1a2 a4a3 e3e4 d5e4 d1d2 c3d2 c2c3 d2d1
+643,black,0,17,d1d2 b5b4 a1a2 c5c4 c1c2 a5a4 c2c3 b4c3 d2c3 e5e4 e1e2 a4a3 e2e3 d5d4 e3d4 e4e3 d4d5
+644,white,0,18,d1d2 e5e4 a1a2 b5b4 e1e2 a5a4 c1c2 a4a3 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+645,black,0,15,b1b2 b5b4 e1e2 d5d4 b2b3 e5e4 a1a2 d4d3 e2e3 d3d2 c1d2 a5a4 b3a4 b4b3 a4a5
+646,white,1,21,e1e2 b5b4 a1a2 c5c4 e2e3 e5e4 d1d2 b4b3 a2b3 c4b3 c1c2 b3b2 d2d3 e4d3 c2d3 a5a4 e3e4 d5e4 d3e4 a4a3 e4e5
+647,black,0,17,c1c2 d5d4 d1d2 c5c4 c2c3 d4c3 d2c3 a5a4 e1e2 a4a3 a1a2 e5e4 e2e3 b5b4 c3b4 c4c3 b4b5
+648,white,0,18,a1a2 b5b4 d1d2 a5a4 b1b2 b4b3 a2a3 c5c4 e1e2 d5d4 e2e3 d4e3 d2e3 e5e4 c1c2 b3c2 b2b3 c2c1
+649,black,0,15,c1c2 d5d4 a1a2 e5e4 a2a3 a5a4 b1b2 b5b4 d1d2 b4b3 c2b3 e4e3 b3a4 d4d3 a4a5
+650,white,0,20,b1b2 c5c4 e1e2 e5e4 c1c2 e4e3 b2b3 c4b3 c2b3 d5d4 a1a2 b5b4 a2a3 b4a3 b3b4 a5b4 d1d2 e3d2 e2e3 d4e3
+651,black,0,17,b1b2 e5e4 e1e2 a5a4 a1a2 c5c4 c1c2 d5d4 c2c3 d4d3 e2d3 e4d3 d1d2 a4a3 b2a3 b5b4 a3b4
+652,white,0,14,d1d2 a5a4 a1a2 d5d4 b1b2 d4d3 b2b3 a4a3 b3b4 c5b4 c1c2 d3c2 d2d3 c2c1
+653,black,0,13,a1a2 c5c4 a2a3 a5a4 c1c2 e5e4 c2c3 e4e3 e1e2 d5d4 c3d4 b5b4 d4d5
+654,white,0,14,a1a2 c5c4 c1c2 b5b4 e1e2 c4c3 e2e3 e5e4 a2a3 b4a3 d1d2 c3d2 c2c3 d2d1
+655,black,1,18,d1d2 a5a4 a1a2 d5d4 c1c2 e5e4 d2d3 e4e3 a2a3 b5b4 a3b4 c5b4 e1e2 a4a3 b1b2 a3b2 c2c3 b2b1
+656,white,0,18,a1a2 a5a4 e1e2 e5e4 d1d2 a4a3 b1b2 b5b4 b2a3 b4a3 d2d3 e4e3 c1c2 d5d4 c2c3 d4c3 d3d4 c5d4
+657,black,0,19,d1d2 a5a4 a1a2 c5c4 e1e2 d5d4 a2a3 d4d3 e2d3 c4d3 c1c2 d3c2 b1c2 e5e4 c2c3 b5b4 c3c4 e4e3 c4c5
+658,white,0,20,e1e2 d5d4 b1b2 c5c4 d1d2 d4d3 e2d3 c4d3 b2b3 e5e4 a1a2 b5b4 a2a3 b4a3 b3b4 a5b4 c1c2 a3a2 c2d3 e4d3
+659,black,1,18,e1e2 c5c4 e2e3 d5d4 e3e4 a5a4 b1b2 d4d3 a1a2 a4a3 d1d2 b5b4 b2b3 c4b3 a2b3 a3a2 c1c2 a2a1
+660,white,1,19,c1c2 c5c4 e1e2 e5e4 e2e3 b5b4 d1d2 c4c3 d2c3 b4c3 b1b2 c3b2 a1b2 a5a4 c2c3 a4a3 b2a3 d5d4 c3d4
+661,black,1,18,a1a2 d5d4 a2a3 a5a4 b1b2 e5e4 c1c2 b5b4 d1d2 b4a3 b2a3 d4d3 c2c3 c5c4 e1e2 d3e2 d2d3 e4d3
+662,white,0,16,e1e2 b5b4 c1c2 d5d4 a1a2 a5a4 d1d2 e5e4 d2d3 e4d3 e2d3 a4a3 b1b2 a3b2 a2a3 b2b1
+663,black,1,18,d1d2 b5b4 e1e2 e5e4 b1b2 c5c4 a1a2 d5d4 b2b3 c4c3 d2c3 d4c3 c1c2 e4e3 a2a3 b4a3 b3b4 a5b4
+664,white,1,19,e1e2 a5a4 a1a2 e5e4 d1d2 a4a3 b1b2 a3b2 c1b2 b5b4 d2d3 e4e3 a2a3 b4a3 b2a3 d5d4 a3a4 c5c4 a4a5
+665,black,0,15,d1d2 d5d4 a1a2 b5b4 d2d3 a5a4 c1c2 a4a3 e1e2 b4b3 c2b3 e5e4 d3e4 c5c4 e4e5
+666,white,0,18,b1b2 e5e4 a1a2 e4e3 d1d2 e3e2 d2d3 d5d4 c1c2 c5c4 b2b3 c4d3 c2d3 b5b4 a2a3 b4a3 b3b4 a5b4
+667,black,1,18,b1b2 e5e4 e1e2 d5d4 b2b3 a5a4 b3a4 b5a4 a1a2 a4a3 d1d2 d4d3 e2e3 c5c4 c1c2 d3c2 d2d3 c4d3
+668,white,0,16,c1c2 a5a4 b1b2 c5c4 a1a2 d5d4 e1e2 c4c3 b2b3 a4b3 a2b3 b5b4 d1d2 c3d2 e2e3 d2d1
+669,black,0,15,d1d2 b5b4 e1e2 d5d4 d2d3 a5a4 c1c2 b4b3 c2b3 a4b3 b1b2 e5e4 d3e4 d4d3 e4e5
+670,white,0,18,d1d2 e5e4 a1a2 c5c4 a2a3 b5b4 a3a4 b4b3 b1b2 d5d4 e1e2 e4e3 d2d3 c4d3 e2d3 e3e2 c1c2 e2e1
+671,black,1,14,a1a2 e5e4 e1e2 c5c4 c1c2 c4c3 e2e3 b5b4 a2a3 b4a3 b1b2 a3a2 b2c3 a2a1
+672,white,0,16,d1d2 b5b4 a1a2 e5e4 b1b2 a5a4 b2b3 a4a3 e1e2 c5c4 c1c2 c4b3 c2b3 d5d4 d2d3 e4e3
+673,black,0,21,e1e2 a5a4 a1a2 e5e4 d1d2 d5d4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 b1b2 c4c3 b2b3 a4b3 a2b3 c3c2 b3b4 d4d3 b4b5
+674,white,1,19,c1c2 d5d4 d1d2 e5e4 e1e2 e4e3 d2e3 d4e3 b1b2 a5a4 c2c3 b5b4 a1a2 b4b3 a2b3 a4a3 b2a3 c5c4 b3b4
+675,black,0,13,d1d2 e5e4 a1a2 b5b4 e1e2 a5a4 e2e3 d5d4 d2d3 e4d3 e3e4 b4b3 e4e5
+676,white,1,15,c1c2 d5d4 d1d2 b5b4 d2d3 a5a4 b1b2 a4a3 b2a3 b4a3 a1a2 e5e4 d3e4 d4d3 e4e5
+677,black,0,19,d1d2 c5c4 c1c2 e5e4 c2c3 b5b4 b1b2 b4b3 e1e2 a5a4 e2e3 a4a3 b2a3 b3b2 a1b2 d5d4 e3d4 e4e3 d2e3
+678,white,1,19,c1c2 c5c4 d1d2 e5e4 e1e2 b5b4 a1a2 c4c3 d2d3 e4d3 c2d3 d5d4 e2e3 c3c2 b1c2 b4b3 e3d4 b3c2 d4d5
+679,black,0,19,b1b2 c5c4 e1e2 b5b4 e2e3 e5e4 c1c2 b4b3 c2c3 a5a4 d1d2 a4a3 b2a3 b3b2 a1b2 d5d4 e3d4 e4e3 d4d5
+680,white,1,19,d1d2 e5e4 c1c2 b5b4 a1a2 c5c4 c2c3 b4c3 d2c3 a5a4 b1b2 e4e3 e1e2 a4a3 b2a3 d5d4 c3d4 c4c3 d4d5
+681,black,0,17,e1e2 a5a4 e2e3 d5d4 e3e4 a4a3 c1c2 c5c4 d1d2 c4c3 d2d3 b5b4 a1a2 b4b3 a2b3 a3a2 b1a2
+682,white,1,19,d1d2 b5b4 a1a2 e5e4 b1b2 a5a4 c1c2 a4a3 b2a3 b4a3 c2c3 d5d4 e1e2 d4d3 e2d3 e4e3 d2e3 c5c4 d3d4
+683,black,1,18,a1a2 e5e4 a2a3 e4e3 e1e2 b5b4 a3a4 c5c4 d1d2 d5d4 d2e3 d4e3 b1b2 b4b3 c1c2 b3c2 b2b3 c2c1
+684,white,1,17,e1e2 e5e4 d1d2 a5a4 b1b2 c5c4 e2e3 b5b4 c1c2 a4a3 b2a3 b4a3 a1a2 d5d4 e3d4 c4c3 d4d5
+685,black,1,18,c1c2 b5b4 e1e2 e5e4 b1b2 e4e3 b2b3 c5c4 b3c4 d5c4 c2c3 b4c3 a1a2 a5a4 a2a3 c3c2 d1c2 c4c3
+686,white,0,18,b1b2 c5c4 e1e2 a5a4 d1d2 b5b4 a1a2 b4b3 a2b3 a4b3 d2d3 c4d3 e2d3 d5d4 c1c2 b3c2 b2b3 c2c1
+687,black,0,17,e1e2 e5e4 b1b2 a5a4 a1a2 c5c4 d1d2 b5b4 a2a3 b4a3 b2a3 c4c3 d2c3 d5d4 c3d4 e4e3 d4d5
+688,white,0,18,b1b2 d5d4 e1e2 c5c4 a1a2 b5b4 b2b3 c4c3 d1d2 e5e4 d2c3 d4c3 a2a3 b4a3 b3b4 a5b4 c1c2 e4e3
+689,black,0,19,c1c2 e5e4 b1b2 a5a4 c2c3 e4e3 d1d2 e3d2 e1d2 d5d4 a1a2 d4c3 d2c3 c5c4 a2a3 b5b4 c3b4 c4c3 b4b5
+690,white,1,17,a1a2 e5e4 e1e2 a5a4 d1d2 a4a3 b1b2 b5b4 e2e3 c5c4 b2a3 b4a3 c1c2 d5d4 e3d4 c4c3 d4d5
+691,black,0,17,d1d2 c5c4 b1b2 e5e4 e1e2 a5a4 a1a2 b5b4 e2e3 a4a3 b2a3 b4a3 c1c2 c4c3 d2c3 d5d4 c3d4
+692,white,0,18,b1b2 e5e4 d1d2 d5d4 c1c2 d4d3 c2c3 c5c4 a1a2 b5b4 a2a3 b4a3 b2a3 a5a4 e1e2 d3e2 d2d3 e4d3
+693,black,0,17,b1b2 c5c4 a1a2 b5b4 b2b3 c4b3 a2b3 d5d4 e1e2 e5e4 d1d2 e4e3 d2d3 a5a4 b3a4 b4b3 a4a5
+694,white,0,18,a1a2 b5b4 c1c2 a5a4 d1d2 a4a3 e1e2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+695,black,0,17,e1e2 a5a4 a1a2 b5b4 e2e3 d5d4 e3e4 d4d3 b1b2 b4b3 a2a3 c5c4 d1d2 c4c3 d2c3 d3d2 c1d2
+696,white,1,15,d1d2 b5b4 c1c2 d5d4 d2d3 a5a4 a1a2 a4a3 e1e2 b4b3 c2b3 e5e4 d3e4 d4d3 e4e5
+697,black,1,18,b1b2 d5d4 e1e2 c5c4 d1d2 d4d3 e2d3 c4d3 a1a2 b5b4 a2a3 b4a3 b2a3 a5a4 c1c2 d3c2 d2d3 c2c1
+698,white,0,18,b1b2 d5d4 a1a2 c5c4 e1e2 a5a4 a2a3 c4c3 d1d2 c3d2 c1d2 e5e4 d2d3 e4e3 b2b3 a4b3 a3a4 b5a4
+699,black,1,20,d1d2 e5e4 a1a2 b5b4 e1e2 c5c4 e2e3 b4b3 a2b3 c4b3 c1c2 b3b2 d2d3 a5a4 d3d4 a4a3 c2c3 a3a2 b1a2 b2b1
+700,white,1,19,c1c2 c5c4 b1b2 a5a4 a1a2 d5d4 a2a3 c4c3 b2c3 d4c3 d1d2 c3d2 e1d2 e5e4 c2c3 e4e3 d2e3 b5b4 c3b4
+701,black,0,15,a1a2 a5a4 e1e2 c5c4 a2a3 d5d4 d1d2 d4d3 e2e3 e5e4 b1b2 c4c3 b2c3 b5b4 c3b4
+702,white,0,18,c1c2 d5d4 a1a2 a5a4 e1e2 e5e4 b1b2 e4e3 c2c3 d4c3 b2c3 a4a3 c3c4 b5c4 d1d2 e3d2 e2e3 d2d1
+703,black,0,17,d1d2 a5a4 a1a2 c5c4 a2a3 e5e4 e1e2 d5d4 b1b2 e4e3 d2e3 d4e3 c1c2 c4c3 b2c3 b5b4 c3b4
+704,white,1,15,b1b2 c5c4 e1e2 e5e4 e2e3 b5b4 a1a2 b4b3 a2a3 a5a4 d1d2 c4c3 d2c3 d5d4 c3d4
+705,black,0,17,c1c2 d5d4 e1e2 e5e4 a1a2 b5b4 d1d2 e4e3 d2d3 a5a4 b1b2 a4a3 b2b3 c5c4 b3c4 b4b3 c4c5
+706,white,0,14,c1c2 c5c4 a1a2 a5a4 e1e2 c4c3 e2e3 a4a3 e3e4 d5e4 d1d2 c3d2 c2c3 d2d1
+707,black,0,15,e1e2 a5a4 a1a2 d5d4 d1d2 b5b4 d2d3 a4a3 c1c2 b4b3 c2b3 e5e4 d3e4 d4d3 e4e5
+708,white,1,17,c1c2 c5c4 a1a2 e5e4 d1d2 b5b4 b1b2 d5d4 a2a3 b4a3 b2a3 e4e3 d2e3 d4d3 e3e4 c4c3 e4e5
+709,black,1,18,c1c2 c5c4 b1b2 d5d4 b2b3 e5e4 d1d2 a5a4 b3b4 d4d3 c2d3 e4d3 a1a2 a4a3 e1e2 d3e2 d2d3 c4d3
+710,white,1,17,a1a2 c5c4 e1e2 a5a4 a2a3 d5d4 b1b2 c4c3 b2c3 d4c3 e2e3 e5e4 c1c2 b5b4 a3b4 a4a3 b4b5
+711,black,0,17,c1c2 a5a4 e1e2 d5d4 b1b2 e5e4 a1a2 c5c4 c2c3 d4c3 b2c3 e4e3 a2a3 b5b4 a3b4 a4a3 b4b5
+712,white,0,18,d1d2 b5b4 c1c2 a5a4 a1a2 a4a3 e1e2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+713,black,0,19,b1b2 e5e4 e1e2 b5b4 a1a2 c5c4 e2e3 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 a5a4 c2c3 a4a3 b2a3 d5d4 c3d4
+714,white,0,18,b1b2 a5a4 c1c2 b5b4 d1d2 b4b3 c2c3 c5c4 e1e2 d5d4 e2e3 d4e3 d2e3 e5e4 a1a2 b3a2 b2b3 a2a1
+715,black,1,18,a1a2 e5e4 a2a3 e4e3 b1b2 d5d4 c1c2 b5b4 a3a4 b4b3 e1e2 c5c4 c2c3 d4c3 b2c3 b3b2 d1d2 b2b1
+716,white,0,18,a1a2 e5e4 a2a3 e4e3 d1d2 e3e2 c1c2 d5d4 d2d3 c5c4 b1b2 c4d3 c2d3 a5a4 b2b3 a4b3 a3a4 b5a4
+717,black,0,17,e1e2 b5b4 e2e3 e5e4 c1c2 a5a4 d1d2 b4b3 c2b3 a4b3 a1a2 b3b2 a2a3 c5c4 a3a4 c4c3 a4a5
+718,white,1,17,e1e2 e5e4 a1a2 a5a4 b1b2 e4e3 d1d2 d5d4 a2a3 c5c4 d2e3 d4e3 c1c2 b5b4 a3b4 c4c3 b4b5
+719,black,1,18,e1e2 c5c4 e2e3 d5d4 e3e4 d4d3 d1d2 a5a4 b1b2 b5b4 a1a2 a4a3 b2b3 c4b3 a2b3 a3a2 c1c2 a2a1
+720,white,0,18,c1c2 d5d4 d1d2 c5c4 e1e2 c4c3 d2d3 b5b4 b1b2 a5a4 b2c3 b4c3 e2e3 d4e3 d3d4 e5d4 a1a2 a4a3
+721,black,0,19,a1a2 c5c4 a2a3 d5d4 e1e2 a5a4 d1d2 d4d3 e2d3 c4d3 c1c2 d3c2 b1c2 e5e4 c2c3 e4e3 d2e3 b5b4 c3b4
+722,white,0,18,e1e2 a5a4 c1c2 a4a3 b1b2 a3a2 b2b3 b5b4 d1d2 c5c4 e2e3 c4b3 c2b3 e5e4 d2d3 e4d3 e3e4 d5e4
+723,black,0,15,a1a2 d5d4 d1d2 b5b4 d2d3 a5a4 e1e2 b4b3 a2a3 b3b2 c1b2 c5c4 d3c4 d4d3 c4c5
+724,white,0,18,d1d2 e5e4 c1c2 d5d4 b1b2 d4d3 c2d3 e4d3 a1a2 c5c4 b2b3 c4b3 a2b3 b5b4 e1e2 d3e2 d2d3 e2e1
+725,black,0,19,c1c2 c5c4 e1e2 a5a4 e2e3 a4a3 d1d2 b5b4 d2d3 c4d3 c2d3 e5e4 d3e4 d5e4 a1a2 b4b3 a2b3 a3a2 b1a2
+726,white,0,18,e1e2 b5b4 b1b2 e5e4 c1c2 e4e3 b2b3 c5c4 b3c4 d5c4 a1a2 c4c3 a2a3 b4a3 d1d2 c3d2 c2c3 d2d1
+727,black,0,15,a1a2 d5d4 d1d2 a5a4 e1e2 b5b4 d2d3 b4b3 a2a3 b3b2 c1b2 e5e4 d3e4 c5c4 e4e5
+728,white,1,21,e1e2 a5a4 c1c2 a4a3 a1a2 b5b4 e2e3 c5c4 d1d2 e5e4 c2c3 b4b3 a2b3 c4b3 d2d3 e4d3 c3c4 d5c4 e3e4 d3d2 e4e5
+729,black,1,18,a1a2 e5e4 a2a3 b5b4 a3a4 e4e3 c1c2 d5d4 e1e2 c5c4 b1b2 b4b3 c2c3 d4c3 b2c3 b3b2 d1d2 b2b1
+730,white,0,18,c1c2 e5e4 d1d2 a5a4 e1e2 a4a3 b1b2 a3a2 e2e3 d5d4 c2c3 d4e3 d2e3 c5c4 b2b3 c4b3 c3c4 b5c4
+731,black,0,19,a1a2 e5e4 e1e2 b5b4 b1b2 c5c4 e2e3 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 a5a4 c2c3 d5d4 c3d4 a4a3 d4d5
+732,white,1,17,a1a2 e5e4 e1e2 a5a4 b1b2 e4e3 d1d2 e3d2 c1d2 d5d4 e2e3 d4e3 d2e3 a4a3 e3e4 a3b2 e4e5
+733,black,0,11,c1c2 c5c4 d1d2 b5b4 c2c3 d5d4 d2d3 b4b3 d3c4 d4d3 c4c5
+734,white,0,16,d1d2 b5b4 a1a2 e5e4 e1e2 a5a4 b1b2 b4b3 a2b3 a4b3 e2e3 c5c4 c1c2 b3c2 b2b3 c2c1
+735,black,1,18,c1c2 e5e4 d1d2 b5b4 d2d3 e4e3 e1e2 a5a4 b1b2 a4a3 b2a3 b4a3 a1a2 d5d4 c2c3 d4c3 d3d4 c5d4
+736,white,0,14,d1d2 d5d4 e1e2 b5b4 b1b2 b4b3 e2e3 d4e3 d2e3 e5e4 a1a2 b3a2 c1c2 a2a1
+737,black,1,18,b1b2 c5c4 d1d2 b5b4 a1a2 b4b3 a2a3 e5e4 a3a4 d5d4 e1e2 e4e3 d2d3 c4d3 e2d3 e3e2 c1c2 e2e1
+738,white,1,19,e1e2 d5d4 c1c2 e5e4 d1d2 e4e3 d2e3 d4e3 c2c3 c5c4 a1a2 b5b4 b1b2 b4b3 a2b3 c4b3 c3c4 a5a4 c4c5
+739,black,0,17,e1e2 e5e4 b1b2 c5c4 a1a2 a5a4 e2e3 b5b4 d1d2 a4a3 b2a3 b4a3 c1c2 d5d4 e3d4 e4e3 d4d5
+740,white,1,21,c1c2 a5a4 e1e2 a4a3 d1d2 e5e4 b1b2 a3a2 d2d3 e4d3 e2d3 d5d4 c2c3 d4c3 b2c3 b5b4 d3d4 c5d4 c3d4 b4b3 d4d5
+741,black,1,16,d1d2 b5b4 b1b2 d5d4 b2b3 d4d3 a1a2 e5e4 a2a3 b4a3 b3b4 a5b4 e1e2 d3e2 c1c2 e2e1
+742,white,1,17,c1c2 c5c4 d1d2 e5e4 a1a2 a5a4 e1e2 b5b4 c2c3 b4b3 a2a3 e4e3 d2e3 b3b2 e3e4 d5d4 e4e5
+743,black,0,17,d1d2 d5d4 a1a2 e5e4 a2a3 b5b4 a3a4 b4b3 e1e2 d4d3 e2e3 c5c4 b1b2 c4c3 d2c3 d3d2 c1d2
+744,white,0,20,e1e2 e5e4 b1b2 b5b4 a1a2 e4e3 d1d2 e3d2 c1d2 c5c4 b2b3 c4c3 d2c3 b4c3 b3b4 a5b4 a2a3 c3c2 e2e3 c2c1
+745,black,0,13,b1b2 b5b4 e1e2 d5d4 b2b3 e5e4 d1d2 d4d3 e2e3 c5c4 b3c4 a5a4 c4c5
+746,white,1,17,a1a2 e5e4 a2a3 e4e3 c1c2 d5d4 b1b2 a5a4 d1d2 c5c4 d2e3 d4e3 e1e2 b5b4 a3b4 a4a3 b4b5
+747,black,1,20,d1d2 e5e4 e1e2 c5c4 a1a2 a5a4 c1c2 b5b4 c2c3 b4b3 a2b3 c4b3 b1b2 a4a3 c3c4 d5c4 e2e3 a3a2 d2d3 a2a1
+748,white,1,17,a1a2 d5d4 b1b2 e5e4 a2a3 a5a4 c1c2 e4e3 d1d2 c5c4 d2e3 d4e3 e1e2 b5b4 a3b4 a4a3 b4b5
+749,black,0,15,a1a2 b5b4 e1e2 e5e4 b1b2 d5d4 b2b3 e4e3 c1c2 d4d3 c2d3 a5a4 b3a4 b4b3 a4a5
+750,white,0,18,e1e2 a5a4 d1d2 a4a3 b1b2 a3a2 c1c2 d5d4 c2c3 d4c3 d2c3 c5c4 e2e3 e5e4 b2b3 c4b3 c3c4 b5c4
+751,black,0,15,d1d2 b5b4 e1e2 d5d4 d2d3 a5a4 a1a2 a4a3 c1c2 b4b3 c2b3 e5e4 d3e4 d4d3 e4e5
+752,white,0,16,c1c2 e5e4 a1a2 e4e3 a2a3 d5d4 b1b2 c5c4 b2b3 c4b3 c2b3 d4d3 b3b4 a5a4 e1e2 d3d2
+753,black,0,17,c1c2 a5a4 a1a2 c5c4 e1e2 e5e4 b1b2 d5d4 c2c3 d4c3 b2c3 a4a3 e2e3 b5b4 c3b4 c4c3 b4b5
+754,white,1,21,e1e2 e5e4 a1a2 a5a4 c1c2 e4e3 a2a3 d5d4 b1b2 c5c4 c2c3 d4d3 e2d3 c4d3 b2b3 a4b3 c3c4 b5c4 a3a4 b3b2 a4a5
+755,black,1,20,c1c2 d5d4 a1a2 c5c4 a2a3 a5a4 d1d2 d4d3 c2d3 c4d3 b1b2 e5e4 b2b3 a4b3 a3a4 b5a4 e1e2 d3e2 d2d3 e4d3
+756,white,0,18,e1e2 d5d4 d1d2 a5a4 c1c2 a4a3 b1b2 a3a2 c2c3 d4c3 d2c3 c5c4 b2b3 c4b3 c3c4 b5c4 e2e3 e5e4
+757,black,0,17,e1e2 a5a4 e2e3 b5b4 c1c2 d5d4 e3e4 a4a3 d1d2 b4b3 c2b3 a3a2 b1a2 c5c4 b3b4 d4d3 b4b5
+758,white,0,14,b1b2 b5b4 e1e2 e5e4 d1d2 b4b3 e2e3 c5c4 d2d3 c4d3 a1a2 b3a2 b2b3 a2a1
+759,black,0,19,e1e2 e5e4 a1a2 b5b4 b1b2 c5c4 e2e3 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 a5a4 c2c3 a4a3 b2a3 d5d4 c3d4
+760,white,1,15,d1d2 b5b4 a1a2 e5e4 e1e2 d5d4 b1b2 d4d3 e2d3 e4d3 b2b3 a5a4 b3a4 b4b3 a4a5
+761,black,0,17,e1e2 a5a4 e2e3 e5e4 c1c2 c5c4 b1b2 b5b4 d1d2 a4a3 b2a3 b4a3 a1a2 d5d4 e3d4 e4e3 d4d5
+762,white,1,15,d1d2 c5c4 b1b2 e5e4 e1e2 b5b4 a1a2 b4b3 a2a3 a5a4 e2e3 d5d4 e3d4 c4c3 d4d5
+763,black,1,16,b1b2 a5a4 d1d2 d5d4 a1a2 d4d3 a2a3 e5e4 b2b3 a4b3 a3a4 b5a4 e1e2 d3e2 d2d3 e2e1
+764,white,0,18,a1a2 a5a4 c1c2 a4a3 d1d2 b5b4 e1e2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+765,black,1,18,a1a2 d5d4 a2a3 c5c4 c1c2 b5b4 a3a4 b4b3 c2b3 c4b3 b1b2 d4d3 d1d2 e5e4 e1e2 d3e2 d2d3 e2e1
+766,white,0,14,a1a2 b5b4 e1e2 e5e4 b1b2 e4e3 d1d2 d5d4 b2b3 d4d3 a2a3 d3e2 a3a4 e2e1
+767,black,1,18,a1a2 e5e4 a2a3 a5a4 c1c2 b5b4 a3b4 c5b4 e1e2 e4e3 b1b2 d5d4 b2b3 a4a3 c2c3 d4c3 d1d2 c3d2
+768,white,0,14,a1a2 b5b4 b1b2 d5d4 d1d2 d4d3 a2a3 b4a3 b2a3 a5a4 c1c2 d3c2 d2d3 c2c1
+769,black,0,19,a1a2 e5e4 e1e2 c5c4 b1b2 b5b4 e2e3 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 a5a4 c2c3 a4a3 b2a3 d5d4 c3d4
+770,white,0,20,c1c2 b5b4 d1d2 c5c4 b1b2 b4b3 c2b3 c4b3 d2d3 d5d4 e1e2 a5a4 e2e3 d4e3 d3d4 e5d4 a1a2 b3a2 b2b3 a4b3
+771,black,0,17,b1b2 e5e4 e1e2 c5c4 a1a2 d5d4 a2a3 d4d3 e2e3 b5b4 a3a4 b4b3 d1d2 c4c3 d2c3 d3d2 c1d2
+772,white,0,18,b1b2 d5d4 c1c2 e5e4 d1d2 d4d3 c2c3 c5c4 a1a2 b5b4 a2a3 b4a3 b2a3 a5a4 e1e2 d3e2 d2d3 e4d3
+773,black,0,17,b1b2 e5e4 e1e2 c5c4 a1a2 a5a4 a2a3 e4e3 d1d2 d5d4 d2e3 d4e3 c1c2 c4c3 b2c3 b5b4 c3b4
+774,white,1,19,a1a2 a5a4 b1b2 b5b4 c1c2 a4a3 b2a3 b4a3 c2c3 c5c4 e1e2 d5d4 d1d2 d4d3 e2d3 c4d3 c3c4 e5e4 c4c5
+775,black,0,17,d1d2 a5a4 a1a2 b5b4 d2d3 c5c4 d3c4 d5c4 c1c2 e5e4 b1b2 a4a3 b2a3 e4e3 a3b4 c4c3 b4b5
+776,white,1,19,c1c2 e5e4 d1d2 d5d4 e1e2 e4e3 d2e3 d4e3 b1b2 a5a4 c2c3 b5b4 a1a2 b4b3 a2b3 a4a3 b2a3 c5c4 b3c4
+777,black,0,19,d1d2 c5c4 a1a2 a5a4 e1e2 b5b4 e2e3 b4b3 a2b3 c4b3 c1c2 e5e4 c2b3 a4b3 b1b2 d5d4 e3d4 e4e3 d2e3
+778,white,0,18,d1d2 e5e4 b1b2 d5d4 e1e2 d4d3 e2d3 e4d3 a1a2 c5c4 b2b3 c4b3 a2b3 b5b4 c1c2 d3c2 d2d3 c2c1
+779,black,0,15,e1e2 b5b4 b1b2 d5d4 b2b3 e5e4 a1a2 d4d3 e2e3 d3d2 c1d2 c5c4 b3c4 b4b3 c4c5
+780,white,0,18,b1b2 e5e4 c1c2 e4e3 e1e2 d5d4 a1a2 a5a4 c2c3 d4c3 b2c3 a4a3 c3c4 b5c4 d1d2 e3d2 e2e3 d2d1
+781,black,0,17,a1a2 e5e4 e1e2 a5a4 b1b2 c5c4 a2a3 e4e3 d1d2 d5d4 d2e3 d4e3 c1c2 c4c3 b2c3 b5b4 c3b4
+782,white,1,17,c1c2 e5e4 a1a2 e4e3 b1b2 c5c4 a2a3 d5d4 b2b3 a5a4 b3b4 c4c3 e1e2 d4d3 c2d3 c3c2 d1c2
+783,black,1,22,c1c2 a5a4 d1d2 e5e4 c2c3 d5d4 b1b2 d4c3 b2c3 b5b4 c3c4 b4b3 e1e2 a4a3 d2d3 e4d3 e2d3 b3b2 a1b2 a3a2 d3d4 a2a1
+784,white,1,17,d1d2 c5c4 e1e2 a5a4 e2e3 a4a3 c1c2 b5b4 d2d3 e5e4 d3d4 c4c3 a1a2 b4b3 a2b3 a3a2 b1a2
+785,black,1,18,b1b2 b5b4 e1e2 c5c4 e2e3 d5d4 e3e4 d4d3 a1a2 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 d3c2 b2b3 c2c1
+786,white,0,18,b1b2 c5c4 a1a2 b5b4 d1d2 b4b3 a2a3 a5a4 e1e2 d5d4 e2e3 d4e3 d2e3 e5e4 c1c2 b3c2 b2b3 c4b3
+787,black,0,17,c1c2 b5b4 a1a2 e5e4 d1d2 d5d4 d2d3 e4e3 e1e2 a5a4 b1b2 a4a3 b2b3 c5c4 d3c4 d4d3 c4c5
+788,white,1,17,e1e2 d5d4 a1a2 a5a4 d1d2 a4a3 b1b2 b5b4 b2b3 e5e4 d2d3 e4e3 c1c2 c5c4 d3c4 d4d3 c2d3
+789,black,1,16,a1a2 b5b4 e1e2 d5d4 c1c2 a5a4 b1b2 c5c4 a2a3 b4b3 c2b3 c4b3 e2e3 d4d3 e3e4 d3d2
+790,white,0,18,b1b2 e5e4 e1e2 b5b4 c1c2 e4e3 b2b3 c5c4 b3c4 d5c4 a1a2 c4c3 a2a3 b4a3 d1d2 a3a2 d2d3 a2a1
+791,black,0,17,b1b2 a5a4 d1d2 c5c4 a1a2 e5e4 a2a3 d5d4 e1e2 e4e3 d2e3 d4e3 c1c2 b5b4 a3b4 c4c3 b4b5
+792,white,1,17,e1e2 e5e4 c1c2 e4e3 b1b2 c5c4 c2c3 b5b4 a1a2 b4c3 b2c3 a5a4 a2a3 d5d4 c3d4 c4c3 d4d5
+793,black,1,16,d1d2 a5a4 a1a2 d5d4 b1b2 d4d3 a2a3 e5e4 b2b3 a4b3 a3a4 b5a4 e1e2 d3e2 c1c2 e2e1
+794,white,0,14,a1a2 b5b4 c1c2 c5c4 e1e2 c4c3 e2e3 e5e4 a2a3 b4a3 b1b2 c3b2 d1d2 b2b1
+795,black,0,21,d1d2 b5b4 c1c2 c5c4 c2c3 b4b3 a1a2 b3b2 a2a3 a5a4 e1e2 d5d4 c3d4 e5d4 e2e3 d4e3 d2e3 c4c3 e3e4 c3c2 e4e5
+796,white,0,18,c1c2 d5d4 a1a2 e5e4 e1e2 a5a4 b1b2 e4e3 c2c3 d4c3 b2c3 a4a3 c3c4 b5c4 d1d2 e3d2 e2e3 d2d1
+797,black,0,13,b1b2 b5b4 e1e2 d5d4 b2b3 e5e4 d1d2 e4e3 d2d3 a5a4 b3a4 c5c4 a4a5
+798,white,0,18,a1a2 a5a4 b1b2 c5c4 d1d2 b5b4 e1e2 b4b3 a2b3 a4b3 d2d3 c4d3 e2d3 d5d4 c1c2 b3c2 b2b3 c2c1
+799,black,1,18,a1a2 d5d4 d1d2 e5e4 a2a3 a5a4 e1e2 b5b4 b1b2 b4a3 b2a3 d4d3 e2d3 e4d3 c1c2 d3c2 d2d3 c2c1
+800,white,0,16,b1b2 b5b4 d1d2 b4b3 e1e2 c5c4 d2d3 a5a4 d3c4 d5c4 e2e3 e5e4 c1c2 b3c2 a1a2 c2c1
+801,black,1,18,c1c2 a5a4 d1d2 c5c4 c2c3 a4a3 b1b2 a3a2 e1e2 d5d4 e2e3 d4c3 d2c3 e5e4 b2b3 c4b3 c3c4 b5c4
+802,white,0,16,b1b2 b5b4 c1c2 a5a4 e1e2 a4a3 b2a3 b4a3 a1a2 d5d4 c2c3 d4c3 d1d2 c3d2 e2e3 e5e4
+803,black,0,17,e1e2 c5c4 e2e3 a5a4 b1b2 e5e4 c1c2 b5b4 d1d2 a4a3 b2a3 b4a3 a1a2 c4c3 d2c3 d5d4 c3d4
+804,white,1,21,c1c2 e5e4 a1a2 e4e3 e1e2 a5a4 a2a3 d5d4 b1b2 c5c4 c2c3 d4d3 e2d3 c4d3 b2b3 a4b3 c3c4 b5c4 a3a4 c4c3 a4a5
+805,black,1,18,d1d2 a5a4 a1a2 b5b4 d2d3 e5e4 e1e2 e4e3 b1b2 a4a3 b2a3 b4a3 c1c2 d5d4 c2c3 d4c3 d3d4 c5d4
+806,white,0,18,b1b2 e5e4 c1c2 e4e3 d1d2 e3e2 a1a2 a5a4 b2b3 a4b3 c2b3 b5b4 d2d3 d5d4 a2a3 b4a3 b3b4 c5b4
+807,black,1,20,e1e2 c5c4 e2e3 d5d4 e3e4 b5b4 d1d2 a5a4 c1c2 c4c3 d2d3 b4b3 c2b3 a4b3 a1a2 c3c2 b1c2 b3c2 a2a3 c2c1
+808,white,1,17,d1d2 d5d4 c1c2 e5e4 d2d3 e4e3 b1b2 e3e2 c2c3 a5a4 a1a2 a4a3 c3d4 c5d4 b2a3 b5b4 a3b4
+809,black,1,18,d1d2 c5c4 e1e2 a5a4 a1a2 b5b4 e2e3 d5d4 e3e4 c4c3 d2c3 d4c3 c1c2 a4a3 b1b2 c3b2 c2c3 b4c3
+810,white,0,20,d1d2 c5c4 c1c2 b5b4 b1b2 b4b3 c2b3 c4b3 e1e2 a5a4 d2d3 d5d4 e2e3 d4e3 d3d4 e5d4 a1a2 b3a2 b2b3 a2a1
+811,black,1,18,e1e2 c5c4 e2e3 b5b4 b1b2 d5d4 e3e4 d4d3 a1a2 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 d3d2 b2b3 d2d1
+812,white,1,15,b1b2 e5e4 e1e2 b5b4 a1a2 e4e3 d1d2 d5d4 d2e3 d4e3 b2b3 a5a4 b3a4 b4b3 a4a5
+813,black,0,17,c1c2 e5e4 e1e2 e4e3 b1b2 c5c4 c2c3 b5b4 a1a2 b4c3 b2c3 a5a4 a2a3 d5d4 c3d4 c4c3 d4d5
+814,white,0,16,a1a2 a5a4 b1b2 e5e4 d1d2 b5b4 b2b3 a4a3 c1c2 c5c4 e1e2 c4b3 d2d3 b3c2 e2e3 c2c1
+815,black,1,20,b1b2 d5d4 c1c2 e5e4 b2b3 a5a4 d1d2 a4b3 c2b3 e4e3 d2e3 d4e3 e1e2 c5c4 b3b4 c4c3 a1a2 c3c2 a2a3 c2c1
+816,white,0,18,e1e2 a5a4 c1c2 a4a3 a1a2 b5b4 d1d2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+817,black,0,15,a1a2 a5a4 e1e2 d5d4 d1d2 b5b4 d2d3 a4a3 c1c2 b4b3 c2b3 c5c4 b3b4 c4c3 b4b5
+818,white,1,17,a1a2 a5a4 e1e2 e5e4 d1d2 a4a3 b1b2 a3b2 c1b2 b5b4 a2a3 b4a3 b2a3 d5d4 a3a4 c5c4 a4a5
+819,black,0,19,a1a2 d5d4 d1d2 a5a4 e1e2 c5c4 a2a3 d4d3 e2d3 c4d3 c1c2 d3c2 b1c2 e5e4 c2c3 b5b4 c3b4 e4e3 b4b5
+820,white,0,18,c1c2 b5b4 d1d2 c5c4 b1b2 b4b3 c2b3 c4b3 e1e2 d5d4 e2e3 d4e3 d2e3 e5e4 a1a2 b3a2 b2b3 a2a1
+821,black,0,17,a1a2 e5e4 a2a3 a5a4 c1c2 d5d4 b1b2 d4d3 c2d3 e4d3 e1e2 d3d2 e2e3 b5b4 e3e4 b4b3 e4e5
+822,white,1,17,e1e2 e5e4 a1a2 a5a4 b1b2 e4e3 d1d2 d5d4 a2a3 c5c4 d2e3 d4e3 c1c2 c4c3 b2c3 b5b4 c3b4
+823,black,1,18,a1a2 c5c4 a2a3 d5d4 b1b2 b5b4 a3a4 e5e4 e1e2 d4d3 e2d3 e4d3 d1d2 b4b3 c1c2 d3c2 d2d3 c2c1
+824,white,1,21,e1e2 b5b4 c1c2 a5a4 a1a2 a4a3 e2e3 e5e4 d1d2 c5c4 c2c3 b4b3 a2b3 c4b3 d2d3 e4d3 e3e4 d5e4 c3c4 a3a2 c4c5
+825,black,0,17,e1e2 d5d4 a1a2 b5b4 c1c2 e5e4 d1d2 e4e3 d2d3 a5a4 b1b2 a4a3 b2b3 c5c4 d3c4 d4d3 c2d3
+826,white,0,18,d1d2 c5c4 c1c2 b5b4 a1a2 c4c3 d2c3 b4c3 a2a3 a5a4 e1e2 d5d4 e2e3 d4e3 b1b2 e3e2 b2b3 e2e1
+827,black,0,17,c1c2 e5e4 a1a2 a5a4 e1e2 c5c4 a2a3 d5d4 d1d2 e4e3 d2e3 d4e3 c2c3 b5b4 a3b4 a4a3 b4b5
+828,white,0,18,c1c2 b5b4 a1a2 e5e4 b1b2 e4e3 d1d2 e3e2 b2b3 c5c4 d2d3 c4d3 c2d3 d5d4 a2a3 b4a3 b3b4 a5b4
+829,black,1,18,c1c2 b5b4 e1e2 a5a4 e2e3 c5c4 b1b2 c4c3 b2c3 b4c3 a1a2 a4a3 e3e4 d5e4 d1d2 c3d2 c2c3 d2d1
+830,white,0,16,b1b2 a5a4 e1e2 d5d4 a1a2 e5e4 d1d2 d4d3 e2d3 e4d3 a2a3 c5c4 b2b3 c4b3 c1c2 b3c2
+831,black,1,18,d1d2 a5a4 a1a2 d5d4 b1b2 e5e4 c1c2 d4d3 c2d3 e4d3 a2a3 c5c4 b2b3 c4b3 e1e2 b3b2 e2d3 b2b1
+832,white,0,18,d1d2 b5b4 a1a2 c5c4 e1e2 e5e4 c1c2 c4c3 d2c3 b4c3 a2a3 e4e3 a3a4 d5d4 b1b2 c3b2 c2c3 b2b1
+833,black,0,17,e1e2 c5c4 e2e3 b5b4 d1d2 a5a4 c1c2 a4a3 d2d3 e5e4 d3d4 c4c3 a1a2 b4b3 a2b3 a3a2 b1a2
+834,white,1,17,a1a2 a5a4 e1e2 e5e4 d1d2 a4a3 b1b2 a3b2 c1b2 b5b4 a2a3 b4a3 b2a3 c5c4 a3a4 e4e3 a4a5
+835,black,1,20,d1d2 b5b4 e1e2 c5c4 e2e3 a5a4 c1c2 c4c3 d2d3 e5e4 d3d4 b4b3 c2b3 a4b3 a1a2 b3a2 b1a2 c3c2 a2a3 c2c1
+836,white,1,17,a1a2 e5e4 b1b2 e4e3 d1d2 e3e2 d2d3 a5a4 b2b3 d5d4 b3a4 b5a4 a2a3 c5c4 d3c4 d4d3 c4c5
+837,black,1,16,c1c2 c5c4 e1e2 a5a4 e2e3 a4a3 d1d2 b5b4 d2d3 c4d3 c2d3 b4b3 b1b2 a3a2 e3e4 d5d4
+838,white,0,18,d1d2 c5c4 c1c2 a5a4 a1a2 a4a3 d2d3 c4c3 e1e2 d5d4 e2e3 d4e3 d3d4 e5d4 b1b2 b5b4 b2c3 b4c3
+839,black,0,19,d1d2 a5a4 a1a2 c5c4 e1e2 d5d4 a2a3 d4d3 e2d3 c4d3 c1c2 d3c2 b1c2 e5e4 c2c3 e4e3 d2e3 b5b4 c3b4
+840,white,0,20,d1d2 b5b4 c1c2 a5a4 e1e2 a4a3 a1a2 c5c4 d2d3 c4d3 c2d3 d5d4 e2e3 d4e3 d3d4 e5d4 b1b2 a3b2 a2a3 b4a3
+841,black,0,19,d1d2 e5e4 c1c2 c5c4 c2c3 b5b4 e1e2 b4c3 d2c3 a5a4 b1b2 e4e3 a1a2 a4a3 b2a3 d5d4 c3d4 c4c3 d4d5
+842,white,1,17,d1d2 d5d4 c1c2 e5e4 d2d3 e4e3 e1e2 b5b4 a1a2 a5a4 b1b2 b4b3 c2b3 a4b3 a2b3 c5c4 b3c4
+843,black,0,19,b1b2 d5d4 c1c2 c5c4 b2b3 c4b3 c2b3 e5e4 a1a2 d4d3 e1e2 b5b4 e2d3 e4d3 d1d2 a5a4 b3a4 b4b3 a4a5
+844,white,0,14,e1e2 b5b4 b1b2 e5e4 a1a2 e4e3 d1d2 d5d4 b2b3 d4d3 a2a3 d3e2 d2d3 e2e1
+845,black,0,15,e1e2 d5d4 a1a2 b5b4 d1d2 a5a4 d2d3 b4b3 a2a3 b3b2 c1b2 e5e4 d3e4 d4d3 e4e5
+846,white,1,21,c1c2 d5d4 a1a2 e5e4 a2a3 e4e3 e1e2 c5c4 b1b2 a5a4 c2c3 d4d3 e2d3 c4d3 b2b3 a4b3 a3a4 b5a4 c3c4 d3d2 c4c5
+847,black,0,17,a1a2 c5c4 a2a3 a5a4 e1e2 d5d4 b1b2 c4c3 b2c3 d4c3 e2e3 e5e4 c1c2 b5b4 a3b4 a4a3 b4b5
+848,white,1,17,c1c2 c5c4 d1d2 e5e4 a1a2 b5b4 c2c3 b4c3 d2c3 e4e3 a2a3 e3e2 a3a4 d5d4 c3d4 c4c3 d4d5
+849,black,1,18,a1a2 c5c4 a2a3 b5b4 a3a4 b4b3 b1b2 d5d4 e1e2 c4c3 b2c3 d4c3 d1d2 b3b2 c1b2 c3b2 e2e3 b2b1
+850,white,1,17,b1b2 c5c4 e1e2 e5e4 c1c2 e4e3 c2c3 b5b4 a1a2 b4c3 b2c3 a5a4 a2a3 d5d4 c3d4 c4c3 d4d5
+851,black,1,20,d1d2 c5c4 b1b2 d5d4 c1c2 b5b4 b2b3 c4b3 c2b3 d4d3 a1a2 e5e4 a2a3 b4a3 b3b4 a5b4 e1e2 b4b3 e2d3 e4d3
+852,white,1,19,d1d2 b5b4 a1a2 c5c4 e1e2 e5e4 c1c2 c4c3 d2d3 e4d3 c2d3 d5d4 e2e3 c3c2 b1c2 a5a4 e3d4 b4b3 d4d5
+853,black,0,17,d1d2 a5a4 a1a2 e5e4 e1e2 c5c4 a2a3 d5d4 c1c2 e4e3 d2e3 d4e3 c2c3 b5b4 a3b4 a4a3 b4b5
+854,white,1,17,c1c2 c5c4 d1d2 b5b4 e1e2 c4c3 d2c3 b4c3 b1b2 d5d4 b2c3 d4c3 a1a2 e5e4 a2a3 e4e3 a3a4
+855,black,0,17,b1b2 d5d4 a1a2 e5e4 a2a3 a5a4 c1c2 d4d3 c2d3 e4d3 e1e2 d3d2 e2e3 c5c4 e3e4 b5b4 e4e5
+856,white,1,17,c1c2 c5c4 b1b2 e5e4 a1a2 e4e3 a2a3 d5d4 b2b3 a5a4 b3b4 c4c3 e1e2 d4d3 c2d3 c3c2 d1c2
+857,black,0,15,a1a2 b5b4 b1b2 e5e4 e1e2 d5d4 b2b3 e4e3 c1c2 d4d3 c2d3 a5a4 b3a4 b4b3 a4a5
+858,white,0,18,a1a2 d5d4 a2a3 c5c4 b1b2 b5b4 a3a4 e5e4 c1c2 c4c3 b2c3 b4c3 d1d2 d4d3 e1e2 d3c2 d2c3 c2c1
+859,black,0,15,d1d2 d5d4 a1a2 a5a4 e1e2 b5b4 d2d3 b4b3 a2a3 b3b2 c1b2 c5c4 d3c4 e5e4 c4c5
+860,white,0,16,d1d2 e5e4 b1b2 a5a4 e1e2 b5b4 a1a2 b4b3 a2b3 a4b3 e2e3 c5c4 d2d3 c4d3 c1c2 d3c2
+861,black,0,17,b1b2 e5e4 e1e2 c5c4 a1a2 a5a4 a2a3 e4e3 d1d2 d5d4 d2e3 d4e3 c1c2 b5b4 a3b4 c4c3 b4b5
+862,white,0,14,e1e2 c5c4 c1c2 b5b4 a1a2 c4c3 e2e3 e5e4 a2a3 b4a3 d1d2 c3d2 b1b2 d2d1
+863,black,1,18,a1a2 e5e4 a2a3 c5c4 d1d2 b5b4 a3a4 b4b3 e1e2 d5d4 b1b2 e4e3 d2d3 c4d3 e2d3 e3e2 c1c2 e2e1
+864,white,0,18,a1a2 d5d4 a2a3 a5a4 c1c2 e5e4 d1d2 d4d3 c2d3 e4d3 b1b2 c5c4 b2b3 c4b3 e1e2 b3b2 e2d3 b2b1
+865,black,0,19,b1b2 c5c4 a1a2 b5b4 b2b3 e5e4 d1d2 c4b3 a2b3 d5d4 c1c2 e4e3 d2e3 d4e3 e1e2 a5a4 b3a4 b4b3 c2b3
+866,white,0,20,e1e2 e5e4 c1c2 e4e3 b1b2 c5c4 b2b3 c4b3 c2b3 d5d4 a1a2 b5b4 a2a3 b4a3 b3b4 a5b4 d1d2 e3d2 e2e3 d4e3
+867,black,1,18,a1a2 d5d4 a2a3 b5b4 a3a4 e5e4 d1d2 b4b3 e1e2 d4d3 e2d3 e4d3 c1c2 d3c2 b1c2 b3b2 d2d3 b2b1
+868,white,1,19,c1c2 b5b4 a1a2 e5e4 d1d2 d5d4 b1b2 e4e3 b2b3 d4d3 c2d3 e3e2 d3d4 c5d4 d2d3 a5a4 b3a4 b4b3 a4a5
+869,black,0,15,c1c2 c5c4 a1a2 e5e4 a2a3 a5a4 b1b2 e4e3 c2c3 e3e2 d1e2 b5b4 a3b4 d5d4 b4b5
+870,white,0,18,d1d2 a5a4 c1c2 a4a3 e1e2 b5b4 a1a2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+871,black,0,17,d1d2 c5c4 a1a2 a5a4 e1e2 e5e4 c1c2 b5b4 c2c3 b4c3 d2c3 e4e3 a2a3 d5d4 c3d4 c4c3 d4d5
+872,white,0,18,b1b2 c5c4 e1e2 b5b4 a1a2 b4b3 a2b3 c4b3 c1c2 a5a4 c2c3 a4a3 c3c4 d5c4 d1d2 a3a2 e2e3 a2a1
+873,black,0,19,d1d2 d5d4 a1a2 e5e4 a2a3 c5c4 e1e2 b5b4 a3a4 c4c3 d2c3 b4c3 b1b2 c3c2 b2b3 d4d3 b3b4 a5b4 a4a5
+874,white,1,17,b1b2 d5d4 a1a2 e5e4 c1c2 e4e3 a2a3 a5a4 d1d2 c5c4 d2e3 d4e3 e1e2 c4c3 b2c3 b5b4 c3b4
+875,black,1,16,d1d2 a5a4 a1a2 b5b4 d2d3 c5c4 c1c2 e5e4 d3d4 c4c3 e1e2 e4e3 b1b2 c3b2 a2a3 b2b1
+876,white,1,17,e1e2 a5a4 a1a2 e5e4 b1b2 e4e3 d1d2 d5d4 a2a3 c5c4 d2e3 d4e3 c1c2 c4c3 b2c3 b5b4 c3b4
+877,black,1,18,c1c2 e5e4 a1a2 e4e3 a2a3 b5b4 a3a4 d5d4 e1e2 c5c4 b1b2 b4b3 c2c3 d4c3 b2c3 b3b2 d1d2 b2b1
+878,white,0,18,d1d2 c5c4 c1c2 b5b4 a1a2 c4c3 d2c3 b4c3 a2a3 a5a4 e1e2 d5d4 e2e3 d4e3 b1b2 c3b2 c2c3 b2b1
+879,black,0,15,c1c2 e5e4 b1b2 d5d4 b2b3 e4e3 d1d2 b5b4 d2e3 d4e3 e1e2 c5c4 b3c4 a5a4 c4c5
+880,white,0,18,e1e2 d5d4 a1a2 a5a4 b1b2 c5c4 d1d2 d4d3 e2d3 c4d3 b2b3 a4b3 a2b3 b5b4 c1c2 d3c2 d2d3 c2c1
+881,black,0,19,c1c2 e5e4 d1d2 a5a4 c2c3 a4a3 b1b2 a3b2 a1b2 b5b4 e1e2 b4c3 b2c3 c5c4 e2e3 d5d4 c3d4 c4c3 d2c3
+882,white,0,18,a1a2 e5e4 b1b2 e4e3 a2a3 a5a4 d1d2 e3e2 c1c2 b5b4 d2d3 b4a3 b2a3 d5d4 c2c3 d4c3 d3d4 c5d4
+883,black,1,16,d1d2 a5a4 a1a2 d5d4 b1b2 d4d3 a2a3 c5c4 b2b3 a4b3 a3a4 b5a4 e1e2 d3e2 c1c2 e2e1
+884,white,0,18,e1e2 a5a4 c1c2 a4a3 a1a2 d5d4 d1d2 c5c4 e2e3 d4e3 d2e3 b5b4 e3e4 c4c3 b1b2 a3b2 a2a3 b4a3
+885,black,0,15,c1c2 d5d4 e1e2 e5e4 b1b2 b5b4 b2b3 e4e3 a1a2 d4d3 c2d3 c5c4 b3c4 b4b3 c4c5
+886,white,0,14,b1b2 e5e4 e1e2 b5b4 d1d2 b4b3 e2e3 c5c4 d2d3 c4d3 c1c2 d3d2 c2b3 d2d1
+887,black,0,17,a1a2 b5b4 d1d2 e5e4 e1e2 d5d4 d2d3 e4d3 e2d3 a5a4 b1b2 a4a3 b2b3 c5c4 d3c4 d4d3 c4c5
+888,white,0,16,d1d2 d5d4 e1e2 a5a4 b1b2 e5e4 d2d3 e4e3 a1a2 c5c4 c1c2 c4d3 c2d3 b5b4 b2b3 a4a3
+889,black,1,16,d1d2 b5b4 b1b2 d5d4 b2b3 d4d3 a1a2 e5e4 a2a3 b4a3 b3b4 a5b4 c1c2 d3c2 e1e2 c2c1
+890,white,0,14,e1e2 b5b4 e2e3 e5e4 b1b2 d5d4 d1d2 d4e3 d2e3 b4b3 c1c2 b3c2 b2b3 c2c1
+891,black,1,18,b1b2 a5a4 c1c2 d5d4 b2b3 e5e4 d1d2 a4a3 a1a2 e4e3 d2e3 d4e3 e1e2 b5b4 c2c3 b4c3 b3b4 c5b4
+892,white,1,19,b1b2 d5d4 a1a2 a5a4 c1c2 e5e4 d1d2 d4d3 c2c3 c5c4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 c3b4 c4c3 b4b5
+893,black,0,17,e1e2 b5b4 e2e3 d5d4 e3e4 a5a4 b1b2 d4d3 a1a2 b4b3 a2a3 c5c4 d1d2 c4c3 b2c3 b3b2 c1b2
+894,white,1,17,a1a2 d5d4 b1b2 c5c4 a2a3 a5a4 c1c2 c4c3 b2c3 d4c3 e1e2 e5e4 e2e3 b5b4 a3b4 a4a3 b4b5
+895,black,1,18,a1a2 e5e4 a2a3 e4e3 e1e2 b5b4 a3a4 d5d4 c1c2 c5c4 b1b2 b4b3 c2c3 d4c3 b2c3 b3b2 d1d2 b2b1
+896,white,1,15,a1a2 e5e4 a2a3 e4e3 c1c2 c5c4 d1d2 e3e2 c2c3 b5b4 c3b4 a5b4 a3a4 d5d4 a4a5
+897,black,0,17,d1d2 a5a4 a1a2 c5c4 a2a3 e5e4 e1e2 d5d4 c1c2 c4c3 d2c3 d4c3 e2e3 b5b4 a3b4 a4a3 b4b5
+898,white,0,14,b1b2 b5b4 a1a2 d5d4 d1d2 d4d3 a2a3 b4a3 b2a3 a5a4 e1e2 d3e2 d2d3 e2e1
+899,black,0,15,b1b2 b5b4 e1e2 e5e4 c1c2 d5d4 b2b3 e4e3 a1a2 d4d3 c2d3 c5c4 b3c4 b4b3 c4c5
+900,white,0,16,d1d2 e5e4 b1b2 d5d4 e1e2 d4d3 e2e3 a5a4 a1a2 b5b4 b2b3 a4a3 c1c2 d3c2 d2d3 c2c1
+901,black,0,13,e1e2 e5e4 b1b2 a5a4 a1a2 d5d4 a2a3 b5b4 b2b3 b4a3 b3a4 a3a2 a4a5
+902,white,0,18,b1b2 e5e4 c1c2 e4e3 d1d2 e3e2 d2d3 d5d4 b2b3 a5a4 b3a4 b5a4 a1a2 a4a3 c2c3 d4c3 d3d4 c5d4
+903,black,0,19,e1e2 b5b4 b1b2 a5a4 e2e3 c5c4 a1a2 c4c3 b2c3 b4c3 a2a3 d5d4 e3d4 e5d4 c1c2 d4d3 c2d3 c3c2 d1c2
+904,white,0,18,a1a2 e5e4 d1d2 b5b4 e1e2 a5a4 c1c2 a4a3 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+905,black,0,15,a1a2 d5d4 d1d2 b5b4 d2d3 a5a4 c1c2 a4a3 e1e2 b4b3 c2b3 c5c4 b3b4 c4c3 b4b5
+906,white,0,18,e1e2 d5d4 a1a2 a5a4 c1c2 a4a3 d1d2 e5e4 c2c3 d4c3 d2c3 e4e3 c3c4 b5c4 b1b2 a3b2 a2a3 b2b1
+907,black,0,15,e1e2 a5a4 a1a2 d5d4 d1d2 c5c4 a2a3 d4d3 e2e3 e5e4 b1b2 b5b4 a3b4 a4a3 b4b5
+908,white,0,14,b1b2 e5e4 e1e2 b5b4 d1d2 b4b3 d2d3 e4e3 d3d4 c5d4 a1a2 b3a2 b2b3 a2a1
+909,black,0,17,b1b2 e5e4 e1e2 a5a4 a1a2 c5c4 a2a3 e4e3 d1d2 d5d4 d2e3 d4e3 c1c2 c4c3 b2c3 b5b4 c3b4
+910,white,1,17,a1a2 d5d4 e1e2 a5a4 d1d2 a4a3 b1b2 b5b4 b2b3 e5e4 d2d3 e4d3 e2d3 c5c4 b3c4 b4b3 c4c5
+911,black,1,18,c1c2 b5b4 e1e2 e5e4 b1b2 e4e3 b2b3 c5c4 b3c4 d5c4 c2c3 b4c3 a1a2 a5a4 d1d2 c3d2 a2a3 d2d1
+912,white,0,18,e1e2 a5a4 c1c2 a4a3 d1d2 b5b4 b1b2 a3a2 b2b3 c5c4 e2e3 c4b3 c2b3 e5e4 d2d3 e4d3 e3e4 d5e4
+913,black,0,19,a1a2 d5d4 a2a3 a5a4 e1e2 c5c4 d1d2 d4d3 e2d3 c4d3 c1c2 d3c2 b1c2 e5e4 c2c3 e4e3 d2e3 b5b4 c3b4
+914,white,1,17,b1b2 d5d4 a1a2 c5c4 a2a3 a5a4 c1c2 c4c3 b2c3 d4c3 e1e2 e5e4 e2e3 b5b4 a3b4 a4a3 b4b5
+915,black,0,21,d1d2 a5a4 a1a2 d5d4 e1e2 e5e4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 b1b2 c4c3 b2b3 a4b3 a2b3 d4d3 b3b4 c3c2 b4b5
+916,white,0,18,e1e2 a5a4 c1c2 a4a3 d1d2 c5c4 b1b2 a3a2 b2b3 c4b3 c2b3 b5b4 d2d3 d5d4 e2e3 d4e3 d3d4 e5d4
+917,black,1,18,b1b2 d5d4 d1d2 a5a4 a1a2 e5e4 c1c2 e4e3 d2e3 d4e3 c2c3 e3e2 a2a3 c5c4 b2b3 a4b3 a3a4 b5a4
+918,white,0,18,b1b2 d5d4 e1e2 c5c4 a1a2 e5e4 d1d2 d4d3 e2d3 e4d3 b2b3 c4b3 a2b3 b5b4 c1c2 d3c2 d2d3 c2c1
+919,black,0,15,b1b2 d5d4 a1a2 b5b4 b2b3 e5e4 c1c2 d4d3 c2d3 e4d3 d1d2 c5c4 b3c4 a5a4 c4c5
+920,white,0,20,a1a2 c5c4 b1b2 b5b4 d1d2 b4b3 a2b3 c4b3 d2d3 a5a4 e1e2 d5d4 e2e3 d4e3 d3d4 e5d4 c1c2 b3c2 b2b3 c2c1
+921,black,1,18,d1d2 b5b4 c1c2 c5c4 d2d3 c4d3 c2d3 e5e4 d3d4 a5a4 e1e2 e4e3 b1b2 b4b3 a1a2 b3a2 b2b3 a4b3
+922,white,0,16,d1d2 e5e4 a1a2 d5d4 b1b2 d4d3 a2a3 c5c4 b2b3 c4b3 a3a4 b5a4 c1c2 b3c2 e1e2 c2c1
+923,black,1,18,b1b2 b5b4 e1e2 a5a4 e2e3 e5e4 a1a2 d5d4 d1d2 d4e3 d2e3 b4b3 a2a3 c5c4 c1c2 b3c2 b2b3 c4b3
+924,white,0,18,c1c2 d5d4 d1d2 a5a4 a1a2 a4a3 d2d3 c5c4 d3c4 b5c4 e1e2 c4c3 e2e3 d4e3 b1b2 e3e2 b2c3 e2e1
+925,black,0,19,a1a2 e5e4 e1e2 d5d4 a2a3 c5c4 b1b2 c4c3 b2c3 d4c3 e2e3 b5b4 a3b4 a5b4 c1c2 b4b3 c2b3 c3c2 d1c2
+926,white,1,17,a1a2 b5b4 e1e2 d5d4 b1b2 a5a4 b2b3 a4a3 d1d2 e5e4 d2d3 e4d3 e2d3 c5c4 d3c4 d4d3 c4c5
+927,black,0,21,e1e2 e5e4 a1a2 b5b4 b1b2 a5a4 b2b3 a4b3 a2b3 c5c4 b3c4 d5c4 d1d2 c4c3 d2d3 e4d3 e2d3 c3c2 d3d4 b4b3 d4d5
+928,white,1,17,b1b2 a5a4 a1a2 e5e4 d1d2 c5c4 e1e2 d5d4 a2a3 e4e3 d2e3 d4e3 c1c2 c4c3 b2c3 b5b4 c3b4
+929,black,1,20,d1d2 c5c4 b1b2 b5b4 c1c2 b4b3 c2b3 c4b3 d2d3 d5d4 e1e2 a5a4 e2e3 d4e3 d3d4 e5d4 a1a2 e3e2 a2a3 d4d3
+930,white,0,18,a1a2 b5b4 b1b2 c5c4 d1d2 b4b3 a2b3 c4b3 e1e2 d5d4 e2e3 d4e3 d2e3 e5e4 c1c2 b3c2 b2b3 c2c1
+931,black,0,17,b1b2 e5e4 e1e2 a5a4 a1a2 c5c4 c1c2 d5d4 c2c3 d4d3 e2d3 e4d3 d1d2 b5b4 c3b4 c4c3 b4b5
+932,white,1,19,e1e2 d5d4 b1b2 c5c4 a1a2 a5a4 a2a3 c4c3 b2c3 d4c3 d1d2 c3d2 c1d2 e5e4 e2e3 b5b4 a3b4 a4a3 b4b5
+933,black,0,19,d1d2 e5e4 e1e2 a5a4 a1a2 b5b4 e2e3 b4b3 a2b3 a4b3 c1c2 c5c4 c2b3 c4b3 b1b2 d5d4 e3d4 e4e3 d2e3
+934,white,1,19,c1c2 c5c4 b1b2 a5a4 d1d2 d5d4 c2c3 d4d3 a1a2 e5e4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 c3b4 c4c3 d2c3
+935,black,0,21,d1d2 c5c4 e1e2 e5e4 a1a2 b5b4 e2e3 b4b3 a2b3 c4b3 c1c2 b3b2 d2d3 e4d3 c2d3 a5a4 e3e4 d5e4 d3e4 a4a3 e4e5
+936,white,1,19,a1a2 c5c4 a2a3 a5a4 d1d2 d5d4 e1e2 d4d3 e2d3 c4d3 c1c2 d3c2 b1c2 e5e4 c2c3 e4e3 d2e3 b5b4 c3b4
+937,black,0,21,b1b2 c5c4 c1c2 d5d4 c2c3 d4d3 e1e2 d3d2 e2e3 e5e4 a1a2 b5b4 c3b4 a5b4 a2a3 b4a3 b2a3 c4c3 a3a4 c3c2 a4a5
+938,white,1,19,e1e2 d5d4 d1d2 e5e4 c1c2 e4e3 d2e3 d4e3 c2c3 a5a4 b1b2 b5b4 a1a2 b4b3 a2b3 a4a3 b2a3 c5c4 b3c4
+939,black,0,21,b1b2 b5b4 e1e2 e5e4 a1a2 a5a4 b2b3 a4b3 a2b3 c5c4 b3c4 d5c4 d1d2 c4c3 d2d3 e4d3 e2d3 b4b3 d3d4 b3b2 d4d5
+940,white,1,17,e1e2 a5a4 b1b2 b5b4 c1c2 a4a3 e2e3 a3a2 c2c3 e5e4 c3b4 c5b4 b2b3 d5d4 e3d4 e4e3 d4d5
+941,black,1,18,d1d2 d5d4 a1a2 a5a4 b1b2 c5c4 e1e2 b5b4 d2d3 c4c3 b2c3 b4c3 c1c2 a4a3 e2e3 d4e3 d3d4 e5d4
+942,white,0,14,e1e2 b5b4 b1b2 e5e4 d1d2 b4b3 d2d3 e4e3 d3d4 c5d4 a1a2 b3a2 b2b3 a2a1
+943,black,0,19,e1e2 b5b4 b1b2 e5e4 a1a2 c5c4 e2e3 b4b3 a2b3 c4b3 c1c2 b3c2 d1c2 a5a4 c2c3 d5d4 c3d4 a4a3 d4d5
+944,white,1,17,a1a2 b5b4 e1e2 a5a4 b1b2 b4b3 a2a3 e5e4 c1c2 b3c2 d1c2 e4e3 b2b3 d5d4 b3a4 d4d3 a4a5
+945,black,1,20,d1d2 c5c4 a1a2 b5b4 b1b2 a5a4 a2a3 b4b3 e1e2 d5d4 d2d3 c4c3 b2c3 d4c3 e2e3 b3b2 c1b2 c3c2 e3e4 c2c1
+946,white,1,17,e1e2 b5b4 a1a2 d5d4 b1b2 a5a4 b2b3 a4a3 d1d2 e5e4 d2d3 e4d3 e2d3 c5c4 b3c4 b4b3 c4c5
+947,black,0,13,d1d2 e5e4 e1e2 a5a4 a1a2 b5b4 e2e3 d5d4 d2d3 c5c4 e3d4 e4d3 d4d5
+948,white,1,17,c1c2 c5c4 a1a2 a5a4 e1e2 a4a3 c2c3 d5d4 d1d2 d4c3 d2c3 e5e4 e2e3 b5b4 c3b4 c4c3 b4b5
+949,black,0,19,b1b2 d5d4 c1c2 c5c4 c2c3 a5a4 a1a2 d4d3 d1d2 e5e4 a2a3 e4e3 d2e3 d3d2 e1d2 b5b4 a3b4 a4a3 b4b5
+950,white,0,18,b1b2 a5a4 d1d2 d5d4 e1e2 b5b4 c1c2 a4a3 b2b3 e5e4 d2d3 e4d3 e2d3 a3a2 c2c3 d4c3 d3d4 c5d4
+951,black,1,16,e1e2 e5e4 b1b2 d5d4 b2b3 a5a4 c1c2 c5c4 b3b4 a4a3 a1a2 e4e3 d1d2 e3d2 e2e3 d2d1
+952,white,0,18,a1a2 b5b4 d1d2 a5a4 c1c2 a4a3 e1e2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+953,black,1,16,d1d2 d5d4 a1a2 a5a4 b1b2 d4d3 a2a3 e5e4 b2b3 a4b3 a3a4 b5a4 c1c2 b3b2 c2c3 b2b1
+954,white,0,18,e1e2 d5d4 b1b2 c5c4 a1a2 b5b4 a2a3 e5e4 a3a4 c4c3 b2c3 b4c3 c1c2 e4e3 d1d2 e3d2 e2e3 d2d1
+955,black,0,19,d1d2 c5c4 a1a2 b5b4 e1e2 a5a4 e2e3 c4c3 d2c3 b4c3 a2a3 d5d4 e3d4 e5d4 c1c2 d4d3 c2d3 c3c2 b1c2
+956,white,0,16,b1b2 b5b4 d1d2 b4b3 e1e2 c5c4 d2d3 a5a4 d3c4 d5c4 e2e3 e5e4 a1a2 b3a2 b2b3 a2a1
+957,black,1,16,a1a2 c5c4 a2a3 d5d4 e1e2 b5b4 a3a4 b4b3 b1b2 c4c3 d1d2 c3b2 c1b2 e5e4 e2e3 d4d3
+958,white,1,15,c1c2 a5a4 e1e2 a4a3 b1b2 a3a2 e2e3 c5c4 c2c3 d5d4 c3d4 e5d4 e3e4 b5b4 e4e5
+959,black,0,15,b1b2 d5d4 e1e2 b5b4 b2b3 e5e4 c1c2 e4e3 a1a2 d4d3 c2d3 c5c4 d3d4 c4c3 d4d5
+960,white,0,18,e1e2 c5c4 c1c2 d5d4 b1b2 c4c3 b2c3 d4c3 a1a2 b5b4 e2e3 e5e4 a2a3 b4a3 d1d2 c3d2 c2c3 d2d1
+961,black,0,19,c1c2 e5e4 d1d2 c5c4 c2c3 b5b4 e1e2 b4c3 d2c3 a5a4 b1b2 e4e3 a1a2 a4a3 b2a3 d5d4 a3a4 d4c3 a4a5
+962,white,0,18,a1a2 a5a4 c1c2 a4a3 e1e2 b5b4 d1d2 e5e4 c2c3 b4c3 d2c3 e4e3 c3c4 d5c4 b1b2 a3b2 a2a3 b2b1
+963,black,0,15,e1e2 a5a4 a1a2 d5d4 d1d2 c5c4 a2a3 d4d3 e2e3 e5e4 b1b2 b5b4 a3b4 a4a3 b4b5
+964,white,1,17,e1e2 c5c4 c1c2 e5e4 d1d2 b5b4 a1a2 c4c3 d2c3 b4c3 e2e3 a5a4 a2a3 d5d4 e3d4 e4e3 d4d5
+965,black,0,19,b1b2 c5c4 d1d2 e5e4 c1c2 d5d4 c2c3 d4c3 d2c3 e4e3 e1e2 b5b4 a1a2 b4b3 a2b3 c4b3 c3c4 a5a4 c4c5
+966,white,0,20,e1e2 a5a4 c1c2 a4a3 a1a2 b5b4 d1d2 c5c4 c2c3 b4c3 d2c3 d5d4 c3d4 e5d4 e2e3 d4e3 b1b2 a3b2 a2a3 b2b1
+967,black,0,17,c1c2 c5c4 b1b2 b5b4 c2c3 b4c3 b2c3 e5e4 d1d2 a5a4 e1e2 a4a3 a1a2 d5d4 c3d4 e4e3 d4d5
+968,white,0,18,b1b2 b5b4 e1e2 e5e4 c1c2 e4e3 b2b3 c5c4 b3c4 d5c4 a1a2 c4c3 a2a3 b4a3 d1d2 a3a2 d2e3 a2a1
+969,black,1,18,e1e2 c5c4 e2e3 d5d4 e3e4 d4d3 b1b2 a5a4 d1d2 b5b4 a1a2 a4a3 b2b3 c4b3 a2b3 a3a2 c1c2 a2a1
+970,white,1,21,b1b2 e5e4 a1a2 e4e3 e1e2 b5b4 d1d2 e3d2 c1d2 a5a4 b2b3 a4b3 a2b3 c5c4 b3c4 d5c4 e2e3 c4c3 e3e4 b4b3 e4e5
+971,black,0,17,c1c2 a5a4 a1a2 a4a3 d1d2 c5c4 c2c3 d5d4 e1e2 d4c3 d2c3 e5e4 e2e3 b5b4 c3b4 c4c3 b4b5
+972,white,1,17,c1c2 d5d4 d1d2 e5e4 a1a2 e4e3 a2a3 e3e2 c2c3 a5a4 c3d4 c5d4 d2d3 b5b4 a3b4 a4a3 b4b5
+973,black,0,17,e1e2 a5a4 a1a2 e5e4 b1b2 c5c4 c1c2 d5d4 c2c3 d4d3 e2d3 e4d3 d1d2 a4a3 b2a3 b5b4 a3b4
+974,white,0,18,c1c2 b5b4 b1b2 a5a4 d1d2 b4b3 c2c3 c5c4 e1e2 d5d4 e2e3 d4e3 d2e3 e5e4 a1a2 b3a2 b2b3 a2a1
+975,black,0,17,e1e2 e5e4 a1a2 c5c4 b1b2 d5d4 a2a3 c4c3 b2b3 a5a4 b3b4 e4e3 c1c2 d4d3 e2d3 e3e2 d1e2
+976,white,0,18,e1e2 d5d4 a1a2 b5b4 c1c2 e5e4 b1b2 c5c4 a2a3 b4a3 b2a3 e4e3 a3a4 c4c3 d1d2 c3d2 c2c3 d2d1
+977,black,1,20,b1b2 e5e4 e1e2 d5d4 b2b3 a5a4 c1c2 a4b3 c2b3 e4e3 a1a2 b5b4 a2a3 b4a3 b3b4 c5b4 d1d2 e3d2 e2e3 d4e3
+978,white,1,21,a1a2 d5d4 d1d2 a5a4 e1e2 a4a3 b1b2 a3b2 c1b2 e5e4 d2d3 e4d3 e2d3 c5c4 d3c4 b5c4 a2a3 c4c3 a3a4 c3b2 a4a5
+979,black,1,18,c1c2 e5e4 e1e2 d5d4 d1d2 e4e3 d2e3 d4e3 c2c3 b5b4 c3c4 b4b3 b1b2 a5a4 a1a2 b3a2 b2b3 a2a1
+980,white,1,19,a1a2 a5a4 b1b2 e5e4 e1e2 e4e3 d1d2 e3d2 c1d2 d5d4 b2b3 a4a3 e2e3 d4e3 d2e3 b5b4 e3e4 c5c4 e4e5
+981,black,0,17,a1a2 a5a4 e1e2 b5b4 e2e3 c5c4 d1d2 d5d4 e3e4 c4c3 d2d3 a4a3 c1c2 b4b3 a2b3 a3a2 b1a2
+982,white,0,18,a1a2 c5c4 e1e2 e5e4 a2a3 b5b4 a3a4 d5d4 b1b2 c4c3 b2c3 b4c3 c1c2 e4e3 d1d2 c3d2 c2c3 d4c3
+983,black,0,19,c1c2 a5a4 e1e2 a4a3 e2e3 b5b4 d1d2 c5c4 d2d3 c4d3 c2d3 e5e4 d3e4 d5e4 a1a2 b4b3 a2b3 a3a2 b1a2
+984,white,0,16,d1d2 c5c4 a1a2 d5d4 b1b2 d4d3 b2b3 e5e4 b3c4 b5c4 a2a3 a5a4 e1e2 d3e2 d2d3 e2e1
+985,black,1,16,b1b2 e5e4 e1e2 d5d4 b2b3 a5a4 c1c2 c5c4 b3b4 c4c3 a1a2 a4a3 d1d2 c3d2 e2e3 d2d1
+986,white,0,16,c1c2 a5a4 e1e2 a4a3 e2e3 c5c4 d1d2 b5b4 d2d3 c4d3 c2d3 b4b3 b1b2 a3a2 e3e4 d5d4
+987,black,0,17,c1c2 b5b4 b1b2 a5a4 b2b3 a4b3 c2b3 c5c4 a1a2 c4c3 a2a3 c3c2 d1c2 d5d4 a3b4 e5e4 b4b5
+988,white,0,20,a1a2 b5b4 b1b2 a5a4 c1c2 a4a3 b2a3 b4a3 d1d2 e5e4 d2d3 e4d3 c2d3 c5c4 d3d4 c4c3 e1e2 c3c2 e2e3 c2c1
+989,black,1,20,d1d2 e5e4 e1e2 a5a4 a1a2 c5c4 c1c2 b5b4 c2c3 b4b3 a2b3 c4b3 b1b2 a4a3 c3c4 d5c4 e2e3 a3a2 d2d3 c4d3
+990,white,0,18,c1c2 c5c4 e1e2 e5e4 d1d2 d5d4 a1a2 c4c3 d2c3 d4c3 a2a3 e4e3 a3a4 b5a4 b1b2 c3b2 c2c3 b2b1
+991,black,0,19,d1d2 a5a4 a1a2 e5e4 e1e2 b5b4 e2e3 b4b3 a2b3 a4b3 c1c2 c5c4 c2b3 c4b3 b1b2 d5d4 e3d4 e4e3 d4d5
+992,white,0,14,d1d2 b5b4 b1b2 b4b3 e1e2 e5e4 d2d3 e4e3 d3d4 c5d4 a1a2 b3a2 c1c2 a2a1
+993,black,1,18,a1a2 c5c4 a2a3 b5b4 a3a4 b4b3 d1d2 d5d4 e1e2 d4d3 e2d3 c4d3 c1c2 d3c2 b1c2 b3b2 c2c3 b2b1
+994,white,1,19,a1a2 e5e4 b1b2 e4e3 e1e2 a5a4 d1d2 e3d2 c1d2 d5d4 b2b3 a4a3 e2e3 d4e3 d2e3 b5b4 e3e4 c5c4 e4e5
+995,black,0,21,b1b2 c5c4 d1d2 a5a4 e1e2 d5d4 e2e3 d4e3 d2e3 e5e4 a1a2 b5b4 c1c2 b4b3 c2b3 a4b3 a2a3 c4c3 a3a4 c3c2 a4a5
+996,white,0,18,e1e2 a5a4 d1d2 a4a3 c1c2 c5c4 b1b2 a3a2 c2c3 d5d4 e2e3 d4e3 d2e3 e5e4 b2b3 c4b3 c3c4 b5c4
+997,black,1,20,e1e2 c5c4 e2e3 b5b4 b1b2 e5e4 c1c2 b4b3 c2b3 c4b3 d1d2 a5a4 d2d3 e4d3 e3e4 d5e4 a1a2 e4e3 a2a3 e3e2
+998,white,0,18,c1c2 a5a4 b1b2 d5d4 d1d2 e5e4 b2b3 a4a3 a1a2 e4e3 d2e3 d4e3 e1e2 b5b4 c2c3 b4c3 b3b4 c5b4
+999,black,0,17,d1d2 a5a4 a1a2 c5c4 a2a3 e5e4 c1c2 d5d4 e1e2 c4c3 d2c3 d4c3 e2e3 b5b4 a3b4 a4a3 b4b5
